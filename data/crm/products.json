@@ -24953,5 +24953,28 @@
     "id": "2b97dd77-12f7-4a02-abe9-bdf485397db5",
     "slug": "3d-printed-multicolour-fidget-balls-12-pcs-box-rksx",
     "updatedAt": "2026-11-29T14:31:58.625Z"
+  },
+  {
+    "title": "Robot Warrior – Lights, Music & 360° Rotation",
+    "description": "Robot Warrior – Lights, Music & 360° Rotation\n\nInteractive action robot featuring colourful lights, dynamic music, moving arms and 360° spinning action.",
+    "category": "cars-vehicles",
+    "price": 5.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795962863237-9ec42i.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1",
+    "isNew": true,
+    "id": "3f464a2e-d89d-4789-9576-686ff911ae64",
+    "slug": "robot-warrior-lights-music-360-rotation-fkov",
+    "updatedAt": "2026-11-29T14:35:01.861Z"
   }
 ]
