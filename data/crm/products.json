@@ -24861,5 +24861,28 @@
     "id": "d356432b-f54e-444a-97a4-172f3b2de267",
     "slug": "stunt-spin-girl-19q2",
     "updatedAt": "2026-11-29T13:53:41.325Z"
+  },
+  {
+    "title": "Dynamic Robot Warrior",
+    "description": "Dynamic Robot Warrior\n\nExciting dancing robot with colourful lights, music, moving arms and 360° rotation, suitable for ages 3+.",
+    "category": "cars-vehicles",
+    "price": 4.99,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795960604218-d1227t.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "d0e7eee1-9884-4ed0-bc8a-41c82918c101",
+    "slug": "dynamic-robot-warrior-206l",
+    "updatedAt": "2026-11-29T13:56:48.625Z"
   }
 ]
