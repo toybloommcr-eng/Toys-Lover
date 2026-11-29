@@ -23893,5 +23893,29 @@
     "id": "4aa62569-1767-4125-94eb-d9091757cb27",
     "slug": "mouse-shape-magic-wand-9m2b",
     "updatedAt": "2026-11-29T11:10:54.877Z"
+  },
+  {
+    "title": "Green Monster Magic Sword",
+    "description": "Green Monster Magic Sword\n\nA bright green toy sword featuring a cute monster character, perfect for parties and imaginative play.",
+    "category": "light-up-toys",
+    "price": 0,
+    "compareAtPrice": null,
+    "stock": 300,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795950858169-fqutix.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "Unbranded",
+    "piecesPerBox": 6,
+    "ageRange": "3-5 years",
+    "moqLabel": "6 pcs",
+    "isNew": true,
+    "isBestSeller": true,
+    "id": "880cda06-ac42-4d79-858e-25abeae94705",
+    "slug": "green-monster-magic-sword-l01x",
+    "updatedAt": "2026-11-29T11:14:22.268Z"
   }
 ]
