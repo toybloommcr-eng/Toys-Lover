@@ -24700,5 +24700,26 @@
     "id": "9cbf0e26-32e2-46b2-a0be-078d134d491c",
     "slug": "snow-dance-princess-doll-sqs1",
     "updatedAt": "2026-11-29T13:32:40.120Z"
+  },
+  {
+    "title": "Sweet Dancing Princess Doll",
+    "description": "Sweet Dancing Princess Doll\n\nBeautiful pink dancing princess with colourful 3D lights, music and automatic rotation, suitable for ages 3+.",
+    "category": "cars-vehicles",
+    "price": 5.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "7df42118-050a-488f-9b0b-0944fcaa33ec",
+    "slug": "sweet-dancing-princess-doll-kys9",
+    "updatedAt": "2026-11-29T13:34:29.129Z"
   }
 ]
