@@ -24769,5 +24769,28 @@
     "id": "6cc3796c-8446-4c77-8d2a-1e6022595c1a",
     "slug": "dancing-duck-9887",
     "updatedAt": "2026-11-29T13:39:53.211Z"
+  },
+  {
+    "title": "Christmas Tree Character minimum order 6 pcs",
+    "description": "Christmas Tree Character\n\nCute festive Christmas tree with a Santa hat, perfect for Christmas decorations and gifts.",
+    "category": "cars-vehicles",
+    "price": 12,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795959763738-c52egi.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 6,
+    "ageRange": "3-5 years",
+    "moqLabel": "6 pcs",
+    "isNew": true,
+    "id": "d23f62fc-d178-4568-9243-8018511f8708",
+    "slug": "christmas-tree-character-minimum-order-6-pcs-qwrr",
+    "updatedAt": "2026-11-29T13:47:10.257Z"
   }
 ]
