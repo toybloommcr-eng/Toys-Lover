@@ -24562,5 +24562,28 @@
     "id": "0f4535db-7900-4a79-a70e-cce62d9046bf",
     "slug": "electric-gel-ball-blaster-lo9g",
     "updatedAt": "2026-11-29T13:16:38.581Z"
+  },
+  {
+    "title": "Gatling Electric Gel Ball Blaster",
+    "description": "Gatling Electric Gel Ball Blaster\n\nRechargeable electric gel ball blaster with colourful designs, suitable for ages 14+.",
+    "category": "cars-vehicles",
+    "price": 9.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795958465067-hmdez0.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "ageRange": "13+ years",
+    "piecesPerBox": 1,
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "7362b9e3-38ff-4c0f-9ccb-96576aed7306",
+    "slug": "gatling-electric-gel-ball-blaster-gmog",
+    "updatedAt": "2026-11-29T13:21:39.862Z"
   }
 ]
