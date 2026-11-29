@@ -24999,5 +24999,28 @@
     "id": "454f2c70-8416-430e-8406-10d9f9c22796",
     "slug": "farm-land-green-tractor-with-front-loader-x61s",
     "updatedAt": "2026-11-29T15:40:38.566Z"
+  },
+  {
+    "title": "Remote Control Off-Road Drift Car",
+    "description": "Remote Control Off-Road Drift Car",
+    "category": "cars-vehicles",
+    "price": 12.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795967650804-wdf7k7.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "1c956d5b-f8ed-4703-9915-7e456fbaeb42",
+    "slug": "remote-control-off-road-drift-car-daa3",
+    "updatedAt": "2026-11-29T15:56:37.007Z"
   }
 ]
