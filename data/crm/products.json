@@ -23983,5 +23983,29 @@
     "id": "c1188f0a-c603-4e2d-88ba-04229fb3fb97",
     "slug": "heart-light-up-magic-wand-6e02",
     "updatedAt": "2026-11-29T11:21:15.033Z"
+  },
+  {
+    "title": "Unicorn Light-Up Magic Wand",
+    "description": "Unicorn Light-Up Magic Wand\n\nA magical unicorn-shaped light-up wand, perfect for parties, gifts and imaginative play.",
+    "category": "light-up-toys",
+    "price": 13.5,
+    "compareAtPrice": null,
+    "stock": 300,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795951341292-4i7zbc.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "Unbranded",
+    "piecesPerBox": 6,
+    "ageRange": "3-5 years",
+    "moqLabel": "6 pcs",
+    "isNew": true,
+    "isBestSeller": true,
+    "id": "93b2b158-364b-4238-8269-aa1dea7f294e",
+    "slug": "unicorn-light-up-magic-wand-b7fi",
+    "updatedAt": "2026-11-29T11:23:04.573Z"
   }
 ]
