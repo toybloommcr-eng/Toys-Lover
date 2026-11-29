@@ -24007,5 +24007,29 @@
     "id": "93b2b158-364b-4238-8269-aa1dea7f294e",
     "slug": "unicorn-light-up-magic-wand-b7fi",
     "updatedAt": "2026-11-29T11:23:04.573Z"
+  },
+  {
+    "title": "Round Light-Up Magic Wand",
+    "description": "Round Light-Up Magic Wand\n\nA round light-up wand with a colourful glowing effect, perfect for parties and celebrations.",
+    "category": "light-up-toys",
+    "price": 13.5,
+    "compareAtPrice": null,
+    "stock": 300,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795951457739-y08fvd.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "Unbranded ",
+    "piecesPerBox": 6,
+    "ageRange": "3-5 years",
+    "moqLabel": "6 pcs",
+    "isNew": true,
+    "isBestSeller": true,
+    "id": "d67bf69b-1775-42ff-a9f8-c8ea9d75523a",
+    "slug": "round-light-up-magic-wand-whfn",
+    "updatedAt": "2026-11-29T11:24:54.384Z"
   }
 ]
