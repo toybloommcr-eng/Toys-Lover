@@ -24539,5 +24539,28 @@
     "id": "ff1bcc9e-3124-41a0-b815-45968fcfeb45",
     "slug": "60cm-light-sound-toy-gun-pjb2",
     "updatedAt": "2026-11-29T13:13:53.574Z"
+  },
+  {
+    "title": "Electric Gel Ball Blaster",
+    "description": "Electric Gel Ball Blaster\n\nRechargeable electric gel ball blaster available in M416 and AK47 designs.",
+    "category": "cars-vehicles",
+    "price": 7.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795958169920-kjehjr.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "0f4535db-7900-4a79-a70e-cce62d9046bf",
+    "slug": "electric-gel-ball-blaster-lo9g",
+    "updatedAt": "2026-11-29T13:16:38.581Z"
   }
 ]
