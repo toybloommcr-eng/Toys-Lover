@@ -24677,5 +24677,28 @@
     "id": "233684e0-82d8-4a1c-8b39-000845ad278f",
     "slug": "musical-dancing-princess-doll-ttcn",
     "updatedAt": "2026-11-29T13:31:05.078Z"
+  },
+  {
+    "title": "Snow Dance Princess Doll",
+    "description": "Snow Dance Princess Doll\n\nBeautiful battery-operated dancing princess with colourful lights and automatic turning action, suitable for ages 3+.",
+    "category": "cars-vehicles",
+    "price": 5.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795959136177-xft00t.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "9cbf0e26-32e2-46b2-a0be-078d134d491c",
+    "slug": "snow-dance-princess-doll-sqs1",
+    "updatedAt": "2026-11-29T13:32:40.120Z"
   }
 ]
