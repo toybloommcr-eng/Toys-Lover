@@ -24608,5 +24608,28 @@
     "id": "b1300f23-95d0-482e-b4fa-d876c89ebad3",
     "slug": "m416-electric-gel-ball-blaster-arem",
     "updatedAt": "2026-11-29T13:24:13.063Z"
+  },
+  {
+    "title": "Remote Control Sports Car",
+    "description": "Remote Control Sports Car\n\nStylish rechargeable RC sports car with lights, multidirectional driving and realistic detailing.",
+    "category": "cars-vehicles",
+    "price": 14.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795958740482-wxg7ky.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "ageRange": "3-5 years",
+    "piecesPerBox": 1,
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "95b5551a-5362-4c22-ba3f-24e90d7850c6",
+    "slug": "remote-control-sports-car-nqsu",
+    "updatedAt": "2026-11-29T13:26:30.804Z"
   }
 ]
