@@ -24710,7 +24710,9 @@
     "stock": 120,
     "sku": "",
     "costPrice": 0,
-    "images": [],
+    "images": [
+      "/products/1795959285318-brjwxe.jpg"
+    ],
     "tags": [],
     "active": true,
     "brand": "No brand",
@@ -24720,6 +24722,6 @@
     "isNew": true,
     "id": "7df42118-050a-488f-9b0b-0944fcaa33ec",
     "slug": "sweet-dancing-princess-doll-kys9",
-    "updatedAt": "2026-11-29T13:34:29.129Z"
+    "updatedAt": "2026-11-29T13:34:48.683Z"
   }
 ]
