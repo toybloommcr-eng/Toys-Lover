@@ -24031,5 +24031,29 @@
     "id": "d67bf69b-1775-42ff-a9f8-c8ea9d75523a",
     "slug": "round-light-up-magic-wand-whfn",
     "updatedAt": "2026-11-29T11:24:54.384Z"
+  },
+  {
+    "title": "Pink Unicorn Light-Up Sword",
+    "description": "Pink Unicorn Light-Up Sword\n\nA colourful unicorn light-up sword, perfect for parties and imaginative play.",
+    "category": "light-up-toys",
+    "price": 13.5,
+    "compareAtPrice": null,
+    "stock": 300,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795951546313-rdcmg7.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "Unbranded ",
+    "ageRange": "3-5 years",
+    "piecesPerBox": 6,
+    "moqLabel": "6 pcs",
+    "isNew": true,
+    "isBestSeller": true,
+    "id": "be47c3ec-859d-434f-a0e5-a3370fddacc6",
+    "slug": "pink-unicorn-light-up-sword-au15",
+    "updatedAt": "2026-11-29T11:26:15.268Z"
   }
 ]
