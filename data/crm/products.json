@@ -24792,5 +24792,28 @@
     "id": "d23f62fc-d178-4568-9243-8018511f8708",
     "slug": "christmas-tree-character-minimum-order-6-pcs-qwrr",
     "updatedAt": "2026-11-29T13:47:10.257Z"
+  },
+  {
+    "title": "Christmas Snow Globe Train",
+    "description": "Christmas Snow Globe Train\n\nBeautiful vintage-style Christmas train featuring Santa, a festive tree and sparkling glitter.",
+    "category": "cars-vehicles",
+    "price": 15,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795960115387-7mjzar.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "5d20fb73-279b-42bf-b0f8-bde165ec7fdf",
+    "slug": "christmas-snow-globe-train-of36",
+    "updatedAt": "2026-11-29T13:49:53.634Z"
   }
 ]
