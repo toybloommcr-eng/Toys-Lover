@@ -24158,7 +24158,9 @@
     "stock": 300,
     "sku": "",
     "costPrice": 0,
-    "images": [],
+    "images": [
+      "/products/1795952806547-3jhdjm.jpg"
+    ],
     "tags": [],
     "active": true,
     "brand": "Unbranded ",
@@ -24168,6 +24170,6 @@
     "isNew": true,
     "id": "2b633141-2ef9-46a4-a772-7919ac129ae1",
     "slug": "high-speed-die-cast-metal-fire-rescue-car-74iq",
-    "updatedAt": "2026-11-29T11:46:19.290Z"
+    "updatedAt": "2026-11-29T11:46:51.433Z"
   }
 ]
