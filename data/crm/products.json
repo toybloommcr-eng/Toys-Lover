@@ -23845,5 +23845,29 @@
     "id": "2009d680-75ef-4e85-96d6-c0e3bd6581db",
     "slug": "christmas-tree-magic-wand-n05z",
     "updatedAt": "2026-11-29T11:07:48.923Z"
+  },
+  {
+    "title": "Silver Star Magic Wand",
+    "description": "Silver Star Magic Wand\n\nA stylish silver star wand with a black handle, perfect for parties, celebrations and imaginative play.",
+    "category": "squishies",
+    "price": 13.5,
+    "compareAtPrice": null,
+    "stock": 300,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795950487727-i8d5sw.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "Unbranded",
+    "piecesPerBox": 6,
+    "ageRange": "3-5 years",
+    "moqLabel": "6 pcs",
+    "isNew": true,
+    "isBestSeller": true,
+    "id": "cb66550f-3959-4e5f-8315-1c2c5d5e63c5",
+    "slug": "silver-star-magic-wand-f76l",
+    "updatedAt": "2026-11-29T11:09:10.642Z"
   }
 ]
