@@ -24815,5 +24815,28 @@
     "id": "5d20fb73-279b-42bf-b0f8-bde165ec7fdf",
     "slug": "christmas-snow-globe-train-of36",
     "updatedAt": "2026-11-29T13:49:53.634Z"
+  },
+  {
+    "title": "Dancing Blue Dog",
+    "description": "Dancing Blue Dog\n\nCute blue dancing dog with a colourful lollipop for fun and entertaining play.",
+    "category": "cars-vehicles",
+    "price": 4.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795960284819-vwdyic.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "ac7416b9-331c-4b95-b060-85a7ed8c1860",
+    "slug": "dancing-blue-dog-0m5d",
+    "updatedAt": "2026-11-29T13:51:50.064Z"
   }
 ]
