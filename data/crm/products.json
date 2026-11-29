@@ -24654,5 +24654,28 @@
     "id": "50987e45-9d76-4fc6-bac1-fc9aab1193a8",
     "slug": "rc-off-road-monster-truck-z3z0",
     "updatedAt": "2026-11-29T13:28:49.976Z"
+  },
+  {
+    "title": "Musical Dancing Princess Doll",
+    "description": "Musical Dancing Princess Doll\n\nBeautiful battery-operated princess doll with colourful lights, music and automatic turning action, suitable for ages 3+.",
+    "category": "cars-vehicles",
+    "price": 5.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795959035208-p132bx.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "233684e0-82d8-4a1c-8b39-000845ad278f",
+    "slug": "musical-dancing-princess-doll-ttcn",
+    "updatedAt": "2026-11-29T13:31:05.078Z"
   }
 ]
