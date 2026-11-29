@@ -24217,5 +24217,28 @@
     "id": "fac44703-b9c8-4a5c-ad14-45d46b1bab61",
     "slug": "a-cute-frog-ftom",
     "updatedAt": "2026-11-29T12:20:53.360Z"
+  },
+  {
+    "title": "Bubble Gazillion Steering Wheel Bubble Machine",
+    "description": "Bubble Gazillion Steering Wheel Bubble Machine\n\nA colourful motorised bubble machine with a fast-blowing fan, perfect for parties and endless outdoor fun.",
+    "category": "cars-vehicles",
+    "price": 3.5,
+    "compareAtPrice": null,
+    "stock": 300,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795955246664-914el2.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "Uunbnaded ",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1",
+    "isNew": true,
+    "id": "04b11215-21cd-418e-baa8-b28b64412528",
+    "slug": "bubble-gazillion-steering-wheel-bubble-machine-0iwa",
+    "updatedAt": "2026-11-29T12:27:49.985Z"
   }
 ]
