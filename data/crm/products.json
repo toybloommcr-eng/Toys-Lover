@@ -24631,5 +24631,28 @@
     "id": "95b5551a-5362-4c22-ba3f-24e90d7850c6",
     "slug": "remote-control-sports-car-nqsu",
     "updatedAt": "2026-11-29T13:26:30.804Z"
+  },
+  {
+    "title": "RC Off-Road Monster Truck",
+    "description": "RC Off-Road Monster Truck\n\nHigh-speed 1:20 scale remote control truck with 2.4GHz control, shock absorbers and all-terrain tyres, suitable for ages 8+.",
+    "category": "cars-vehicles",
+    "price": 21.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795958891457-z6az98.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand ",
+    "ageRange": "9-12 years",
+    "piecesPerBox": 1,
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "50987e45-9d76-4fc6-bac1-fc9aab1193a8",
+    "slug": "rc-off-road-monster-truck-z3z0",
+    "updatedAt": "2026-11-29T13:28:49.976Z"
   }
 ]
