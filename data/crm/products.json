@@ -23749,5 +23749,29 @@
     "id": "059bda14-71aa-4411-a706-ac28a35e8bcd",
     "slug": "angle-ring-magic-wand-q1j0",
     "updatedAt": "2026-11-29T10:53:39.927Z"
+  },
+  {
+    "title": "Twist Bubble Wand",
+    "description": "6 in pack ",
+    "category": "squishies",
+    "price": 13.5,
+    "compareAtPrice": null,
+    "stock": 300,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795949813963-dqijae.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "Unbranded",
+    "piecesPerBox": 6,
+    "ageRange": "3-5 years",
+    "moqLabel": "6 pcs",
+    "isNew": true,
+    "isBestSeller": true,
+    "id": "6fc2bc4e-7c5c-441a-adcf-f169f1a66927",
+    "slug": "twist-bubble-wand-xi5h",
+    "updatedAt": "2026-11-29T10:58:33.022Z"
   }
 ]
