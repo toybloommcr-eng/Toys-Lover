@@ -23917,5 +23917,23 @@
     "id": "880cda06-ac42-4d79-858e-25abeae94705",
     "slug": "green-monster-magic-sword-l01x",
     "updatedAt": "2026-11-29T11:14:34.830Z"
+  },
+  {
+    "title": "Unicorn Light-Up Magic Sword",
+    "description": "Unicorn Light-Up Magic Sword\n\nA magical unicorn sword featuring bright multicoloured lights, perfect for parties, gifts and imaginative play.",
+    "category": "light-up-toys",
+    "price": 13.5,
+    "compareAtPrice": null,
+    "stock": 300,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795951016151-3rbnzc.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "a0ced629-a0be-4084-8607-621c41cb8986",
+    "slug": "unicorn-light-up-magic-sword-qo2e",
+    "updatedAt": "2026-11-29T11:17:03.404Z"
   }
 ]
