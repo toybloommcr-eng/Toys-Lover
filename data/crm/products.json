@@ -24838,5 +24838,28 @@
     "id": "ac7416b9-331c-4b95-b060-85a7ed8c1860",
     "slug": "dancing-blue-dog-0m5d",
     "updatedAt": "2026-11-29T13:51:50.064Z"
+  },
+  {
+    "title": "Stunt Spin Girl",
+    "description": "Stunt Spin Girl\n\nFun spinning girl toy with colourful lights and music, suitable for ages 3+.",
+    "category": "cars-vehicles",
+    "price": 4.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795960385362-qhohai.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "d356432b-f54e-444a-97a4-172f3b2de267",
+    "slug": "stunt-spin-girl-19q2",
+    "updatedAt": "2026-11-29T13:53:41.325Z"
   }
 ]
