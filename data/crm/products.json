@@ -24884,5 +24884,28 @@
     "id": "d0e7eee1-9884-4ed0-bc8a-41c82918c101",
     "slug": "dynamic-robot-warrior-206l",
     "updatedAt": "2026-11-29T13:56:48.625Z"
+  },
+  {
+    "title": "Farm Land Tractor with Front Loader",
+    "description": "Farm Land Tractor with Front Loader\n\nRealistic green farm tractor featuring chunky wheels, a detailed cabin and front loader attachment. Perfect for imaginative farming adventures and vehicle lovers.",
+    "category": "cars-vehicles",
+    "price": 4.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795960701701-90sgrq.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "9765bdb9-8287-446a-be40-a3143276a233",
+    "slug": "farm-land-tractor-with-front-loader-88ea",
+    "updatedAt": "2026-11-29T13:59:06.779Z"
   }
 ]
