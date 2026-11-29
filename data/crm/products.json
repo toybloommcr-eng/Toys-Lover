@@ -24194,5 +24194,28 @@
     "id": "db62596b-9753-427b-9915-f987fe89dde8",
     "slug": "truck-king-die-cast-vehicle-transporter-set-yapu",
     "updatedAt": "2026-11-29T11:51:45.527Z"
+  },
+  {
+    "title": "A cute frog",
+    "description": "A cute frog-shaped bubble camera that blows lots of bubbles, perfect for parties, outdoor play and endless fun.",
+    "category": "cars-vehicles",
+    "price": 3,
+    "compareAtPrice": null,
+    "stock": 200,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795954774104-qmjfxt.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand ",
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "piecesPerBox": 1,
+    "id": "fac44703-b9c8-4a5c-ad14-45d46b1bab61",
+    "slug": "a-cute-frog-ftom",
+    "updatedAt": "2026-11-29T12:20:53.360Z"
   }
 ]
