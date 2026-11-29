@@ -24585,5 +24585,28 @@
     "id": "7362b9e3-38ff-4c0f-9ccb-96576aed7306",
     "slug": "gatling-electric-gel-ball-blaster-gmog",
     "updatedAt": "2026-11-29T13:21:39.862Z"
+  },
+  {
+    "title": "M416 Electric Gel Ball Blaster",
+    "description": "M416 Electric Gel Ball Blaster\n\nColourful rechargeable gel ball blaster with USB charging, suitable for ages 14+.",
+    "category": "cars-vehicles",
+    "price": 7.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1795958615876-z1wa9e.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "13+ years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "b1300f23-95d0-482e-b4fa-d876c89ebad3",
+    "slug": "m416-electric-gel-ball-blaster-arem",
+    "updatedAt": "2026-11-29T13:24:13.063Z"
   }
 ]
