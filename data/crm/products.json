@@ -25643,5 +25643,28 @@
     "id": "baf1ac83-abe6-4ab0-9a81-a4cd6aef74a5",
     "slug": "magic-heart-bubble-wand-euep",
     "updatedAt": "2026-11-30T11:48:18.236Z"
+  },
+  {
+    "title": "Bubble in Bubble Gun",
+    "description": "Bubble in Bubble Gun\n\nFun pink bubble gun that creates bubbles inside larger bubbles, perfect for outdoor play and parties.",
+    "category": "bubble-blowers",
+    "price": 3.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796039444347-0xlb72.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "6a64ede1-ec03-4f94-a09a-01fbdbbc61fe",
+    "slug": "bubble-in-bubble-gun-99ws",
+    "updatedAt": "2026-11-30T11:50:59.249Z"
   }
 ]
