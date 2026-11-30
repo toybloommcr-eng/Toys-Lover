@@ -25206,5 +25206,28 @@
     "id": "d2a0194d-8b40-4cef-aaa4-cf3672158811",
     "slug": "mini-construction-vehicle-set-8vit",
     "updatedAt": "2026-11-30T10:37:26.215Z"
+  },
+  {
+    "title": "Superhero Racing Car Set",
+    "description": "Superhero Racing Car Set\n\nColourful superhero-themed racing car collection featuring six exciting designs for imaginative play.",
+    "category": "cars-vehicles",
+    "price": 3.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796035272604-pcbih8.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1",
+    "isNew": true,
+    "id": "fffc8ca4-5963-43e5-8099-626383ccf19b",
+    "slug": "superhero-racing-car-set-dst7",
+    "updatedAt": "2026-11-30T10:41:34.381Z"
   }
 ]
