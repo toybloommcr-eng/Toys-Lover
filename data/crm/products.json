@@ -25505,5 +25505,28 @@
     "id": "455a93b6-d82f-437e-bc14-36888c44a8c4",
     "slug": "stitch-bubble-gun-ifti",
     "updatedAt": "2026-11-30T11:12:44.477Z"
+  },
+  {
+    "title": "Bubble in Bubble Gun",
+    "description": "Bubble in Bubble Gun\n\nFun pink bubble gun that creates bubbles inside bigger bubbles, featuring smooth edges and easy operation.",
+    "category": "bubble-blowers",
+    "price": 3.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796038374223-q2h4qa.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "1a5fb611-15be-4bf0-bdb9-2bd02a24ad57",
+    "slug": "bubble-in-bubble-gun-j6bt",
+    "updatedAt": "2026-11-30T11:33:34.495Z"
   }
 ]
