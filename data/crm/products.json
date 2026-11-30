@@ -25666,5 +25666,28 @@
     "id": "6a64ede1-ec03-4f94-a09a-01fbdbbc61fe",
     "slug": "bubble-in-bubble-gun-99ws",
     "updatedAt": "2026-11-30T11:50:59.249Z"
+  },
+  {
+    "title": "Flying Armor Bubble Gun",
+    "description": "Flying Armor Bubble Gun\n\nElectric bubble gun with colourful light effects and a futuristic gear design, suitable for ages 3+.",
+    "category": "bubble-blowers",
+    "price": 3.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796039634506-5d1m5g.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "3b7c3727-ec61-410d-9955-f8b91669ec72",
+    "slug": "flying-armor-bubble-gun-w0xl",
+    "updatedAt": "2026-11-30T11:54:17.718Z"
   }
 ]
