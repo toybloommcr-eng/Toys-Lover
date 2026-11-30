@@ -25275,5 +25275,28 @@
     "id": "300828aa-d422-4e61-b28c-abff5c6834e7",
     "slug": "top-speed-r-c-off-road-truck-yg8e",
     "updatedAt": "2026-11-30T10:45:32.465Z"
+  },
+  {
+    "title": "Street Racing R/C Car",
+    "description": "Street Racing R/C Car\n\nHigh-speed 1:16 scale remote-control racing car featuring four-wheel drive, colourful lights and speeds up to 15 km/h, suitable for ages 6+.",
+    "category": "cars-vehicles",
+    "price": 12.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796035600899-u4tt6y.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "6-8 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "94d48c5d-1584-46c6-842a-0aba0d07d76d",
+    "slug": "street-racing-r-c-car-kgyp",
+    "updatedAt": "2026-11-30T10:47:12.879Z"
   }
 ]
