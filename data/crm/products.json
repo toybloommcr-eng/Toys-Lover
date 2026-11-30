@@ -25781,5 +25781,28 @@
     "id": "0442196f-bd8f-44de-b8d3-9897d396b8ef",
     "slug": "bluey-handheld-tetris-game-hufr",
     "updatedAt": "2026-11-30T12:10:59.326Z"
+  },
+  {
+    "title": "City Construction Vehicle  (6 in a pack)",
+    "description": "City Construction Vehicle Playset\n\nFun construction playset featuring alloy vehicles, a construction station, road signs and accessories for imaginative play.",
+    "category": "board-games",
+    "price": 18,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796040771996-e05ohe.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 6,
+    "ageRange": "3-5 years",
+    "moqLabel": "6 pcs",
+    "isNew": true,
+    "id": "098344aa-021d-49e1-b2d9-03668b805164",
+    "slug": "city-construction-vehicle-6-in-a-pack-mmki",
+    "updatedAt": "2026-11-30T12:13:27.618Z"
   }
 ]
