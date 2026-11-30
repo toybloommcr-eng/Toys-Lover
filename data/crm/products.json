@@ -25413,5 +25413,28 @@
     "id": "49c9b8cc-841f-4414-95ca-f6c131e9cfb2",
     "slug": "dasher-rc-stunt-car-26y8",
     "updatedAt": "2026-11-30T11:04:36.500Z"
+  },
+  {
+    "title": "RC 360° Stunt Car",
+    "description": "RC 360° Stunt Car\n\nRemote control stunt car featuring 360° spins, exciting wheelies, flip-over action and transparent wheels.",
+    "category": "cars-vehicles",
+    "price": 4.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796036748784-vi6qa0.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "748f0e1f-d6a0-4a23-803e-b1ee750b6336",
+    "slug": "rc-360-stunt-car-ugmp",
+    "updatedAt": "2026-11-30T11:06:04.662Z"
   }
 ]
