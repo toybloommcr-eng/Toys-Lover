@@ -25252,5 +25252,28 @@
     "id": "076209ac-9577-4e36-b2aa-94c960262f92",
     "slug": "fire-rescue-vehicle-set-844j",
     "updatedAt": "2026-11-30T10:43:39.026Z"
+  },
+  {
+    "title": "Top Speed R/C Off-Road Truck",
+    "description": "Top Speed R/C Off-Road Truck\n\nPowerful 2.4GHz remote-control off-road truck featuring oversized tyres, lights and shock absorbers for exciting driving adventures, suitable for ages 8+.",
+    "category": "cars-vehicles",
+    "price": 21.99,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796035501417-he1kua.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "300828aa-d422-4e61-b28c-abff5c6834e7",
+    "slug": "top-speed-r-c-off-road-truck-yg8e",
+    "updatedAt": "2026-11-30T10:45:32.465Z"
   }
 ]
