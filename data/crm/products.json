@@ -25597,5 +25597,28 @@
     "id": "14757d2a-a0c2-4169-9651-f6d3d94eeecc",
     "slug": "32-hole-bazooka-bubble-machine-1twg",
     "updatedAt": "2026-11-30T11:43:36.751Z"
+  },
+  {
+    "title": "Heart Bubble Fairy Wand",
+    "description": "Heart Bubble Fairy Wand\n\nMagical heart-shaped bubble wand with music, lights and two bottles of bubble solution, suitable for ages 3+.",
+    "category": "bubble-blowers",
+    "price": 3.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796039154998-rbptce.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "18a4e78b-d36d-4525-9174-de9943560e7b",
+    "slug": "heart-bubble-fairy-wand-qhuj",
+    "updatedAt": "2026-11-30T11:46:03.260Z"
   }
 ]
