@@ -25045,5 +25045,28 @@
     "id": "65176c7c-0a6a-4048-8db5-d23c99566940",
     "slug": "mini-r-c-off-road-jeep-fn4o",
     "updatedAt": "2026-11-30T10:11:18.266Z"
+  },
+  {
+    "title": "Die-Cast SUV Model Car 12 ina pack",
+    "description": "Die-Cast SUV Model Car\n\nStylish 1:36 scale alloy model cars with opening doors in assorted colours, suitable for ages 6+.",
+    "category": "cars-vehicles",
+    "price": 21,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796034021686-hcyncc.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 12,
+    "ageRange": "3-5 years",
+    "moqLabel": "12 pcs",
+    "isNew": true,
+    "id": "a884d238-dc81-40c9-a86c-39e35bd1df28",
+    "slug": "die-cast-suv-model-car-12-ina-pack-2tlp",
+    "updatedAt": "2026-11-30T10:20:38.966Z"
   }
 ]
