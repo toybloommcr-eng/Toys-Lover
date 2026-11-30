@@ -25160,5 +25160,28 @@
     "id": "2709ab34-cba7-4690-a539-652c2f0de26e",
     "slug": "dinosaur-flexible-track-set-9bx0",
     "updatedAt": "2026-11-30T10:28:51.001Z"
+  },
+  {
+    "title": "Space Bubble Machine",
+    "description": "Space Bubble Machine\n\nFun spaceship-shaped electric bubble machine featuring colourful lights, music and multiple bubble outlets for endless bubble fun.",
+    "category": "cars-vehicles",
+    "price": 8.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796034603999-ktcisn.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1",
+    "isNew": true,
+    "id": "0610a1ba-f60a-48b6-b7d5-08c6a2c25323",
+    "slug": "space-bubble-machine-p7oj",
+    "updatedAt": "2026-11-30T10:30:47.000Z"
   }
 ]
