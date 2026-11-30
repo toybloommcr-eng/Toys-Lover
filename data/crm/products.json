@@ -25620,5 +25620,28 @@
     "id": "18a4e78b-d36d-4525-9174-de9943560e7b",
     "slug": "heart-bubble-fairy-wand-qhuj",
     "updatedAt": "2026-11-30T11:46:03.260Z"
+  },
+  {
+    "title": "Magic Heart Bubble Wand",
+    "description": "Magic Heart Bubble Wand\n\nColourful heart-shaped bubble wand with music and soft lighting, available in pink and turquoise, suitable for ages 3+.",
+    "category": "bubble-blowers",
+    "price": 3.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796039279785-klshri.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "baf1ac83-abe6-4ab0-9a81-a4cd6aef74a5",
+    "slug": "magic-heart-bubble-wand-euep",
+    "updatedAt": "2026-11-30T11:48:18.236Z"
   }
 ]
