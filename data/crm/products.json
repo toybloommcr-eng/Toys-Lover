@@ -25482,5 +25482,28 @@
     "id": "c41a730f-d6fe-4f27-bfb8-1a759c3feac7",
     "slug": "machine-soldiers-transforming-truck-h8sm",
     "updatedAt": "2026-11-30T11:09:58.819Z"
+  },
+  {
+    "title": "Stitch Bubble Gun",
+    "description": "Stitch Bubble Gun\n\nFun blue bubble gun with colourful lights and sound effects for exciting bubble play, suitable for ages 3+.",
+    "category": "bubble-blowers",
+    "price": 3.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796037136137-xghdfq.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "455a93b6-d82f-437e-bc14-36888c44a8c4",
+    "slug": "stitch-bubble-gun-ifti",
+    "updatedAt": "2026-11-30T11:12:44.477Z"
   }
 ]
