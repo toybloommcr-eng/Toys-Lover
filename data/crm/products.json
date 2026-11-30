@@ -25183,5 +25183,28 @@
     "id": "0610a1ba-f60a-48b6-b7d5-08c6a2c25323",
     "slug": "space-bubble-machine-p7oj",
     "updatedAt": "2026-11-30T10:30:47.000Z"
+  },
+  {
+    "title": "Mini Construction Vehicle Set",
+    "description": "Mini Construction Vehicle Set\n\nColourful construction-themed mini trucks featuring six different vehicle designs for imaginative play.",
+    "category": "cars-vehicles",
+    "price": 3.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796035001449-cp4c7l.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand ",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1",
+    "isNew": true,
+    "id": "d2a0194d-8b40-4cef-aaa4-cf3672158811",
+    "slug": "mini-construction-vehicle-set-8vit",
+    "updatedAt": "2026-11-30T10:37:26.215Z"
   }
 ]
