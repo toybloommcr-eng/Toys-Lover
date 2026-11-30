@@ -25436,5 +25436,28 @@
     "id": "748f0e1f-d6a0-4a23-803e-b1ee750b6336",
     "slug": "rc-360-stunt-car-ugmp",
     "updatedAt": "2026-11-30T11:06:04.662Z"
+  },
+  {
+    "title": "Musical Spray Train",
+    "description": "Musical Spray Train\n\nFun spray train featuring colourful lights, music, rocking movement and all-round driving action.",
+    "category": "cars-vehicles",
+    "price": 5.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796036830127-rhroki.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "d2c88106-ca7d-41e5-b522-c49a14366e2b",
+    "slug": "musical-spray-train-4ys0",
+    "updatedAt": "2026-11-30T11:07:40.818Z"
   }
 ]
