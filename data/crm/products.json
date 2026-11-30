@@ -25114,5 +25114,28 @@
     "id": "003e79e7-c10b-47e3-b049-a5e79fd62df8",
     "slug": "light-up-dinosaur-wings-6nrz",
     "updatedAt": "2026-11-30T10:25:45.126Z"
+  },
+  {
+    "title": "R/C Building Blocks Truck",
+    "description": "R/C Building Blocks Truck\n\nCreative 464-piece building block set that transforms into an exciting remote-control truck for building and driving fun.",
+    "category": "cars-vehicles",
+    "price": 12.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796034416750-k6xsq4.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1",
+    "isNew": true,
+    "id": "b5282cd7-96bd-4a7c-92de-6f5c104326b0",
+    "slug": "r-c-building-blocks-truck-qvb3",
+    "updatedAt": "2026-11-30T10:27:14.307Z"
   }
 ]
