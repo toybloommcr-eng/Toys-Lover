@@ -25022,5 +25022,28 @@
     "id": "1c956d5b-f8ed-4703-9915-7e456fbaeb42",
     "slug": "remote-control-off-road-drift-car-daa3",
     "updatedAt": "2026-11-29T15:56:37.007Z"
+  },
+  {
+    "title": "Mini R/C Off-Road Jeep",
+    "description": "Mini R/C Off-Road Jeep\n\nExciting 1:32 scale remote-control off-road vehicle for adventurous driving fun, suitable for ages 6+.",
+    "category": "cars-vehicles",
+    "price": 12.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796033455247-399cn5.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "65176c7c-0a6a-4048-8db5-d23c99566940",
+    "slug": "mini-r-c-off-road-jeep-fn4o",
+    "updatedAt": "2026-11-30T10:11:18.266Z"
   }
 ]
