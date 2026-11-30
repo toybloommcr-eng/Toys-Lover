@@ -25229,5 +25229,28 @@
     "id": "fffc8ca4-5963-43e5-8099-626383ccf19b",
     "slug": "superhero-racing-car-set-dst7",
     "updatedAt": "2026-11-30T10:41:34.381Z"
+  },
+  {
+    "title": "Fire Rescue Vehicle Set",
+    "description": "Fire Rescue Vehicle Set\n\nExciting collection of red fire engines and emergency rescue vehicles, perfect for imaginative play.",
+    "category": "cars-vehicles",
+    "price": 3.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796035397809-g1rncw.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1 pcs",
+    "isNew": true,
+    "id": "076209ac-9577-4e36-b2aa-94c960262f92",
+    "slug": "fire-rescue-vehicle-set-844j",
+    "updatedAt": "2026-11-30T10:43:39.026Z"
   }
 ]
