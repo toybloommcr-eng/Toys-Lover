@@ -25344,5 +25344,28 @@
     "id": "19542a5e-6cbc-4669-8531-0774f677a6cb",
     "slug": "quick-push-fidget-game-dnsp",
     "updatedAt": "2026-11-30T10:54:10.121Z"
+  },
+  {
+    "title": "Shark Happy Fishing Game",
+    "description": "Shark Happy Fishing Game\n\nFun shark-shaped fishing game with a rotating plate, colourful fish and music for 1–3 players, suitable for ages 3+.",
+    "category": "bubble-blowers",
+    "price": 7.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "sku": "",
+    "costPrice": 0,
+    "images": [
+      "/products/1796036399424-pgz307.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "brand": "No brand",
+    "piecesPerBox": 1,
+    "ageRange": "3-5 years",
+    "moqLabel": "1",
+    "isNew": true,
+    "id": "0dbd30b1-6a6a-4308-8e2d-a5959260e0c0",
+    "slug": "shark-happy-fishing-game-jm60",
+    "updatedAt": "2026-11-30T11:00:16.250Z"
   }
 ]
