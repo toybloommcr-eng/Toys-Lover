@@ -16,23 +16,22 @@ export default function TermsPage() {
         image={img.heroToys}
         eyebrow="Legal"
         title="Terms of Use"
-        description="A simple template for how this storefront is meant to be used."
+        description="The terms that apply when you browse and order from our live shop."
       />
       <Section>
         <Container className="max-w-3xl space-y-6 text-ink-600">
           <p className="leading-relaxed">
-            By browsing {SITE_NAME}, you agree to use the site for lawful shopping and information.
-            Product copy, photos, and prices on this demo are placeholders for design review.
+            By browsing and ordering on {SITE_NAME}, you agree to use the site for lawful shopping.
+            Prices and stock can change.
           </p>
           <h2 className="heading-glow font-display text-2xl font-extrabold text-ink-900">Orders</h2>
           <p className="leading-relaxed">
-            A live checkout would form a contract when we confirm the order by email. We may cancel
-            if an item is mispriced or out of stock, and we will notify you promptly.
+            A paid Stripe order is a real order. We may cancel a mispriced or out-of-stock order,
+            and we will tell you if that happens.
           </p>
           <h2 className="heading-glow font-display text-2xl font-extrabold text-ink-900">Intellectual Property</h2>
           <p className="leading-relaxed">
-            Branding, layout, original photography, and original text belong to {SITE_NAME}. This
-            preview is for design review and is not a live shop.
+            Branding, layout, original photography, and original text belong to {SITE_NAME}.
           </p>
           <h2 className="heading-glow font-display text-2xl font-extrabold text-ink-900">Limitation</h2>
           <p className="leading-relaxed">

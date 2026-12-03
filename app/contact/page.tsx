@@ -20,9 +20,9 @@ export default function ContactPage() {
     <>
       <PageHero
         image={img.pageContact}
-        eyebrow="The arcade"
+        eyebrow="Contact"
         title="Pin the shop. Then say hello."
-        description={`We pack from ${query} — drop in, call, or leave a note for the floor team.`}
+        description={`We pack from ${query}. Drop in, call, or send us a message.`}
       />
 
       <Section className="bg-gradient-to-b from-coral-50 via-sun-50 to-amber-50">
@@ -91,14 +91,14 @@ export default function ContactPage() {
                 <div className="flex items-center gap-3">
                   <Phone className="h-5 w-5 text-[#F25C38]" />
                   <div>
-                    <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-400">Call the floor</p>
+                    <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-400">Phone</p>
                     <p className="font-display text-base font-extrabold text-ink-900">{CONTACT.phone}</p>
                   </div>
                 </div>
                 <div className="mt-3 flex items-center gap-3 border-t border-cream-200 pt-3">
                   <Mail className="h-5 w-5 text-[#E85D8C]" />
                   <div>
-                    <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-400">Write the desk</p>
+                    <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-400">Email</p>
                     <p className="break-all font-display text-base font-extrabold text-ink-900">
                       {CONTACT.email}
                     </p>

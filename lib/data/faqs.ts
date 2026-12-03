@@ -1,4 +1,5 @@
 import type { FaqItem } from "@/lib/types";
+import { CONTACT } from "@/lib/constants";
 
 export const faqs: FaqItem[] = [
   {
@@ -17,7 +18,7 @@ export const faqs: FaqItem[] = [
     group: "Shipping",
     question: "Can I change my address after placing an order?",
     answer:
-      "If the parcel has not been handed to the courier, write to hello@toybloom.example with your order number. Once it is in transit, we can help redirect only where the courier allows it.",
+      `If the parcel has not been handed to the courier, write to ${CONTACT.email} with your order number. Once it is in transit, we can help redirect only where the courier allows it.`,
   },
   {
     group: "Returns",

@@ -136,8 +136,8 @@ export function DepositPayForm() {
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2">
-          <Input label="Full name" name="name" required autoComplete="name" placeholder="Alex Taylor" />
-          <Input label="Email" name="email" type="email" required autoComplete="email" placeholder="you@email.com" />
+          <Input label="Full name" name="name" required autoComplete="name" placeholder="Full name" />
+          <Input label="Email" name="email" type="email" required autoComplete="email" placeholder="Your email" />
           <Input
             label="Phone"
             name="phone"

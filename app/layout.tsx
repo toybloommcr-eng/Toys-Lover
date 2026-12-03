@@ -6,7 +6,7 @@ import {
   SITE_NAME,
   SITE_TAGLINE,
   SITE_URL,
-  SOCIAL,
+  publicSocialLinks,
 } from "@/lib/constants";
 import { Providers } from "@/lib/context/Providers";
 import { Navbar } from "@/components/layout/Navbar";
@@ -119,7 +119,7 @@ const organizationJsonLd = {
         postalCode: CONTACT.postcode,
         addressCountry: "GB",
       },
-      sameAs: Object.values(SOCIAL),
+      sameAs: publicSocialLinks(),
     },
     {
       "@type": "WebSite",

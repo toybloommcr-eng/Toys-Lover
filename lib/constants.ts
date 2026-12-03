@@ -12,8 +12,8 @@ export const SITE_URL = (
 export const FREE_SHIPPING_GBP = 60;
 
 export const CONTACT = {
-  email: "hello@toybloom.example",
-  phone: "+44 16 1396 0184",
+  email: "toybloommcr@gmail.com",
+  phone: "07308 728361",
   addressLine1: "14 King Street Arcade",
   city: "Manchester",
   region: "Greater Manchester",
@@ -31,12 +31,39 @@ export const MAPS_LINK = `https://www.google.com/maps/search/?api=1&query=${enco
 )}`;
 
 export const SOCIAL = {
-  facebook: "https://facebook.com",
-  instagram: "https://instagram.com",
-  youtube: "https://youtube.com",
-  whatsapp: "https://wa.me/441613960184",
-  tiktok: "https://tiktok.com",
+  facebook: "",
+  instagram: "",
+  youtube: "",
+  whatsapp: "https://wa.me/447308728361",
+  tiktok: "",
 };
+
+const BARE_SOCIAL_HOSTS = new Set([
+  "facebook.com",
+  "instagram.com",
+  "youtube.com",
+  "youtu.be",
+  "tiktok.com",
+  "x.com",
+  "twitter.com",
+]);
+
+export function isPublicSocialHref(href: string): boolean {
+  if (!href || !href.trim()) return false;
+  try {
+    const url = new URL(href);
+    const host = url.hostname.replace(/^www\./, "").toLowerCase();
+    const path = url.pathname.replace(/\/+$/, "") || "/";
+    if (BARE_SOCIAL_HOSTS.has(host) && path === "/") return false;
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function publicSocialLinks(): string[] {
+  return Object.values(SOCIAL).filter(isPublicSocialHref);
+}
 
 export { HERO_SLIDES } from "@/lib/media";
 

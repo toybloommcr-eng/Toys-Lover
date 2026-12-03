@@ -1,4 +1,4 @@
-import { SOCIAL } from "@/lib/constants";
+import { SOCIAL, isPublicSocialHref } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 type SocialItem = {
@@ -61,7 +61,7 @@ export function SocialIcons({
 
   return (
     <ul className={cn("flex flex-nowrap items-center gap-3 overflow-x-auto no-scrollbar", className)}>
-      {items.map((item) => (
+      {items.filter((item) => isPublicSocialHref(item.href)).map((item) => (
         <li key={item.name}>
           <a
             href={item.href}
