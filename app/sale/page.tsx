@@ -19,7 +19,7 @@ export default function SalePage() {
         image={img.pageSale}
         eyebrow="Red tickets"
         title="Pounds off. Same safety sheet."
-        description="Short-run reductions. Free UK shipping still kicks in over £60."
+        description="Short-run reductions. UK shipping £3.99, Ireland £10."
       />
       <Section>
         <Container>

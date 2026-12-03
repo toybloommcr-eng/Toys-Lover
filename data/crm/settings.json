@@ -16,6 +16,11 @@
       "cost": 2.7
     },
     {
+      "name": "Ireland",
+      "price": 10,
+      "cost": 0
+    },
+    {
       "name": "Express",
       "price": 6.99,
       "cost": 5

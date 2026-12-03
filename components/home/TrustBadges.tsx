@@ -2,7 +2,7 @@ import { Leaf, Lock, RotateCcw, Truck } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 
 const badges = [
-  { icon: Truck, title: "Free Shipping", text: "On orders over £60" },
+  { icon: Truck, title: "UK Shipping £3.99", text: "Ireland £10 · Free Manchester pickup" },
   { icon: RotateCcw, title: "Easy Returns", text: "14-day hassle-free returns" },
   { icon: Lock, title: "Secure Checkout", text: "100% safe & secure payments" },
   { icon: Leaf, title: "Sustainably Made", text: "Eco-friendly toys and packaging" },

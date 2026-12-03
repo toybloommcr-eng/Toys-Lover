@@ -11,7 +11,7 @@ export const faqs: FaqItem[] = [
     group: "Shipping",
     question: "Do you offer free shipping?",
     answer:
-      "Yes. Standard UK shipping is free on orders over £60. Below that, a flat UK rate applies. Expedited options can be selected at checkout.",
+      "UK standard shipping is £3.99. Republic of Ireland is £10. Northern Ireland is the UK rate. Pickup in Manchester is free.",
   },
   {
     group: "Shipping",

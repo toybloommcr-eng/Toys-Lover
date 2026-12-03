@@ -6,7 +6,8 @@ import { usePathname } from "next/navigation";
 import { Heart, MapPin, Menu, Search, ShoppingCart, X } from "lucide-react";
 import { useCart } from "@/lib/context/CartContext";
 import { useWishlist } from "@/lib/context/WishlistContext";
-import { FREE_SHIPPING_GBP } from "@/lib/constants";
+import { IRELAND_SHIPPING_GBP, UK_SHIPPING_GBP } from "@/lib/shipping";
+import { formatPrice } from "@/lib/utils";
 import { cn } from "@/lib/utils";
 import { Logo } from "@/components/layout/Logo";
 import { isChristmasSeason } from "@/lib/christmas";
@@ -53,7 +54,7 @@ export function Navbar() {
     <header className="sticky top-0 z-50 border-b border-cream-200/80 bg-white/95 backdrop-blur-md">
       <div className="bg-coral-500 px-4 py-1 text-[11px] font-semibold text-white sm:py-1.5 sm:text-xs">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-2">
-          <p>{`Free UK shipping over £${FREE_SHIPPING_GBP}`}</p>
+          <p>{`UK shipping ${formatPrice(UK_SHIPPING_GBP)} · Ireland ${formatPrice(IRELAND_SHIPPING_GBP)} · Free Manchester pickup`}</p>
           <p className="hidden items-center gap-1 sm:inline-flex">
             <MapPin className="h-3.5 w-3.5" aria-hidden />
             United Kingdom

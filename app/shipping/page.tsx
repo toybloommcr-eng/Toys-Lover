@@ -24,8 +24,8 @@ export default function ShippingPage() {
             <h2 className="heading-glow font-display text-2xl font-extrabold text-ink-900">Shipping</h2>
             <p className="mt-3 leading-relaxed">
               Most UK orders leave within one working day. Delivery across the United Kingdom is
-              typically 1–3 working days. You will receive a tracking note. Free standard shipping
-              applies over £60; a flat UK fee applies below that.
+              typically 1–3 working days. UK standard shipping is £3.99. Republic of Ireland is
+              £10. Northern Ireland is charged at the UK rate. You will receive a tracking note.
             </p>
             <p className="mt-3 leading-relaxed">
               Local pickup is available at our Manchester shop. We will email when the bag is ready.

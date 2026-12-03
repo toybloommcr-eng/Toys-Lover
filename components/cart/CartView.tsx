@@ -7,6 +7,7 @@ import { useCart } from "@/lib/context/CartContext";
 import { cartSubtotal, resolveCartLines } from "@/lib/cart-lines";
 import { formatPrice, isPriceOnRequest, toTitleCase } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
+import { IRELAND_SHIPPING_GBP, UK_SHIPPING_GBP } from "@/lib/shipping";
 import { ToyPhoto } from "@/components/ui/ToyPhoto";
 
 export function CartView() {
@@ -26,7 +27,7 @@ export function CartView() {
     );
   }
 
-  const shipping = subtotal >= 60 ? 0 : 4.5;
+  const shipping = UK_SHIPPING_GBP;
   const total = subtotal + shipping;
 
   return (
@@ -93,8 +94,11 @@ export function CartView() {
           <span>{formatPrice(subtotal)}</span>
         </p>
         <p className="mt-2 flex justify-between text-sm text-ink-500">
-          <span>Shipping</span>
-          <span>{shipping === 0 ? "Free" : formatPrice(shipping)}</span>
+          <span>UK shipping</span>
+          <span>{formatPrice(shipping)}</span>
+        </p>
+        <p className="mt-1 text-xs text-ink-400">
+          Ireland {formatPrice(IRELAND_SHIPPING_GBP)}. Pickup in Manchester is free. Chosen at checkout.
         </p>
         <p className="mt-4 flex justify-between font-display text-lg font-extrabold">
           <span>Total</span>

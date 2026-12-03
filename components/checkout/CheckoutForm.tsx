@@ -7,6 +7,13 @@ import { cartSubtotal, resolveCartLines } from "@/lib/cart-lines";
 import { formatPrice, isPriceOnRequest, toTitleCase } from "@/lib/utils";
 import { CONTACT } from "@/lib/constants";
 import { buildStripeCheckoutUrl } from "@/lib/payments";
+import {
+  IRELAND_SHIPPING_GBP,
+  UK_SHIPPING_GBP,
+  isRepublicOfIreland,
+  shippingGbp,
+  shippingRefTag,
+} from "@/lib/shipping";
 import { Input, Select, Textarea } from "@/components/ui/Input";
 import { Button } from "@/components/ui/Button";
 
@@ -41,13 +48,30 @@ function itemsRef(items: { slug: string; quantity: number }[], extra: string[] =
 }
 
 export function CheckoutForm({ method = "stripe" }: { method?: string }) {
-  const { items, itemCount } = useCart();
+  const { items } = useCart();
   const lines = useMemo(() => resolveCartLines(items), [items]);
   const subtotal = useMemo(() => cartSubtotal(lines), [lines]);
-  const shipping = subtotal >= 60 || itemCount === 0 ? 0 : 4.5;
-  const total = subtotal + shipping;
+  const [delivery, setDelivery] = useState("standard");
+  const [country, setCountry] = useState("United Kingdom");
+  const [postcode, setPostcode] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const shipping = shippingGbp({ delivery, country, postcode });
+  const total = subtotal + shipping;
+
+  function onDeliveryChange(next: string) {
+    setDelivery(next);
+    if (next === "ireland") setCountry("Ireland");
+    if (next === "standard" && isRepublicOfIreland(country, postcode)) {
+      setCountry("United Kingdom");
+    }
+  }
+
+  function onCountryChange(next: string) {
+    setCountry(next);
+    if (delivery === "pickup") return;
+    setDelivery(isRepublicOfIreland(next, postcode) ? "ireland" : "standard");
+  }
   const payName = methodLabel[method] ?? "Stripe";
 
   if (lines.length === 0) {
@@ -82,21 +106,29 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
           const country = String(form.get("country") || "").trim();
           const delivery = String(form.get("delivery") || "standard").trim();
           const note = String(form.get("note") || "").trim();
+          const chargedShipping = shippingGbp({ delivery, country, postcode });
+          const chargedTotal = subtotal + chargedShipping;
           if (name.length < 2) throw new Error("Please enter your full name.");
           if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new Error("Please enter a valid email address.");
           if (phone.replace(/\D/g, "").length < 7) throw new Error("Please enter a valid phone number.");
           if (street.length < 3) throw new Error("Please enter the shipping street address.");
           if (city.length < 2) throw new Error("Please enter the shipping city / town.");
-          if (postcode.length < 5) throw new Error("Please enter a valid UK postcode.");
+          if (delivery !== "pickup") {
+            if (isRepublicOfIreland(country, postcode)) {
+              if (postcode.replace(/\s+/g, "").length < 7) throw new Error("Please enter a valid Eircode.");
+            } else if (postcode.length < 5) {
+              throw new Error("Please enter a valid UK postcode.");
+            }
+          }
           if (country.length < 2) throw new Error("Please enter the shipping country.");
-          if (total < 1) throw new Error("Add a priced item before paying.");
+          if (chargedTotal < 1) throw new Error("Add a priced item before paying.");
           window.location.assign(
             buildStripeCheckoutUrl({
               email,
-              amountGbp: total,
+              amountGbp: chargedTotal,
               reference: itemsRef(
                 lines.map(({ product, quantity }) => ({ slug: product.slug, quantity })),
-                delivery === "pickup" ? ["pickup"] : [],
+                shippingRefTag(delivery, country, postcode),
               ),
             }),
           );
@@ -120,12 +152,36 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
         <div className="grid gap-4 sm:grid-cols-2">
           <Input label="City / town" name="city" required autoComplete="address-level2" />
           <Input label="County / region" name="region" autoComplete="address-level1" placeholder="Optional" />
-          <Input label="Postcode" name="postcode" required autoComplete="postal-code" placeholder="e.g. M1 1AE" />
-          <Input label="Country" name="country" required autoComplete="country-name" defaultValue="United Kingdom" />
+          <Input
+            label="Postcode"
+            name="postcode"
+            required={delivery !== "pickup"}
+            autoComplete="postal-code"
+            placeholder={delivery === "ireland" || isRepublicOfIreland(country, postcode) ? "e.g. D02 AF30" : "e.g. M1 1AE"}
+            value={postcode}
+            onChange={(event) => setPostcode(event.target.value)}
+          />
+          <Select
+            label="Country"
+            name="country"
+            required
+            autoComplete="country-name"
+            value={country}
+            onChange={(event) => onCountryChange(event.target.value)}
+          >
+            <option value="United Kingdom">United Kingdom</option>
+            <option value="Ireland">Ireland</option>
+          </Select>
         </div>
-        <Select label="Delivery" name="delivery" defaultValue="standard">
-          <option value="standard">Standard (2–5 days)</option>
-          <option value="pickup">Pickup in {CONTACT.city}</option>
+        <Select
+          label="Delivery"
+          name="delivery"
+          value={delivery}
+          onChange={(event) => onDeliveryChange(event.target.value)}
+        >
+          <option value="standard">UK standard · {formatPrice(UK_SHIPPING_GBP)}</option>
+          <option value="ireland">Ireland · {formatPrice(IRELAND_SHIPPING_GBP)}</option>
+          <option value="pickup">Pickup in {CONTACT.city} · Free</option>
         </Select>
 
         <Textarea label="Gift note (optional)" name="note" placeholder="Happy birthday…" />

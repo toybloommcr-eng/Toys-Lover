@@ -3,7 +3,7 @@ export const SITE_NAME = "Toy Bloom";
 export const SITE_TAGLINE = "Play. Learn. Grow Together.";
 
 export const SITE_DESCRIPTION =
-  "Toy Bloom is a UK toy store for families — age-appropriate play, safe materials, and gifts that spark curiosity. Free UK shipping over £60.";
+  "Toy Bloom is a UK toy store for families — age-appropriate play, safe materials, and gifts that spark curiosity. UK shipping £3.99, Ireland £10.";
 
 export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || "https://toybloom.co.uk"
