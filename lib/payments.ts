@@ -12,37 +12,99 @@ export const PAYMENT_ACCOUNTS = {
   },
 };
 
-/** Live Toy Bloom Payment Link (acct_1UReoL1hBb7OocMn). Public URL, not a secret. */
+/** Live Toy Bloom Payment Link (acct_1UReoL1hBb7OocMn). Unused leftover; checkout and Pay Now do not call this. */
 const LIVE_STRIPE_PAYMENT_LINK = "https://buy.stripe.com/14AcMXaxigANeuIbtSb7y00";
 
-export function stripePaymentLink(): string {
-  const fromEnv = (process.env.NEXT_PUBLIC_STRIPE_PAYMENT_LINK || "").trim();
-  if (fromEnv.startsWith("https://") && !fromEnv.includes("/test_")) {
-    return fromEnv;
+export const TOYBLOOM_PAY_API = "https://toybloom-dashboard.netlify.app/api/s/toybloom/pay";
+
+export type PayItem = { id?: string; slug: string; quantity: number };
+
+export type PayCheckoutRequest = {
+  kind: "checkout";
+  items: PayItem[];
+  delivery: string;
+  country?: string;
+  postcode?: string;
+  email?: string;
+};
+
+export type PayDepositRequest = {
+  kind: "deposit";
+  amountGbp: number;
+  reason: string;
+  note?: string;
+  email?: string;
+};
+
+export type PaySuccess = {
+  url: string;
+  amountGbp: number;
+  amountTotal: number;
+  currency: string;
+};
+
+function isStripeCheckoutUrl(url: string): boolean {
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === "https:" && parsed.hostname === "checkout.stripe.com";
+  } catch {
+    return false;
   }
-  return LIVE_STRIPE_PAYMENT_LINK;
 }
 
-/** Build a Stripe Payment Link URL with deposit/cart amount in pence. */
-export function buildStripeCheckoutUrl(options: {
-  email?: string;
-  amountGbp?: number;
-  reference?: string;
-}): string {
-  const stripeLink = stripePaymentLink();
-  if (!stripeLink.startsWith("https://")) {
-    throw new Error("Stripe Payment Link is not configured.");
+/** Compare the on-page total in pounds with Stripe's amount_total in pence. */
+export function totalsMatch(pageGbp: number, amountTotalPence: number): boolean {
+  return Math.round(pageGbp * 100) === Math.round(amountTotalPence);
+}
+
+/**
+ * Start a locked Stripe Checkout Session via the Toy Bloom dashboard.
+ * Does not fall back to a Payment Link. Throws a user-facing Error on failure.
+ */
+export async function startToyBloomPay(
+  body: PayCheckoutRequest | PayDepositRequest,
+): Promise<PaySuccess> {
+  let res: Response;
+  try {
+    res = await fetch(TOYBLOOM_PAY_API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+  } catch {
+    throw new Error("We could not start checkout. Please check your connection and try again.");
   }
-  const url = new URL(stripeLink);
-  url.searchParams.set("locale", "en-GB");
-  if (options.email) {
-    url.searchParams.set("prefilled_email", options.email);
+
+  let json: {
+    url?: string;
+    amountGbp?: number;
+    amountTotal?: number;
+    currency?: string;
+    error?: string;
+  } = {};
+  try {
+    json = (await res.json()) as typeof json;
+  } catch {
+    throw new Error("Checkout could not be started. Please try again.");
   }
-  if (options.amountGbp && Number.isFinite(options.amountGbp) && options.amountGbp >= 1) {
-    url.searchParams.set("prefilled_amount", String(Math.round(options.amountGbp * 100)));
+
+  if (!res.ok || !json.url) {
+    throw new Error(json.error || "Checkout could not be started. Please try again.");
   }
-  if (options.reference) {
-    url.searchParams.set("client_reference_id", options.reference.slice(0, 200));
+  if (!isStripeCheckoutUrl(json.url)) {
+    throw new Error("Checkout could not be started. Please try again.");
   }
-  return url.toString();
+
+  const amountGbp = Number(json.amountGbp);
+  const amountTotal = Number(json.amountTotal);
+  if (!Number.isFinite(amountGbp) || !Number.isFinite(amountTotal) || amountTotal < 100) {
+    throw new Error("Checkout could not be started. Please try again.");
+  }
+
+  return {
+    url: json.url,
+    amountGbp,
+    amountTotal,
+    currency: json.currency || "gbp",
+  };
 }

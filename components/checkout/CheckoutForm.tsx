@@ -6,13 +6,12 @@ import { useCart } from "@/lib/context/CartContext";
 import { cartSubtotal, resolveCartLines } from "@/lib/cart-lines";
 import { formatPrice, isPriceOnRequest, toTitleCase } from "@/lib/utils";
 import { CONTACT } from "@/lib/constants";
-import { buildStripeCheckoutUrl } from "@/lib/payments";
+import { startToyBloomPay, totalsMatch } from "@/lib/payments";
 import {
   IRELAND_SHIPPING_GBP,
   UK_SHIPPING_GBP,
   isRepublicOfIreland,
   shippingGbp,
-  shippingRefTag,
 } from "@/lib/shipping";
 import { Input, Select, Textarea } from "@/components/ui/Input";
 import { Button } from "@/components/ui/Button";
@@ -21,31 +20,6 @@ const methodLabel: Record<string, string> = {
   stripe: "Stripe",
   card: "Credit / debit card",
 };
-
-/**
- * Stripe Payment Links only accept letters, digits, "-" and "_" (max 200 chars) in
- * client_reference_id; anything else is silently dropped. Format:
- *   <slug>_x<qty>__<slug>_x<qty>[__more][__pickup]
- * Name, phone and address are collected by Stripe itself.
- */
-const REF_MAX = 200;
-function itemsRef(items: { slug: string; quantity: number }[], extra: string[] = []) {
-  const tail = extra.map((t) => `__${t}`).join("");
-  const parts = items.map(({ slug, quantity }) => {
-    const s = slug.replace(/[^A-Za-z0-9-]/g, "-") || "item";
-    return `${s}_x${Math.max(1, Math.floor(quantity) || 1)}`;
-  });
-  const full = parts.join("__") + tail;
-  if (full.length <= REF_MAX) return full;
-  const more = "__more" + tail;
-  let out = "";
-  for (const p of parts) {
-    const next = out ? `${out}__${p}` : p;
-    if (next.length + more.length > REF_MAX) break;
-    out = next;
-  }
-  return ((out || "items") + more).slice(0, REF_MAX);
-}
 
 export function CheckoutForm({ method = "stripe" }: { method?: string }) {
   const { items } = useCart();
@@ -90,7 +64,7 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
   return (
     <form
       className="grid gap-8 lg:grid-cols-[1fr_20rem]"
-      onSubmit={(event) => {
+      onSubmit={async (event) => {
         event.preventDefault();
         setError("");
         setBusy(true);
@@ -101,11 +75,9 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
           const phone = String(form.get("phone") || "").trim();
           const street = String(form.get("street") || "").trim();
           const city = String(form.get("city") || "").trim();
-          const region = String(form.get("region") || "").trim();
           const postcode = String(form.get("postcode") || "").trim().toUpperCase();
           const country = String(form.get("country") || "").trim();
           const delivery = String(form.get("delivery") || "standard").trim();
-          const note = String(form.get("note") || "").trim();
           const chargedShipping = shippingGbp({ delivery, country, postcode });
           const chargedTotal = subtotal + chargedShipping;
           if (name.length < 2) throw new Error("Please enter your full name.");
@@ -122,16 +94,21 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
           }
           if (country.length < 2) throw new Error("Please enter the shipping country.");
           if (chargedTotal < 1) throw new Error("Add a priced item before paying.");
-          window.location.assign(
-            buildStripeCheckoutUrl({
-              email,
-              amountGbp: chargedTotal,
-              reference: itemsRef(
-                lines.map(({ product, quantity }) => ({ slug: product.slug, quantity })),
-                shippingRefTag(delivery, country, postcode),
-              ),
-            }),
-          );
+
+          const pay = await startToyBloomPay({
+            kind: "checkout",
+            email,
+            items: lines.map(({ product, quantity }) => ({ slug: product.slug, quantity })),
+            delivery,
+            country,
+            postcode,
+          });
+          if (!totalsMatch(chargedTotal, pay.amountTotal)) {
+            throw new Error(
+              `The payable total is ${formatPrice(pay.amountTotal / 100)}, which is different from the amount on this page. Please refresh and try again.`,
+            );
+          }
+          window.location.assign(pay.url);
         } catch (err) {
           setError(err instanceof Error ? err.message : "Payment could not be started.");
           setBusy(false);
@@ -192,7 +169,7 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
         <div className="flex items-start gap-2 rounded-2xl bg-mint-50 p-4 text-sm text-mint-800">
           <Lock className="mt-0.5 h-4 w-4 shrink-0" />
           <p>
-            After your shipping address is filled in, you finish on {payName}’s official checkout so we never see full card data.
+            After your shipping address is filled in, you finish on {payName}’s official checkout so we never see full card data. The amount is fixed and cannot be changed on Stripe.
           </p>
         </div>
       </div>

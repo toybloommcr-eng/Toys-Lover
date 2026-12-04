@@ -8,7 +8,8 @@ import {
   DEFAULT_DEPOSIT_GBP,
   DEPOSIT_PRESETS_GBP,
   PAYMENT_ACCOUNTS,
-  buildStripeCheckoutUrl,
+  startToyBloomPay,
+  totalsMatch,
 } from "@/lib/payments";
 import { cn, formatPrice } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
@@ -100,26 +101,24 @@ export function DepositPayForm() {
           if (postcode.length < 5) throw new Error("Please enter a valid UK postcode.");
           if (country.length < 2) throw new Error("Please enter the shipping country.");
           if (!effectiveAmount || effectiveAmount < 1) throw new Error("Enter a deposit of at least £1.");
+          if (effectiveAmount > 10000) throw new Error("Please enter a deposit of £10,000 or less.");
 
-          // Stripe only accepts letters, digits, "-" and "_" here; name, phone and address are collected by Stripe.
           const reasonText = String(form.get("reason") || "").trim();
           if (reasonText.length < 3) throw new Error("Please tell us what you are paying for.");
-          const reasonSlug = reasonText
-            .toLowerCase()
-            .normalize("NFKD")
-            .replace(/[^a-z0-9]+/g, "-")
-            .replace(/^-+|-+$/g, "")
-            .slice(0, 150)
-            .replace(/-+$/g, "");
-          const reference = reasonSlug ? "deposit__" + reasonSlug : "deposit";
 
-          window.location.assign(
-            buildStripeCheckoutUrl({
-              email,
-              amountGbp: effectiveAmount,
-              reference,
-            }),
-          );
+          const pay = await startToyBloomPay({
+            kind: "deposit",
+            email,
+            amountGbp: effectiveAmount,
+            reason: reasonText,
+            note,
+          });
+          if (!totalsMatch(effectiveAmount, pay.amountTotal)) {
+            throw new Error(
+              `The payable total is ${formatPrice(pay.amountTotal / 100)}, which is different from the amount you entered. Please check the amount and try again.`,
+            );
+          }
+          window.location.assign(pay.url);
         } catch (err) {
           setError(err instanceof Error ? err.message : "Payment could not be started.");
           setBusy(false);
@@ -196,10 +195,17 @@ export function DepositPayForm() {
           </div>
         </div>
 
+        <Input
+          label="What are you paying for?"
+          name="reason"
+          required
+          placeholder="Order number, product name, or deposit reason"
+        />
+
         <Textarea
           label="Order note (optional)"
           name="note"
-          placeholder="Order reference, gift message, or what the deposit is for…"
+          placeholder="Gift message or anything else we should know…"
           className="min-h-[100px]"
         />
       </div>
@@ -210,7 +216,7 @@ export function DepositPayForm() {
           Pay with Stripe
         </h2>
         <p className="text-sm text-teal-100">
-          You’ll finish on Stripe’s own secure checkout — same pattern as professional UK shops.
+          You’ll finish on Stripe’s own secure checkout — the amount you enter here is fixed and cannot be changed on Stripe.
         </p>
 
         <div className="flex items-center gap-3 rounded-2xl border-2 border-sun-300 bg-white p-4 text-ink-900 shadow-soft">
