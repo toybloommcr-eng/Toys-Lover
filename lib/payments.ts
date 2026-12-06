@@ -15,7 +15,10 @@ export const PAYMENT_ACCOUNTS = {
 /** Live Toy Bloom Payment Link (acct_1UReoL1hBb7OocMn). Unused leftover; checkout and Pay Now do not call this. */
 const LIVE_STRIPE_PAYMENT_LINK = "https://buy.stripe.com/14AcMXaxigANeuIbtSb7y00";
 
-export const TOYBLOOM_PAY_API = "https://toybloom-dashboard.netlify.app/api/s/toybloom/pay";
+/** Toy Bloom dashboard (Cloudflare Worker) that creates the Stripe Checkout Sessions. Moving the dashboard = change this one line. */
+export const TOYBLOOM_DASHBOARD_URL = "https://toybloom-dashboard.toybloommcr.workers.dev";
+
+export const TOYBLOOM_PAY_API = `${TOYBLOOM_DASHBOARD_URL}/api/s/toybloom/pay`;
 
 export type PayItem = { id?: string; slug: string; quantity: number };
 
