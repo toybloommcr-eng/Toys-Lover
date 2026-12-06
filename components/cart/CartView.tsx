@@ -9,6 +9,7 @@ import { formatPrice, isPriceOnRequest, toTitleCase } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { IRELAND_SHIPPING_GBP, UK_SHIPPING_GBP } from "@/lib/shipping";
 import { ToyPhoto } from "@/components/ui/ToyPhoto";
+import { ItemCode } from "@/components/product/ItemCode";
 
 export function CartView() {
   const { items, updateQuantity, removeItem, itemCount } = useCart();
@@ -52,6 +53,7 @@ export function CartView() {
                 {toTitleCase(product.name)}
               </Link>
               <p className="text-sm text-ink-400">{product.brand}</p>
+              <ItemCode sku={product.sku} />
               <p className="mt-1 font-semibold">{isPriceOnRequest(product) ? "Price on request" : formatPrice(product.price)}</p>
               <div className="mt-3 flex flex-wrap items-center gap-3">
                 <div className="inline-flex items-center rounded-full border border-ink-200">

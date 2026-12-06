@@ -44,6 +44,7 @@ export function crmToProduct(p: CrmProduct): Product {
     moqLabel,
     priceTBC: p.priceTBC ? true : undefined,
     stock: Math.max(0, Number(p.stock) || 0),
+    sku: typeof p.sku === "string" && p.sku.trim() ? p.sku.trim() : undefined,
   };
 }
 

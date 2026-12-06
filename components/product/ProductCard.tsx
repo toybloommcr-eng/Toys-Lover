@@ -5,6 +5,7 @@ import { getCategory } from "@/lib/data/categories";
 import { listingPrice, minOrderLabel, toTitleCase } from "@/lib/utils";
 import { Badge } from "@/components/ui/Badge";
 import { AddButton, WishButton } from "@/components/product/ProductCardActions";
+import { ItemCode } from "@/components/product/ItemCode";
 
 export function ProductCard({ product }: { product: Product }) {
   const category = getCategory(product.categorySlug);
@@ -46,6 +47,7 @@ export function ProductCard({ product }: { product: Product }) {
             {toTitleCase(displayName)}
           </Link>
         </h3>
+        <ItemCode sku={product.sku} />
         <p className="w-fit max-w-full rounded-full bg-teal-50 px-2 py-0.5 text-[11px] font-bold leading-snug text-teal-800">
           {minOrderLabel(product)}
         </p>

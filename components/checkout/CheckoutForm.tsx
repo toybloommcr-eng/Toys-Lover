@@ -182,6 +182,7 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
             <li key={product.slug} className="flex justify-between gap-3">
               <span>
                 {toTitleCase(product.name)} × {quantity}
+                {product.sku ? <span className="block text-[11px] font-semibold text-ink-400">Item code: {product.sku}</span> : null}
               </span>
               <span>{isPriceOnRequest(product) ? "Price on request" : formatPrice(product.price * quantity)}</span>
             </li>

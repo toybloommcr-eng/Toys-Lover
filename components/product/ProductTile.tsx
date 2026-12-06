@@ -3,6 +3,7 @@ import Image from "next/image";
 import type { Product } from "@/lib/types";
 import { listingPrice, minOrderLabel, toTitleCase } from "@/lib/utils";
 import { WishButton } from "@/components/product/ProductCardActions";
+import { ItemCode } from "@/components/product/ItemCode";
 
 export function ProductTile({ product }: { product: Product }) {
   const price = listingPrice(product);
@@ -36,6 +37,7 @@ export function ProductTile({ product }: { product: Product }) {
             {toTitleCase(product.name)}
           </Link>
         </h3>
+        <ItemCode sku={product.sku} className="mt-0.5" />
         <p className="mt-1 line-clamp-2 break-words text-[11px] font-bold leading-snug text-teal-800">
           {minOrderLabel(product)}
         </p>

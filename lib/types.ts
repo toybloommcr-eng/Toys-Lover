@@ -39,6 +39,8 @@ export interface Product {
   /** Wholesale line with no confirmed unit price. Do not render £0.00. */
   priceTBC?: boolean;
   stock: number;
+  /** Short unique item code from the Toy Bloom dashboard, e.g. TB-0001. */
+  sku?: string;
 }
 
 export interface BlogPost {

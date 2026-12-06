@@ -16,6 +16,7 @@ import { ProductGallery } from "@/components/product/ProductGallery";
 import { ProductActions } from "@/components/product/ProductActions";
 import { ProductTabs } from "@/components/product/ProductTabs";
 import { ProductGrid } from "@/components/product/ProductGrid";
+import { ItemCode } from "@/components/product/ItemCode";
 
 type Props = { params: { slug: string } };
 
@@ -67,7 +68,7 @@ export default function ProductPage({ params }: Props) {
     name: product.name,
     image: product.images.map((src) => `${SITE_URL}${src}`),
     description: product.description,
-    sku: product.slug,
+    sku: product.sku || product.slug,
     brand: { "@type": "Brand", name: product.brand },
     category: category?.name,
     offers: {
@@ -96,6 +97,7 @@ export default function ProductPage({ params }: Props) {
             <h1 className="heading-glow mt-2 break-words font-display text-3xl font-extrabold text-ink-900 sm:text-4xl">
               {toTitleCase(product.name)}
             </h1>
+            <ItemCode sku={product.sku} className="mt-1 text-sm" />
             <div className="mt-3 flex flex-wrap items-center gap-3">
               {category ? (
                 <Link href={`/shop/${category.slug}`}>
