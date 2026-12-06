@@ -16,7 +16,7 @@ export const PAYMENT_ACCOUNTS = {
 const LIVE_STRIPE_PAYMENT_LINK = "https://buy.stripe.com/14AcMXaxigANeuIbtSb7y00";
 
 /** Toy Bloom dashboard (Cloudflare Worker) that creates the Stripe Checkout Sessions. Moving the dashboard = change this one line. */
-export const TOYBLOOM_DASHBOARD_URL = "https://toybloom-dashboard.toybloommcr.workers.dev";
+export const TOYBLOOM_DASHBOARD_URL = "https://toybloom-dashboard.ika-perfumes.workers.dev";
 
 export const TOYBLOOM_PAY_API = `${TOYBLOOM_DASHBOARD_URL}/api/s/toybloom/pay`;
 
