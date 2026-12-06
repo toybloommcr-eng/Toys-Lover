@@ -26,10 +26,11 @@ export function Input({ label, hint, id, className, ...props }: InputProps) {
 
 export function Textarea({
   label,
+  hint,
   id,
   className,
   ...props
-}: React.TextareaHTMLAttributes<HTMLTextAreaElement> & { label: string }) {
+}: React.TextareaHTMLAttributes<HTMLTextAreaElement> & { label: string; hint?: string }) {
   const fieldId = id ?? label.toLowerCase().replace(/\s+/g, "-");
 
   return (
@@ -43,6 +44,7 @@ export function Textarea({
         )}
         {...props}
       />
+      {hint ? <span className="text-xs text-ink-400">{hint}</span> : null}
     </label>
   );
 }

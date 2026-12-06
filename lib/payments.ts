@@ -26,6 +26,8 @@ export type PayCheckoutRequest = {
   country?: string;
   postcode?: string;
   email?: string;
+  /** Optional gift note from checkout. Empty is omitted. */
+  giftNote?: string;
 };
 
 export type PayDepositRequest = {

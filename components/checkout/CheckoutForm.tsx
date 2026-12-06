@@ -94,6 +94,7 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
           }
           if (country.length < 2) throw new Error("Please enter the shipping country.");
           if (chargedTotal < 1) throw new Error("Add a priced item before paying.");
+          const giftNote = String(form.get("note") || "").trim().slice(0, 500);
 
           const pay = await startToyBloomPay({
             kind: "checkout",
@@ -102,6 +103,7 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
             delivery,
             country,
             postcode,
+            ...(giftNote ? { giftNote } : {}),
           });
           if (!totalsMatch(chargedTotal, pay.amountTotal)) {
             throw new Error(
@@ -161,7 +163,7 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
           <option value="pickup">Pickup in {CONTACT.city} · Free</option>
         </Select>
 
-        <Textarea label="Gift note (optional)" name="note" placeholder="Happy birthday…" />
+        <Textarea label="Gift note (optional)" name="note" placeholder="Happy birthday…" maxLength={500} hint="Optional. Up to 500 characters. We add this to the order for packing." />
 
         <h2 className="heading-glow font-display text-xl font-extrabold">
           Payment · {toTitleCase(payName)}
