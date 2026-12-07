@@ -15666,7 +15666,7 @@
     "price": 30,
     "costPrice": 0,
     "compareAtPrice": null,
-    "stock": 0,
+    "stock": 120,
     "images": [
       "/images/products/sq-kawaii-squeezy-dumplings.jpg",
       "/images/products/sq-kawaii-squeezy-dumplings-2.jpg",
@@ -15677,7 +15677,7 @@
       "Telegram stock"
     ],
     "active": true,
-    "updatedAt": "2026-12-07T19:17:11.349Z",
+    "updatedAt": "2026-12-07T19:17:34.126Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Telegram stock",
