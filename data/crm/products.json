@@ -20082,7 +20082,7 @@
     "category": "jumbo-squishies",
     "price": 52,
     "compareAtPrice": 60,
-    "stock": 120,
+    "stock": 0,
     "sku": "TB-0539",
     "costPrice": 0,
     "images": [
@@ -20107,7 +20107,7 @@
     "isBestSeller": true,
     "id": "61907972-1151-4310-946b-52757b1f9ccf",
     "slug": "keycraft-the-big-squij-giant-cola-bottle-squishy-znln",
-    "updatedAt": "2026-11-25T16:51:57.274Z",
+    "updatedAt": "2026-12-07T19:03:55.644Z",
     "piecesPerBox": 8,
     "moqLabel": "8 pcs"
   },
