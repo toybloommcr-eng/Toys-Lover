@@ -17556,7 +17556,7 @@
     "category": "squishies",
     "price": 30,
     "compareAtPrice": 36,
-    "stock": 120,
+    "stock": 0,
     "sku": "TB-0464",
     "costPrice": 0,
     "images": [
@@ -17576,7 +17576,7 @@
     "ageRange": "3-5 years",
     "id": "1d416363-16a4-4006-b262-362f106b25ac",
     "slug": "crunchy-strawberry-squishy-mbm1",
-    "updatedAt": "2026-11-23T10:29:13.714Z"
+    "updatedAt": "2026-12-07T18:38:11.912Z"
   },
   {
     "title": "Crunchy Grape Squishy 🍇",
