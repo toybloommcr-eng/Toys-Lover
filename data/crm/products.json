@@ -17959,7 +17959,7 @@
     "category": "squishies",
     "price": 30,
     "compareAtPrice": 36,
-    "stock": 120,
+    "stock": 0,
     "sku": "TB-0478",
     "costPrice": 0,
     "images": [
@@ -17979,7 +17979,7 @@
     "active": true,
     "id": "ead48de2-bb12-4e90-b1c7-76ec67a04aad",
     "slug": "sausage-zmvw",
-    "updatedAt": "2026-11-24T11:49:01.626Z",
+    "updatedAt": "2026-12-07T18:34:10.581Z",
     "isBestSeller": true,
     "isNew": true,
     "ageRange": "3-5 years",
