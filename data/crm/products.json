@@ -17584,7 +17584,7 @@
     "category": "squishies",
     "price": 30,
     "compareAtPrice": 36,
-    "stock": 120,
+    "stock": 0,
     "sku": "TB-0465",
     "costPrice": 0,
     "images": [
@@ -17607,7 +17607,7 @@
     "isBestSeller": true,
     "id": "2537cf46-9d73-4ad0-84d1-fe5d1346d2e5",
     "slug": "crunchy-grape-squishy-8q0m",
-    "updatedAt": "2026-11-23T10:32:01.174Z"
+    "updatedAt": "2026-12-07T18:37:48.844Z"
   },
   {
     "title": "24-Day Highland Cow Magic Calendar 🐮 – Advent Calendar**",
