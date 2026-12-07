@@ -23084,7 +23084,7 @@
     "category": "squishies",
     "price": 12,
     "compareAtPrice": null,
-    "stock": 120,
+    "stock": 0,
     "sku": "TB-0644",
     "costPrice": 0,
     "images": [
@@ -23100,7 +23100,7 @@
     "piecesPerBox": 10,
     "id": "db8100e5-263b-4cb8-a52a-f281289a951d",
     "slug": "scrunchems-squishy-dumpling-vending-machine-10-squishies-oblp",
-    "updatedAt": "2026-11-27T15:28:27.766Z"
+    "updatedAt": "2026-12-07T18:26:00.380Z"
   },
   {
     "title": "Scrunchems Big Pickle – Super-Sized Squishy (6 PCS)",
