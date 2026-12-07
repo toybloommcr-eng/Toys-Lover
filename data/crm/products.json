@@ -14633,7 +14633,7 @@
     "price": 39,
     "costPrice": 0,
     "compareAtPrice": 45,
-    "stock": 120,
+    "stock": 0,
     "images": [
       "/products/1795624866464-qbdm1l.jpg",
       "/products/1795624868802-9exz74.jpg"
@@ -14650,7 +14650,7 @@
       "Toy Bloom."
     ],
     "active": true,
-    "updatedAt": "2026-11-25T16:42:00.309Z",
+    "updatedAt": "2026-12-07T19:05:33.812Z",
     "ageRange": "3-5 years",
     "brand": "Unbranded ",
     "theme": "Telegram stock",
