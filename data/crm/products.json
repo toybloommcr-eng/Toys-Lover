@@ -19642,7 +19642,7 @@
     "category": "jumbo-squishies",
     "price": 51,
     "compareAtPrice": 60,
-    "stock": 120,
+    "stock": 0,
     "sku": "TB-0526",
     "costPrice": 0,
     "images": [
@@ -19668,7 +19668,7 @@
     "isNew": true,
     "id": "b157844e-5cca-4d54-ac97-afa37d71379c",
     "slug": "crunchy-duck-squishy-sensory-fidget-toy-560r",
-    "updatedAt": "2026-11-25T13:51:52.297Z"
+    "updatedAt": "2026-12-07T19:05:18.147Z"
   },
   {
     "title": "Jumbo Crunchy Highland Cow Squishy",
