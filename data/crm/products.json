@@ -19808,7 +19808,7 @@
     "category": "jumbo-squishies",
     "price": 36,
     "compareAtPrice": 42,
-    "stock": 120,
+    "stock": 0,
     "sku": "TB-0531",
     "costPrice": 0,
     "images": [
@@ -19833,7 +19833,7 @@
     "isBestSeller": true,
     "id": "9e1b465e-68be-4c04-a1b7-1309ce4b9c87",
     "slug": "jumbo-christmas-gift-box-squishy-anss",
-    "updatedAt": "2026-11-25T13:56:45.988Z"
+    "updatedAt": "2026-12-07T19:04:25.647Z"
   },
   {
     "title": "Jumbo Cheese Squishy",
