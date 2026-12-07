@@ -15286,7 +15286,7 @@
     "price": 30,
     "costPrice": 0,
     "compareAtPrice": null,
-    "stock": 120,
+    "stock": 0,
     "images": [
       "/images/products/telegram/tg-trendy-vaseline-cheese-3660-1.webp",
       "/images/products/telegram/tg-trendy-vaseline-cheese-3660-2.webp",
@@ -15297,7 +15297,7 @@
       "Telegram stock"
     ],
     "active": true,
-    "updatedAt": "2026-11-22T12:49:07.889Z",
+    "updatedAt": "2026-12-07T19:06:57.754Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Telegram stock",
