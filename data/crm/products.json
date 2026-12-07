@@ -14234,7 +14234,7 @@
     "price": 24,
     "costPrice": 0,
     "compareAtPrice": null,
-    "stock": 120,
+    "stock": 0,
     "images": [
       "/images/products/tg-new-dumpling-small-36.jpg",
       "/images/products/tg-new-dumpling-small-36-2.jpg"
@@ -14244,7 +14244,7 @@
       "Telegram stock"
     ],
     "active": true,
-    "updatedAt": "2026-11-22T12:53:59.162Z",
+    "updatedAt": "2026-12-07T19:18:00.046Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Telegram stock",
