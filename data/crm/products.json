@@ -19676,7 +19676,7 @@
     "category": "jumbo-squishies",
     "price": 51,
     "compareAtPrice": 60,
-    "stock": 120,
+    "stock": 0,
     "sku": "TB-0527",
     "costPrice": 0,
     "images": [
@@ -19701,7 +19701,7 @@
     "isNew": true,
     "id": "1490a7a7-c4b4-459b-8c41-0b232bf379ac",
     "slug": "jumbo-crunchy-highland-cow-squishy-paes",
-    "updatedAt": "2026-11-25T13:40:09.584Z"
+    "updatedAt": "2026-12-08T19:10:02.377Z"
   },
   {
     "title": "Jumbo Crunchy Strawberry Squishy",
