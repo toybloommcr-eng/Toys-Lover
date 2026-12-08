@@ -14708,7 +14708,7 @@
     "price": 15,
     "costPrice": 0,
     "compareAtPrice": null,
-    "stock": 120,
+    "stock": 0,
     "images": [
       "/images/products/telegram/tg-puffer-ball-squishy-in-character-3513-1.webp",
       "/images/products/telegram/tg-puffer-ball-squishy-in-character-3513-2.webp",
@@ -14722,7 +14722,7 @@
       "Telegram stock"
     ],
     "active": true,
-    "updatedAt": "2026-11-22T17:09:30.107Z",
+    "updatedAt": "2026-12-08T19:08:43.896Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Telegram stock",
