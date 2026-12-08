@@ -14852,7 +14852,7 @@
     "price": 18,
     "costPrice": 0,
     "compareAtPrice": 36,
-    "stock": 120,
+    "stock": 0,
     "images": [
       "/images/products/telegram/tg-lububu-squishy-2083-1.webp",
       "/images/products/telegram/tg-lububu-squishy-2083-2.webp",
@@ -14867,7 +14867,7 @@
       "Telegram stock"
     ],
     "active": true,
-    "updatedAt": "2026-11-22T17:07:21.567Z",
+    "updatedAt": "2026-12-08T19:07:09.969Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Telegram stock",
