@@ -25891,5 +25891,32 @@
     "id": "d16ce3d9-8873-4978-8461-bcf19f88900f",
     "slug": "dumpling-k-pop-lvxv",
     "updatedAt": "2026-12-08T19:33:55.329Z"
+  },
+  {
+    "title": "Christmas Santa",
+    "description": "10 different style of Santa with all discription minimum 10",
+    "category": "seasonal",
+    "price": 55,
+    "compareAtPrice": 75,
+    "stock": 1200,
+    "sku": "TB-0769",
+    "costPrice": 0,
+    "images": [
+      "/products/1796758474675-yfgcqx.jpg",
+      "/products/1796758477916-ywd7l8.jpg",
+      "/products/1796758481332-cic4xp.jpg",
+      "/products/1796758484593-r2cdp9.jpg",
+      "/products/1796758487492-jd1xps.jpg",
+      "/products/1796758490785-ct3nmb.jpg",
+      "/products/1796758493903-216or0.jpg",
+      "/products/1796758496716-tvw7yu.jpg",
+      "/products/1796758499699-n4nht6.jpg",
+      "/products/1796758502877-wot5am.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "f300d067-c934-4bbd-ae3a-4617d8435cbe",
+    "slug": "christmas-santa-u010",
+    "updatedAt": "2026-12-08T19:36:10.448Z"
   }
 ]
