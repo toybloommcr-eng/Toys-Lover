@@ -26009,5 +26009,23 @@
     "id": "619c0549-9a2c-42e1-adc1-f76ed1f5e488",
     "slug": "vaseline-light-up-bottle-5tsw",
     "updatedAt": "2026-12-08T19:43:21.100Z"
+  },
+  {
+    "title": "New games for kids",
+    "description": "pack of 12",
+    "category": "board-games",
+    "price": 24,
+    "compareAtPrice": 36,
+    "stock": 120,
+    "sku": "TB-0775",
+    "costPrice": 0,
+    "images": [
+      "/products/1796759035048-ojphe2.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "2852ed48-0bef-4ae6-b584-6c7e10a1e383",
+    "slug": "new-games-for-kids-f0vb",
+    "updatedAt": "2026-12-08T19:44:52.864Z"
   }
 ]
