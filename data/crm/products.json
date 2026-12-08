@@ -25815,5 +25815,23 @@
     "id": "d9d58122-db74-4e6e-9b1d-ce13b863992e",
     "slug": "croc-charm-bag-vtlj",
     "updatedAt": "2026-12-08T19:26:28.574Z"
+  },
+  {
+    "title": "Little monkey",
+    "description": "minimum 6pic",
+    "category": "plush-soft-toys",
+    "price": 5.5,
+    "compareAtPrice": 7.5,
+    "stock": 120,
+    "sku": "TB-0765",
+    "costPrice": 0,
+    "images": [
+      "/products/1796758021999-ho18q3.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "67701c02-f871-42de-b22b-4f3c2742c92d",
+    "slug": "little-monkey-ffnf",
+    "updatedAt": "2026-12-08T19:28:07.856Z"
   }
 ]
