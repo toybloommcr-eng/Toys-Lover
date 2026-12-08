@@ -25871,5 +25871,25 @@
     "id": "a8979246-1a3e-4445-b4df-9fb02d889dcd",
     "slug": "jumbo-rainbow-dumpling-15im",
     "updatedAt": "2026-12-08T19:32:09.434Z"
+  },
+  {
+    "title": "Dumpling k pop",
+    "description": "new k pop sugar dumpling pack of 12",
+    "category": "squishies",
+    "price": 42,
+    "compareAtPrice": 60,
+    "stock": 120,
+    "sku": "TB-0768",
+    "costPrice": 0,
+    "images": [
+      "/products/1796758362919-m0rvmr.jpg",
+      "/products/1796758366595-efjitx.jpg",
+      "/products/1796758369955-kipt35.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "d16ce3d9-8873-4978-8461-bcf19f88900f",
+    "slug": "dumpling-k-pop-lvxv",
+    "updatedAt": "2026-12-08T19:33:55.329Z"
   }
 ]
