@@ -25851,5 +25851,25 @@
     "id": "bd53bef9-b178-4dea-9625-66efac07a105",
     "slug": "brain-rot-plush-toy-figure-ywur",
     "updatedAt": "2026-12-08T19:29:53.855Z"
+  },
+  {
+    "title": "Jumbo rainbow dumpling",
+    "description": "",
+    "category": "squishies",
+    "price": 6.5,
+    "compareAtPrice": 8.5,
+    "stock": 120,
+    "sku": "TB-0767",
+    "costPrice": 0,
+    "images": [
+      "/products/1796758286453-92x0dv.jpg",
+      "/products/1796758288971-4a2blc.jpg",
+      "/products/1796758291387-fv7263.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "a8979246-1a3e-4445-b4df-9fb02d889dcd",
+    "slug": "jumbo-rainbow-dumpling-15im",
+    "updatedAt": "2026-12-08T19:32:09.434Z"
   }
 ]
