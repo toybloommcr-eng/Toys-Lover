@@ -25780,5 +25780,23 @@
     "id": "098344aa-021d-49e1-b2d9-03668b805164",
     "slug": "city-construction-vehicle-6-in-a-pack-mmki",
     "updatedAt": "2026-11-30T12:13:27.618Z"
+  },
+  {
+    "title": "Butter big round squishy",
+    "description": "new round shape butter foam squishy",
+    "category": "butter-squishies",
+    "price": 24,
+    "compareAtPrice": 42,
+    "stock": 120,
+    "sku": "TB-0761",
+    "costPrice": 2,
+    "images": [
+      "/products/1796757323764-vaemfr.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "b3e09e25-52b6-45b2-adb1-de962e472116",
+    "slug": "butter-big-round-squishy-zm2w",
+    "updatedAt": "2026-12-08T19:15:32.244Z"
   }
 ]
