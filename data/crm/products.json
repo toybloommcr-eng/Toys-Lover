@@ -14482,7 +14482,7 @@
     "price": 24,
     "costPrice": 0,
     "compareAtPrice": null,
-    "stock": 120,
+    "stock": 0,
     "images": [
       "/images/products/telegram/tg-sugar-peanut-with-individual-packaging-3663-1.webp",
       "/images/products/telegram/tg-sugar-peanut-with-individual-packaging-3663-2.webp",
@@ -14493,7 +14493,7 @@
       "Telegram stock"
     ],
     "active": true,
-    "updatedAt": "2026-11-22T12:53:09.919Z",
+    "updatedAt": "2026-12-08T19:01:35.629Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Telegram stock",
