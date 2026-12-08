@@ -25778,5 +25778,24 @@
     "id": "b0f97344-3d22-4a75-9d53-c8454416171f",
     "slug": "scrunchie-butter-m9fd",
     "updatedAt": "2026-12-08T19:18:07.751Z"
+  },
+  {
+    "title": "Jumbo Russko donut",
+    "description": "pack of 6 minimum",
+    "category": "squishies",
+    "price": 33,
+    "compareAtPrice": 39,
+    "stock": 120,
+    "sku": "TB-0763",
+    "costPrice": 0,
+    "images": [
+      "/products/1796757608280-zcsdzp.jpg",
+      "/products/1796757611138-ofkk1u.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "84019a75-41a0-4c8f-90e5-18fcf5211943",
+    "slug": "jumbo-russko-donut-rgg2",
+    "updatedAt": "2026-12-08T19:21:55.473Z"
   }
 ]
