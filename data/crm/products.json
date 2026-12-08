@@ -26063,5 +26063,23 @@
     "id": "082ac029-622c-4f97-af55-0d8c8c1f1182",
     "slug": "bubble-gun-bazooka-8s7h",
     "updatedAt": "2026-12-08T19:47:52.117Z"
+  },
+  {
+    "title": "Bubble gun",
+    "description": "pack of 6",
+    "category": "bubble-blowers",
+    "price": 21,
+    "compareAtPrice": 27,
+    "stock": 120,
+    "sku": "TB-0778",
+    "costPrice": 0,
+    "images": [
+      "/products/1796759302744-23l7cm.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "d64a628b-6a8a-4385-bd14-d88a871b1b90",
+    "slug": "bubble-gun-8d7f",
+    "updatedAt": "2026-12-08T19:49:08.403Z"
   }
 ]
