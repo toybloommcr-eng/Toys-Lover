@@ -26027,5 +26027,23 @@
     "id": "2852ed48-0bef-4ae6-b584-6c7e10a1e383",
     "slug": "new-games-for-kids-f0vb",
     "updatedAt": "2026-12-08T19:44:52.864Z"
+  },
+  {
+    "title": "Bubble wand",
+    "description": "pack of 12",
+    "category": "squishies",
+    "price": 42,
+    "compareAtPrice": 60,
+    "stock": 120,
+    "sku": "TB-0776",
+    "costPrice": 0,
+    "images": [
+      "/products/1796759139648-4pspei.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "ccd2aec9-3fab-4f7f-98d5-d413a4477a49",
+    "slug": "bubble-wand-5tks",
+    "updatedAt": "2026-12-08T19:46:12.166Z"
   }
 ]
