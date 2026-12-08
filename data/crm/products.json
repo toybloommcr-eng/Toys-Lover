@@ -26099,5 +26099,23 @@
     "id": "ad6b1108-2da8-48ad-9e6d-81b036936f4b",
     "slug": "smoke-train-with-sound-cs2d",
     "updatedAt": "2026-12-08T19:50:28.576Z"
+  },
+  {
+    "title": "Bubble gun character",
+    "description": "pack of 12",
+    "category": "bubble-blowers",
+    "price": 42,
+    "compareAtPrice": 60,
+    "stock": 120,
+    "sku": "TB-0780",
+    "costPrice": 0,
+    "images": [
+      "/products/1796759461585-5eobkt.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "945578af-93e5-4878-a550-f7d596ec7a91",
+    "slug": "bubble-gun-character-24sr",
+    "updatedAt": "2026-12-08T19:51:40.090Z"
   }
 ]
