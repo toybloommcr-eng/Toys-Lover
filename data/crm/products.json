@@ -25797,5 +25797,23 @@
     "id": "84019a75-41a0-4c8f-90e5-18fcf5211943",
     "slug": "jumbo-russko-donut-rgg2",
     "updatedAt": "2026-12-08T19:21:55.473Z"
+  },
+  {
+    "title": "Croc charm bag",
+    "description": "",
+    "category": "novelty-keyrings",
+    "price": 30,
+    "compareAtPrice": null,
+    "stock": 0,
+    "sku": "TB-0764",
+    "costPrice": 0,
+    "images": [
+      "/products/1796757938257-ket5us.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "d9d58122-db74-4e6e-9b1d-ce13b863992e",
+    "slug": "croc-charm-bag-vtlj",
+    "updatedAt": "2026-12-08T19:26:28.574Z"
   }
 ]
