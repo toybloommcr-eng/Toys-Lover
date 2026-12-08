@@ -25918,5 +25918,24 @@
     "id": "f300d067-c934-4bbd-ae3a-4617d8435cbe",
     "slug": "christmas-santa-u010",
     "updatedAt": "2026-12-08T19:36:10.448Z"
+  },
+  {
+    "title": "Vaseline light up apple",
+    "description": "light up Christmas new addition ",
+    "category": "squishies",
+    "price": 54,
+    "compareAtPrice": 72,
+    "stock": 120,
+    "sku": "TB-0770",
+    "costPrice": 0,
+    "images": [
+      "/products/1796758611760-909m7s.jpg",
+      "/products/1796758614700-ucvtry.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "e4d5908d-c20a-4a62-9ffa-ae2015c8878b",
+    "slug": "vaseline-light-up-apple-sdcf",
+    "updatedAt": "2026-12-08T19:37:48.434Z"
   }
 ]
