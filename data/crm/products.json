@@ -25833,5 +25833,23 @@
     "id": "67701c02-f871-42de-b22b-4f3c2742c92d",
     "slug": "little-monkey-ffnf",
     "updatedAt": "2026-12-08T19:28:07.856Z"
+  },
+  {
+    "title": "Brain rot plush toy figure",
+    "description": "pack of 12",
+    "category": "plush-soft-toys",
+    "price": 3.5,
+    "compareAtPrice": 4.5,
+    "stock": 120,
+    "sku": "TB-0766",
+    "costPrice": 0,
+    "images": [
+      "/products/1796758138739-f6iqym.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "bd53bef9-b178-4dea-9625-66efac07a105",
+    "slug": "brain-rot-plush-toy-figure-ywur",
+    "updatedAt": "2026-12-08T19:29:53.855Z"
   }
 ]
