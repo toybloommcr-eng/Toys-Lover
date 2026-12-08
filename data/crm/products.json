@@ -26081,5 +26081,23 @@
     "id": "d64a628b-6a8a-4385-bd14-d88a871b1b90",
     "slug": "bubble-gun-8d7f",
     "updatedAt": "2026-12-08T19:49:08.403Z"
+  },
+  {
+    "title": "Smoke train with sound",
+    "description": "pack of 6",
+    "category": "squishies",
+    "price": 33,
+    "compareAtPrice": 42,
+    "stock": 120,
+    "sku": "TB-0779",
+    "costPrice": 0,
+    "images": [
+      "/products/1796759396913-40iqhc.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "ad6b1108-2da8-48ad-9e6d-81b036936f4b",
+    "slug": "smoke-train-with-sound-cs2d",
+    "updatedAt": "2026-12-08T19:50:28.576Z"
   }
 ]
