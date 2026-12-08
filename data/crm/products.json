@@ -26045,5 +26045,23 @@
     "id": "ccd2aec9-3fab-4f7f-98d5-d413a4477a49",
     "slug": "bubble-wand-5tks",
     "updatedAt": "2026-12-08T19:46:12.166Z"
+  },
+  {
+    "title": "Bubble gun bazooka",
+    "description": "pack of 12",
+    "category": "bubble-blowers",
+    "price": 42,
+    "compareAtPrice": 60,
+    "stock": 120,
+    "sku": "TB-0777",
+    "costPrice": 0,
+    "images": [
+      "/products/1796759231299-1llh2i.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "082ac029-622c-4f97-af55-0d8c8c1f1182",
+    "slug": "bubble-gun-bazooka-8s7h",
+    "updatedAt": "2026-12-08T19:47:52.117Z"
   }
 ]
