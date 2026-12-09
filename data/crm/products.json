@@ -26161,7 +26161,7 @@
     "category": "squishies",
     "price": 27,
     "compareAtPrice": 36,
-    "stock": 0,
+    "stock": 120,
     "sku": "TB-0783",
     "costPrice": 0,
     "images": [
@@ -26172,6 +26172,6 @@
     "active": true,
     "id": "3fa7bc0f-f699-4b62-abfe-de69630bc729",
     "slug": "new-egg-squishy-stretch-smash-k1wo",
-    "updatedAt": "2026-12-09T19:31:33.877Z"
+    "updatedAt": "2026-12-09T19:31:51.269Z"
   }
 ]
