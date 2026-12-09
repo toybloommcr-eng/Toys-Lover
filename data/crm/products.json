@@ -26180,7 +26180,7 @@
     "category": "squishies",
     "price": 18,
     "compareAtPrice": 27,
-    "stock": 0,
+    "stock": 120,
     "sku": "TB-0784",
     "costPrice": 0,
     "images": [
@@ -26190,6 +26190,6 @@
     "active": true,
     "id": "e2839106-f952-4262-8065-9b02ffa13a3d",
     "slug": "cool-kawal-dough-palz-wntw",
-    "updatedAt": "2026-12-09T19:33:41.565Z"
+    "updatedAt": "2026-12-09T19:33:54.269Z"
   }
 ]
