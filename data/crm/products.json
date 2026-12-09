@@ -26191,5 +26191,23 @@
     "id": "e2839106-f952-4262-8065-9b02ffa13a3d",
     "slug": "cool-kawal-dough-palz-wntw",
     "updatedAt": "2026-12-09T19:33:54.269Z"
+  },
+  {
+    "title": "Vaseline frog",
+    "description": "pack of 12",
+    "category": "squishies",
+    "price": 30,
+    "compareAtPrice": 42,
+    "stock": 0,
+    "sku": "TB-0785",
+    "costPrice": 0,
+    "images": [
+      "/products/1796845006372-b0kaf6.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "d1efb4a5-a0b8-4198-9e27-22b64226482c",
+    "slug": "vaseline-frog-4ay7",
+    "updatedAt": "2026-12-09T19:37:18.535Z"
   }
 ]
