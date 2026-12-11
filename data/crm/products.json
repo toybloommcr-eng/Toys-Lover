@@ -26227,5 +26227,24 @@
     "id": "073e23ef-67e3-4314-ad21-2da1eb65f26a",
     "slug": "christmas-plush-dumpling-10cm-n37p",
     "updatedAt": "2026-12-10T16:23:29.619Z"
+  },
+  {
+    "title": "Vaseline duck",
+    "description": "",
+    "category": "squishies",
+    "price": 36,
+    "compareAtPrice": 42,
+    "stock": 120,
+    "sku": "TB-0787",
+    "costPrice": 0,
+    "images": [
+      "/products/1797003088866-0cq400.jpg",
+      "/products/1797003092165-jajump.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "0b136e33-4a8c-4e73-b8c8-21065154fa34",
+    "slug": "vaseline-duck-4pkj",
+    "updatedAt": "2026-12-11T18:39:40.680Z"
   }
 ]
