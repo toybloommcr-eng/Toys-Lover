@@ -26354,5 +26354,23 @@
     "id": "ceb66869-39f1-4b9d-aef0-7de7222063ed",
     "slug": "squishy-coconut-fruit-ball-clga",
     "updatedAt": "2026-12-14T16:57:33.567Z"
+  },
+  {
+    "title": "Squishy coconut fruit bottle",
+    "description": "pack of 12",
+    "category": "squishies",
+    "price": 30,
+    "compareAtPrice": 42,
+    "stock": 120,
+    "sku": "TB-0794",
+    "costPrice": 0,
+    "images": [
+      "/products/1797267478012-e77f1y.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "8ef0d846-aa3a-4046-a3e7-2eb797b3fe69",
+    "slug": "squishy-coconut-fruit-bottle-wzo6",
+    "updatedAt": "2026-12-14T16:58:53.474Z"
   }
 ]
