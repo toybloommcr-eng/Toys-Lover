@@ -26264,5 +26264,23 @@
     "id": "5634e26b-e95f-4f8c-ae68-6211958f96e7",
     "slug": "smasher-face-w6dv",
     "updatedAt": "2026-12-14T16:44:35.558Z"
+  },
+  {
+    "title": "Crispy lemon squishy",
+    "description": "b0x of 12",
+    "category": "squishies",
+    "price": 24,
+    "compareAtPrice": 36,
+    "stock": 120,
+    "sku": "TB-0789",
+    "costPrice": 0,
+    "images": [
+      "/products/1797266698617-vkhpck.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "f95f9e86-187a-4142-b0eb-7358820eb0e9",
+    "slug": "crispy-lemon-squishy-trcq",
+    "updatedAt": "2026-12-14T16:45:53.940Z"
   }
 ]
