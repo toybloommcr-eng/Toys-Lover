@@ -26390,5 +26390,24 @@
     "id": "2623ba8a-4070-4410-acb5-5a84fd2f0dab",
     "slug": "new-vaseline-peanut-2qy7",
     "updatedAt": "2026-12-14T17:00:40.663Z"
+  },
+  {
+    "title": "Squishy crunchy colour bottle with face",
+    "description": "pack of 12",
+    "category": "squishies",
+    "price": 30,
+    "compareAtPrice": 36,
+    "stock": 120,
+    "sku": "TB-0796",
+    "costPrice": 0,
+    "images": [
+      "/products/1797267672553-kamill.jpg",
+      "/products/1797267677191-j7774w.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "809f6054-3793-4a83-a5d0-39190f2f169c",
+    "slug": "squishy-crunchy-colour-bottle-with-face-isvp",
+    "updatedAt": "2026-12-14T17:02:01.435Z"
   }
 ]
