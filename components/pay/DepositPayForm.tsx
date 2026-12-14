@@ -11,6 +11,7 @@ import {
   startToyBloomPay,
   totalsMatch,
 } from "@/lib/payments";
+import { outsideUkMessage } from "@/lib/shipping";
 import { cn, formatPrice } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { Input, Textarea } from "@/components/ui/Input";
@@ -99,7 +100,8 @@ export function DepositPayForm() {
           if (street.length < 3) throw new Error("Please enter the shipping street address.");
           if (city.length < 2) throw new Error("Please enter the shipping city / town.");
           if (postcode.length < 5) throw new Error("Please enter a valid UK postcode.");
-          if (country.length < 2) throw new Error("Please enter the shipping country.");
+          const blocked = outsideUkMessage({ country, postcode });
+          if (blocked) throw new Error(blocked);
           if (!effectiveAmount || effectiveAmount < 1) throw new Error("Enter a deposit of at least £1.");
           if (effectiveAmount > 10000) throw new Error("Please enter a deposit of £10,000 or less.");
 

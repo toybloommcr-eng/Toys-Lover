@@ -30,7 +30,7 @@ export function generateMetadata({ params }: Props): Metadata {
   const title = toTitleCase(product.name);
   const description =
     product.description?.slice(0, 155) ||
-    `Buy ${title} from ${SITE_NAME}. UK shipping £3.99, Ireland £10.`;
+    `Buy ${title} from ${SITE_NAME}. UK shipping £3.99. Northern Ireland £15. UK addresses only.`;
   const image = product.images[0];
   return {
     title,
