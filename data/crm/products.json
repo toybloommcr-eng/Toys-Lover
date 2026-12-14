@@ -26336,5 +26336,23 @@
     "id": "965f9d4d-7325-4c9c-a705-634a045f975e",
     "slug": "squishy-vaseline-tomato-k6yv",
     "updatedAt": "2026-12-14T16:56:26.442Z"
+  },
+  {
+    "title": "Squishy coconut fruit ball",
+    "description": "pack of 12",
+    "category": "squishies",
+    "price": 24,
+    "compareAtPrice": 36,
+    "stock": 120,
+    "sku": "TB-0793",
+    "costPrice": 0,
+    "images": [
+      "/products/1797267408861-bkmsy0.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "ceb66869-39f1-4b9d-aef0-7de7222063ed",
+    "slug": "squishy-coconut-fruit-ball-clga",
+    "updatedAt": "2026-12-14T16:57:33.567Z"
   }
 ]
