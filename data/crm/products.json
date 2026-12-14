@@ -26427,5 +26427,23 @@
     "id": "6b341b99-8059-4550-8a41-388bfad881ac",
     "slug": "crunchy-colour-paw-squishy-yk67",
     "updatedAt": "2026-12-14T17:03:33.778Z"
+  },
+  {
+    "title": "Banana crispy in box",
+    "description": "pack of 12",
+    "category": "squishies",
+    "price": 24,
+    "compareAtPrice": 36,
+    "stock": 120,
+    "sku": "TB-0798",
+    "costPrice": 0,
+    "images": [
+      "/products/1797267875056-zomsdf.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "fb89c069-e0cd-4ba2-b12e-03cbf079e79b",
+    "slug": "banana-crispy-in-box-9f8c",
+    "updatedAt": "2026-12-14T17:06:20.174Z"
   }
 ]
