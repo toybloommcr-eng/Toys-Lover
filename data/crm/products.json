@@ -26282,5 +26282,23 @@
     "id": "f95f9e86-187a-4142-b0eb-7358820eb0e9",
     "slug": "crispy-lemon-squishy-trcq",
     "updatedAt": "2026-12-14T16:45:53.940Z"
+  },
+  {
+    "title": "Squishy avacado crispy",
+    "description": "pack of 12",
+    "category": "squishies",
+    "price": 24,
+    "compareAtPrice": 36,
+    "stock": 120,
+    "sku": "TB-0790",
+    "costPrice": 0,
+    "images": [
+      "/products/1797266939798-nz9cj6.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "ab3c05dc-c69f-4173-be3a-ee8fc4dfe5c8",
+    "slug": "squishy-avacado-crispy-ll9v",
+    "updatedAt": "2026-12-14T16:53:38.695Z"
   }
 ]
