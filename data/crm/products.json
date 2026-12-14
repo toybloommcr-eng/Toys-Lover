@@ -26246,5 +26246,23 @@
     "id": "0b136e33-4a8c-4e73-b8c8-21065154fa34",
     "slug": "vaseline-duck-4pkj",
     "updatedAt": "2026-12-11T18:39:40.680Z"
+  },
+  {
+    "title": "Smasher face",
+    "description": "",
+    "category": "squishies",
+    "price": 36,
+    "compareAtPrice": 48,
+    "stock": 120,
+    "sku": "TB-0788",
+    "costPrice": 0,
+    "images": [
+      "/products/1797182100253-6c0zdw.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "5634e26b-e95f-4f8c-ae68-6211958f96e7",
+    "slug": "smasher-face-w6dv",
+    "updatedAt": "2026-12-14T16:44:35.558Z"
   }
 ]
