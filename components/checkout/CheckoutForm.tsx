@@ -8,9 +8,10 @@ import { formatPrice, isPriceOnRequest, toTitleCase } from "@/lib/utils";
 import { CONTACT } from "@/lib/constants";
 import { startToyBloomPay, totalsMatch } from "@/lib/payments";
 import {
-  IRELAND_SHIPPING_GBP,
+  NI_SHIPPING_GBP,
   UK_SHIPPING_GBP,
-  isRepublicOfIreland,
+  isNorthernIreland,
+  outsideUkMessage,
   shippingGbp,
 } from "@/lib/shipping";
 import { Input, Select, Textarea } from "@/components/ui/Input";
@@ -34,17 +35,8 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
   const total = subtotal + shipping;
 
   function onDeliveryChange(next: string) {
-    setDelivery(next);
-    if (next === "ireland") setCountry("Ireland");
-    if (next === "standard" && isRepublicOfIreland(country, postcode)) {
-      setCountry("United Kingdom");
-    }
-  }
-
-  function onCountryChange(next: string) {
-    setCountry(next);
-    if (delivery === "pickup") return;
-    setDelivery(isRepublicOfIreland(next, postcode) ? "ireland" : "standard");
+    setDelivery(next === "pickup" ? "pickup" : "standard");
+    setCountry("United Kingdom");
   }
   const payName = methodLabel[method] ?? "Stripe";
 
@@ -86,13 +78,13 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
           if (street.length < 3) throw new Error("Please enter the shipping street address.");
           if (city.length < 2) throw new Error("Please enter the shipping city / town.");
           if (delivery !== "pickup") {
-            if (isRepublicOfIreland(country, postcode)) {
-              if (postcode.replace(/\s+/g, "").length < 7) throw new Error("Please enter a valid Eircode.");
-            } else if (postcode.length < 5) {
-              throw new Error("Please enter a valid UK postcode.");
-            }
+            const blocked = outsideUkMessage({ delivery, country, postcode });
+            if (blocked) throw new Error(blocked);
+            if (postcode.length < 5) throw new Error("Please enter a valid UK postcode.");
           }
-          if (country.length < 2) throw new Error("Please enter the shipping country.");
+          if (country.length < 2 || outsideUkMessage({ delivery: "standard", country, postcode })) {
+            throw new Error(outsideUkMessage({ delivery: "standard", country, postcode }) || "Please enter a UK address. We only post within the UK.");
+          }
           if (chargedTotal < 1) throw new Error("Add a priced item before paying.");
           const giftNote = String(form.get("note") || "").trim().slice(0, 500);
 
@@ -136,7 +128,7 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
             name="postcode"
             required={delivery !== "pickup"}
             autoComplete="postal-code"
-            placeholder={delivery === "ireland" || isRepublicOfIreland(country, postcode) ? "e.g. D02 AF30" : "e.g. M1 1AE"}
+            placeholder={isNorthernIreland(country, postcode) ? "e.g. BT1 1AA" : "e.g. M1 1AE"}
             value={postcode}
             onChange={(event) => setPostcode(event.target.value)}
           />
@@ -146,20 +138,19 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
             required
             autoComplete="country-name"
             value={country}
-            onChange={(event) => onCountryChange(event.target.value)}
+            onChange={(event) => setCountry(event.target.value)}
           >
             <option value="United Kingdom">United Kingdom</option>
-            <option value="Ireland">Ireland</option>
           </Select>
         </div>
+        <p className="text-sm text-ink-500">We only post within the UK, including Northern Ireland. We do not ship to the Republic of Ireland or anywhere else.</p>
         <Select
           label="Delivery"
           name="delivery"
-          value={delivery}
+          value={delivery === "pickup" ? "pickup" : "standard"}
           onChange={(event) => onDeliveryChange(event.target.value)}
         >
-          <option value="standard">UK standard · {formatPrice(UK_SHIPPING_GBP)}</option>
-          <option value="ireland">Ireland · {formatPrice(IRELAND_SHIPPING_GBP)}</option>
+          <option value="standard">{isNorthernIreland(country, postcode) ? `Northern Ireland · ${formatPrice(NI_SHIPPING_GBP)}` : `UK standard · ${formatPrice(UK_SHIPPING_GBP)}`}</option>
           <option value="pickup">Pickup in {CONTACT.city} · Free</option>
         </Select>
 

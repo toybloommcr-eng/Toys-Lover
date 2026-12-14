@@ -12,7 +12,7 @@ export const faqs: FaqItem[] = [
     group: "Shipping",
     question: "Do you offer free shipping?",
     answer:
-      "UK standard shipping is £3.99. Republic of Ireland is £10. Northern Ireland is the UK rate. Pickup in Manchester is free.",
+      "UK standard shipping is £3.99. Northern Ireland (BT postcodes) is £15. Pickup in Manchester is free. We post only within the UK, including Northern Ireland, and not to the Republic of Ireland or anywhere else.",
   },
   {
     group: "Shipping",

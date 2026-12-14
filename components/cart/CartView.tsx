@@ -7,7 +7,7 @@ import { useCart } from "@/lib/context/CartContext";
 import { cartSubtotal, resolveCartLines } from "@/lib/cart-lines";
 import { formatPrice, isPriceOnRequest, toTitleCase } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
-import { IRELAND_SHIPPING_GBP, UK_SHIPPING_GBP } from "@/lib/shipping";
+import { NI_SHIPPING_GBP, UK_SHIPPING_GBP } from "@/lib/shipping";
 import { ToyPhoto } from "@/components/ui/ToyPhoto";
 import { ItemCode } from "@/components/product/ItemCode";
 
@@ -100,7 +100,7 @@ export function CartView() {
           <span>{formatPrice(shipping)}</span>
         </p>
         <p className="mt-1 text-xs text-ink-400">
-          Ireland {formatPrice(IRELAND_SHIPPING_GBP)}. Pickup in Manchester is free. Chosen at checkout.
+          Northern Ireland (BT) is {formatPrice(NI_SHIPPING_GBP)} at checkout. We only post within the UK. Pickup in Manchester is free.
         </p>
         <p className="mt-4 flex justify-between font-display text-lg font-extrabold">
           <span>Total</span>
