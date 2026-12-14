@@ -26318,5 +26318,23 @@
     "id": "b82ba835-fe5f-4b47-8032-1f32143b9903",
     "slug": "vaseline-soap-5sx4",
     "updatedAt": "2026-12-14T16:55:22.597Z"
+  },
+  {
+    "title": "Squishy Vaseline tomato",
+    "description": "pack of 12",
+    "category": "squishies",
+    "price": 30,
+    "compareAtPrice": 42,
+    "stock": 120,
+    "sku": "TB-0792",
+    "costPrice": 0,
+    "images": [
+      "/products/1797267345434-wlweqc.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "965f9d4d-7325-4c9c-a705-634a045f975e",
+    "slug": "squishy-vaseline-tomato-k6yv",
+    "updatedAt": "2026-12-14T16:56:26.442Z"
   }
 ]
