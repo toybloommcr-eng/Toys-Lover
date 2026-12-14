@@ -26372,5 +26372,23 @@
     "id": "8ef0d846-aa3a-4046-a3e7-2eb797b3fe69",
     "slug": "squishy-coconut-fruit-bottle-wzo6",
     "updatedAt": "2026-12-14T16:58:53.474Z"
+  },
+  {
+    "title": "New Vaseline peanut",
+    "description": "pack of 12",
+    "category": "squishies",
+    "price": 30,
+    "compareAtPrice": 36,
+    "stock": 120,
+    "sku": "TB-0795",
+    "costPrice": 0,
+    "images": [
+      "/products/1797267561514-aayt3r.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "2623ba8a-4070-4410-acb5-5a84fd2f0dab",
+    "slug": "new-vaseline-peanut-2qy7",
+    "updatedAt": "2026-12-14T17:00:40.663Z"
   }
 ]
