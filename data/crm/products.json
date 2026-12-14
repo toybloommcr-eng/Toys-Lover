@@ -26300,5 +26300,23 @@
     "id": "ab3c05dc-c69f-4173-be3a-ee8fc4dfe5c8",
     "slug": "squishy-avacado-crispy-ll9v",
     "updatedAt": "2026-12-14T16:53:38.695Z"
+  },
+  {
+    "title": "Vaseline soap",
+    "description": "pack of 12",
+    "category": "squishies",
+    "price": 36,
+    "compareAtPrice": 42,
+    "stock": 120,
+    "sku": "TB-0791",
+    "costPrice": 0,
+    "images": [
+      "/products/1797267289800-sdud1x.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "b82ba835-fe5f-4b47-8032-1f32143b9903",
+    "slug": "vaseline-soap-5sx4",
+    "updatedAt": "2026-12-14T16:55:22.597Z"
   }
 ]
