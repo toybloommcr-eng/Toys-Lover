@@ -3260,8 +3260,8 @@
       "Toy Bloom Wholesale",
       "Games"
     ],
-    "active": true,
-    "updatedAt": "2026-11-22T11:48:08.954Z",
+    "active": false,
+    "updatedAt": "2026-12-15T13:20:00.000Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Games",
@@ -3295,8 +3295,8 @@
       "Toy Bloom Wholesale",
       "Games"
     ],
-    "active": true,
-    "updatedAt": "2026-11-22T11:47:55.843Z",
+    "active": false,
+    "updatedAt": "2026-12-15T13:20:00.000Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Games",
@@ -3334,8 +3334,8 @@
       "Toy Bloom Wholesale",
       "Games"
     ],
-    "active": true,
-    "updatedAt": "2026-11-22T11:47:29.235Z",
+    "active": false,
+    "updatedAt": "2026-12-15T13:20:00.000Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Games",
@@ -15332,8 +15332,8 @@
       "Toy Bloom Wholesale",
       "Telegram stock"
     ],
-    "active": true,
-    "updatedAt": "2026-11-22T12:48:44.078Z",
+    "active": false,
+    "updatedAt": "2026-12-15T13:20:00.000Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Telegram stock",
@@ -15377,8 +15377,8 @@
       "Toy Bloom Wholesale",
       "Telegram stock"
     ],
-    "active": true,
-    "updatedAt": "2026-11-22T12:48:50.913Z",
+    "active": false,
+    "updatedAt": "2026-12-15T13:20:00.000Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Telegram stock",
@@ -15719,8 +15719,8 @@
       "Toy Bloom Wholesale",
       "Telegram stock"
     ],
-    "active": true,
-    "updatedAt": "2026-11-22T12:46:54.651Z",
+    "active": false,
+    "updatedAt": "2026-12-15T13:20:00.000Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Telegram stock",
@@ -16956,7 +16956,7 @@
     "slug": "tg-oct29-light-up-ear-hats",
     "sku": "TB-0448",
     "title": "Light-Up Moving Ear Plush Hats – Assorted Characters",
-    "description": " Cuddly plush hats featuring cute animals and favourite characters. Press the button and watch the ears **light up and move** — lots of fun for little ones! In stock Message us on Telegram to order. Suitable for ages 3+.\n\n https://toybloom.co.uk",
+    "description": " Cuddly plush hats featuring cute animals and favourite characters, including a pumpkin hat and a black cat hat with yellow stars. Press the button and watch the ears **light up and move** — lots of fun for little ones! In stock Message us on Telegram to order. Suitable for ages 3+.\n\n https://toybloom.co.uk",
     "category": "bags-accessories",
     "price": 30,
     "costPrice": 0,
@@ -16977,18 +16977,22 @@
       "/images/products/tg-oct29-light-up-ear-hats-12.jpg",
       "/images/products/tg-oct29-light-up-ear-hats-13.jpg",
       "/images/products/tg-oct29-light-up-ear-hats-14.jpg",
-      "/images/products/tg-oct29-light-up-ear-hats-15.jpg"
+      "/images/products/tg-oct29-light-up-ear-hats-15.jpg",
+      "/images/products/tg-oct29-light-up-ear-hats-16.webp",
+      "/images/products/tg-oct29-light-up-ear-hats-17.webp",
+      "/images/products/tg-oct29-light-up-ear-hats-18.webp",
+      "/images/products/tg-oct29-light-up-ear-hats-19.webp"
     ],
     "tags": [
       "Manchester Toys",
       "Telegram stock"
     ],
     "active": true,
-    "updatedAt": "2026-11-22T12:21:20.306Z",
+    "updatedAt": "2026-12-15T13:30:00.000Z",
     "ageRange": "3-5 years",
     "brand": "Manchester Toys",
     "theme": "Telegram stock",
-    "shortDescription": "Plush animal and character hats with light-up and moving ears. £30 a pack of 12.",
+    "shortDescription": "Plush animal and character hats with light-up moving ears, including pumpkin and black cat. £30 a pack of 12.",
     "features": [
       "Pack of 12"
     ],
@@ -26445,5 +26449,352 @@
     "id": "fb89c069-e0cd-4ba2-b12e-03cbf079e79b",
     "slug": "banana-crispy-in-box-9f8c",
     "updatedAt": "2026-12-14T17:06:20.174Z"
+  },
+  {
+    "id": "articulated-lizard-gecko-keyrings",
+    "slug": "articulated-lizard-gecko-keyrings",
+    "sku": "TB-0799",
+    "title": "Articulated Lizard Gecko Keyrings",
+    "description": "Articulated 3D-printed lizard figures with a segmented tail, jointed legs and a metal split ring on a clasp. Shown in gradient colours, including teal into purple, pink into orange, and mixed rainbow.",
+    "category": "novelty-keyrings",
+    "price": 3.5,
+    "costPrice": 0,
+    "compareAtPrice": null,
+    "stock": 120,
+    "images": [
+      "/images/products/articulated-lizard-gecko-keyrings-1.webp",
+      "/images/products/articulated-lizard-gecko-keyrings-2.webp",
+      "/images/products/articulated-lizard-gecko-keyrings-3.webp",
+      "/images/products/articulated-lizard-gecko-keyrings-4.webp"
+    ],
+    "tags": [
+      "Toy Bloom Wholesale",
+      "Keyrings"
+    ],
+    "active": true,
+    "updatedAt": "2026-12-15T13:30:00.000Z",
+    "ageRange": "6-8 years",
+    "brand": "Toy Bloom Wholesale",
+    "theme": "Keyrings",
+    "shortDescription": "Articulated 3D-printed lizard keyrings with a metal clasp, in gradient colours.",
+    "features": [
+      "Articulated joints",
+      "Metal keyring clasp",
+      "Assorted gradient colours"
+    ],
+    "safety": "Small parts and a metal ring. Not for children under 3. Ages 6+.",
+    "materials": "3D-printed plastic body, metal keyring.",
+    "isNew": true,
+    "piecesPerBox": 1,
+    "moqUnit": "pcs",
+    "moqLabel": "Min order: 1 pc"
+  },
+  {
+    "id": "long-arm-hanging-monkey-plush",
+    "slug": "long-arm-hanging-monkey-plush",
+    "sku": "TB-0800",
+    "title": "Long-Arm Hanging Monkey Plush",
+    "description": "Long-armed plush monkeys that hang by their hands. Soft pile with a stitched smile, in red, blue, orange, pink, purple and lime green.",
+    "category": "plush-soft-toys",
+    "price": 6.5,
+    "costPrice": 0,
+    "compareAtPrice": null,
+    "stock": 120,
+    "images": [
+      "/images/products/long-arm-hanging-monkey-plush-1.webp",
+      "/images/products/long-arm-hanging-monkey-plush-2.webp",
+      "/images/products/long-arm-hanging-monkey-plush-3.webp",
+      "/images/products/long-arm-hanging-monkey-plush-4.webp"
+    ],
+    "tags": [
+      "Toy Bloom Wholesale",
+      "Plush"
+    ],
+    "active": true,
+    "updatedAt": "2026-12-15T13:30:00.000Z",
+    "ageRange": "3-5 years",
+    "brand": "Toy Bloom Wholesale",
+    "theme": "Plush",
+    "shortDescription": "Long-armed hanging plush monkeys in six bright colours.",
+    "features": [
+      "Long hanging arms",
+      "Six bright colours",
+      "Soft plush"
+    ],
+    "safety": "Ages 3+. Check stitching before first use.",
+    "materials": "Soft plush pile.",
+    "isNew": true,
+    "piecesPerBox": 1,
+    "moqUnit": "pcs",
+    "moqLabel": "Min order: 1 pc"
+  },
+  {
+    "id": "folding-wooden-gun-soft-bullets",
+    "slug": "folding-wooden-gun-soft-bullets",
+    "sku": "TB-0801",
+    "title": "Folding Wooden Gun with Soft Bullets",
+    "description": "A blister-packed folding toy gun with a wood-finish grip, yellow soft pellets and a small target card. The card is marked 14+. Grips shown in orange, green, tan and blue.",
+    "category": "outdoor-sports",
+    "price": 4.99,
+    "costPrice": 0,
+    "compareAtPrice": null,
+    "stock": 120,
+    "images": [
+      "/images/products/folding-wooden-gun-soft-bullets-1.webp",
+      "/images/products/folding-wooden-gun-soft-bullets-2.webp",
+      "/images/products/folding-wooden-gun-soft-bullets-3.webp",
+      "/images/products/folding-wooden-gun-soft-bullets-4.webp"
+    ],
+    "tags": [
+      "Toy Bloom Wholesale",
+      "Outdoor"
+    ],
+    "active": true,
+    "updatedAt": "2026-12-15T13:30:00.000Z",
+    "ageRange": "13+ years",
+    "brand": "Toy Bloom Wholesale",
+    "theme": "Outdoor",
+    "shortDescription": "Folding toy gun with a wood-finish grip, soft pellets and a target. Marked 14+.",
+    "features": [
+      "Folding model",
+      "Soft pellets and target",
+      "Wood-finish grip",
+      "Marked 14+"
+    ],
+    "safety": "Marked 14+ on the pack. Soft pellets only. Do not aim at eyes or people.",
+    "materials": "Plastic body with a wood-finish grip, soft pellets.",
+    "isNew": true,
+    "piecesPerBox": 1,
+    "moqUnit": "pcs",
+    "moqLabel": "Min order: 1 pc"
+  },
+  {
+    "id": "press-ball-fidget-toy",
+    "slug": "press-ball-fidget-toy",
+    "sku": "TB-0802",
+    "title": "Press Ball Fidget Toy",
+    "description": "A round press-and-spin fidget ball with colourful printed panels and a button on top. Each ball sits in a clear box. The display carton is marked 6+ and 24 pieces. Assorted colourways include green and purple, red and blue, and yellow and red.",
+    "category": "fidget-spinners",
+    "price": 3.5,
+    "costPrice": 1,
+    "compareAtPrice": null,
+    "stock": 120,
+    "images": [
+      "/images/products/press-ball-fidget-toy-1.webp",
+      "/images/products/press-ball-fidget-toy-2.webp",
+      "/images/products/press-ball-fidget-toy-3.webp"
+    ],
+    "tags": [
+      "Toy Bloom Wholesale",
+      "Fidget"
+    ],
+    "active": true,
+    "updatedAt": "2026-12-15T13:30:00.000Z",
+    "ageRange": "6-8 years",
+    "brand": "Toy Bloom Wholesale",
+    "theme": "Fidget",
+    "shortDescription": "Press-and-spin fidget ball in a clear box. Assorted colours. Marked 6+.",
+    "features": [
+      "Press and spin",
+      "Clear individual box",
+      "Assorted colours",
+      "Marked 6+"
+    ],
+    "safety": "Marked 6+ on the carton. Small parts.",
+    "materials": "Plastic segments.",
+    "isNew": true,
+    "piecesPerBox": 1,
+    "moqUnit": "pcs",
+    "moqLabel": "Min order: 1 pc"
+  },
+  {
+    "id": "cute-animal-fidget-spinner-balls",
+    "slug": "cute-animal-fidget-spinner-balls",
+    "sku": "TB-0803",
+    "title": "Cute Animal Fidget Spinner Balls",
+    "description": "Segmented fidget balls with a round button on top. The photo shows five colourways: orange, mint into blue, pink, rainbow and peach.",
+    "category": "fidget-spinners",
+    "price": 3.5,
+    "costPrice": 1,
+    "compareAtPrice": null,
+    "stock": 120,
+    "images": [
+      "/images/products/cute-animal-fidget-spinner-balls-1.webp"
+    ],
+    "tags": [
+      "Toy Bloom Wholesale",
+      "Fidget"
+    ],
+    "active": true,
+    "updatedAt": "2026-12-15T13:30:00.000Z",
+    "ageRange": "6-8 years",
+    "brand": "Toy Bloom Wholesale",
+    "theme": "Fidget",
+    "shortDescription": "Segmented fidget balls with a press button, in bright mixed colours.",
+    "features": [
+      "Press button on top",
+      "Segmented shell",
+      "Assorted colours"
+    ],
+    "safety": "Small parts. Ages 6+.",
+    "materials": "Plastic.",
+    "isNew": true,
+    "piecesPerBox": 1,
+    "moqUnit": "pcs",
+    "moqLabel": "Min order: 1 pc"
+  },
+  {
+    "id": "rc-formula-race-car",
+    "slug": "rc-formula-race-car",
+    "sku": "TB-0804",
+    "title": "RC Formula Race Car",
+    "description": "A remote-control formula race car in a window box, with a black pistol-grip controller. The pack is marked 6+ and 1:14. The car is white with blue and black, and the pack shows a light on the car.",
+    "category": "cars-vehicles",
+    "price": 12.5,
+    "costPrice": 0,
+    "compareAtPrice": null,
+    "stock": 120,
+    "images": [
+      "/images/products/rc-formula-race-car-1.webp",
+      "/images/products/rc-formula-race-car-2.webp"
+    ],
+    "tags": [
+      "Toy Bloom",
+      "Vehicles"
+    ],
+    "active": true,
+    "updatedAt": "2026-12-15T13:30:00.000Z",
+    "ageRange": "6-8 years",
+    "brand": "Toy Bloom",
+    "theme": "Vehicles",
+    "shortDescription": "Remote-control formula race car with a pistol-grip controller. Pack marked 6+ and 1:14.",
+    "features": [
+      "Remote control",
+      "Pistol-grip controller",
+      "Window box",
+      "Marked 6+"
+    ],
+    "safety": "Marked 6+ on the pack. Use in an open space.",
+    "materials": "Plastic car and controller.",
+    "isNew": true,
+    "piecesPerBox": 1,
+    "moqUnit": "pcs",
+    "moqLabel": "1 pcs"
+  },
+  {
+    "id": "stranger-things-plush-keyrings",
+    "slug": "stranger-things-plush-keyrings",
+    "sku": "TB-0805",
+    "title": "Stranger Things Plush Keyrings",
+    "description": "Plush Stranger Things character keyrings with a metal split ring, shown with a printed box. The figures include a blonde character in a blue jacket, a character in a cap and green trousers, and a red star-shaped figure. The display carton in the photo is marked 8 pcs.",
+    "category": "novelty-keyrings",
+    "price": 2.25,
+    "costPrice": 2.5,
+    "compareAtPrice": null,
+    "stock": 120,
+    "images": [
+      "/images/products/stranger-things-plush-keyrings-1.webp",
+      "/images/products/stranger-things-plush-keyrings-2.webp",
+      "/images/products/stranger-things-plush-keyrings-3.webp",
+      "/images/products/stranger-things-plush-keyrings-4.webp"
+    ],
+    "tags": [
+      "Toy Bloom Wholesale",
+      "Keyrings"
+    ],
+    "active": true,
+    "updatedAt": "2026-12-15T13:20:00.000Z",
+    "ageRange": "3-5 years",
+    "brand": "Toy Bloom Wholesale",
+    "theme": "Keyrings",
+    "shortDescription": "Plush Stranger Things keyrings with a metal ring. £2.25 each. Display box marked 8 pcs.",
+    "features": [
+      "Plush character keyring",
+      "Metal split ring",
+      "8-piece display box",
+      "£2.25 each"
+    ],
+    "safety": "Small parts and a metal ring. Not for children under 3. Ages 3+.",
+    "materials": "Soft plush and a metal keyring.",
+    "isNew": true,
+    "piecesPerBox": 8,
+    "moqUnit": "pcs",
+    "moqLabel": "Min order: 8 pcs (1 box)"
+  },
+  {
+    "id": "world-cup-2026-mascot-figures",
+    "slug": "world-cup-2026-mascot-figures",
+    "sku": "TB-0806",
+    "title": "World Cup 2026 Mascot Figures",
+    "description": "A set of three football mascot figures on black stands: a spotted jaguar in a green kit, a moose in red, and an eagle in blue.",
+    "category": "action-figures",
+    "price": 6.99,
+    "costPrice": 0,
+    "compareAtPrice": null,
+    "stock": 120,
+    "images": [
+      "/images/products/world-cup-2026-mascot-figures-1.webp",
+      "/images/products/world-cup-2026-mascot-figures-2.webp"
+    ],
+    "tags": [
+      "Forge & Fun",
+      "Sport"
+    ],
+    "active": true,
+    "updatedAt": "2026-12-15T13:20:00.000Z",
+    "ageRange": "6-8 years",
+    "brand": "Forge & Fun",
+    "theme": "Sport",
+    "shortDescription": "Three World Cup 2026 mascot figures on stands: jaguar, moose and eagle. £6.99 for the set.",
+    "features": [
+      "3 figures on stands",
+      "Green, red and blue kits",
+      "Jaguar, moose and eagle"
+    ],
+    "safety": "Small figures on stands. Ages 6+.",
+    "materials": "Plastic figures and stands.",
+    "isNew": true,
+    "piecesPerBox": 3,
+    "moqUnit": "pcs",
+    "moqLabel": "3-piece set"
+  },
+  {
+    "id": "heart-unicorn-mickey-light-up-wands",
+    "slug": "heart-unicorn-mickey-light-up-wands",
+    "sku": "TB-0807",
+    "title": "Heart, Unicorn and Mickey Light-Up Wands",
+    "description": "Outline wands with a white frame, a clear centre and a black handle with a button. Shapes shown are a unicorn, a heart, a circle and a Mickey Mouse head. One unicorn still has a remove-film sticker on the centre.",
+    "category": "light-up-toys",
+    "price": 6.99,
+    "costPrice": 0,
+    "compareAtPrice": null,
+    "stock": 120,
+    "images": [
+      "/images/products/heart-unicorn-mickey-light-up-wands-1.webp",
+      "/images/products/heart-unicorn-mickey-light-up-wands-2.webp",
+      "/images/products/heart-unicorn-mickey-light-up-wands-3.webp",
+      "/images/products/heart-unicorn-mickey-light-up-wands-4.webp"
+    ],
+    "tags": [
+      "Party Glow",
+      "Lights"
+    ],
+    "active": true,
+    "updatedAt": "2026-12-15T13:20:00.000Z",
+    "ageRange": "3-5 years",
+    "brand": "Party Glow",
+    "theme": "Lights",
+    "shortDescription": "Outline wands in unicorn, heart, circle and Mickey Mouse shapes. £6.99 each.",
+    "features": [
+      "Unicorn, heart, circle and Mickey shapes",
+      "Black handle with a button",
+      "Clear centre panel"
+    ],
+    "safety": "Ages 3+. Use under adult supervision.",
+    "materials": "Plastic handle and frame, clear centre panel.",
+    "isNew": true,
+    "piecesPerBox": 1,
+    "moqUnit": "pcs",
+    "moqLabel": "Min order: 1 pcs"
   }
 ]
