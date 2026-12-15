@@ -5,7 +5,7 @@ export const categoryCovers: Record<string, string> = {
   "arts-crafts": "/images/products/telegram/tg-calendar-2439-1.webp",
   "baby-toddler": "/images/products/telegram/tg-kids-push-car-age-1-3-970-1.webp",
   "bags-accessories": "/images/products/telegram/tg-lol-surprise-glitter-set-trolley-bag-151-1.webp",
-  "board-games": "/images/products/telegram/tg-3d-plastic-playing-cards-7-1.webp",
+  "board-games": "/images/products/telegram/tg-basketball-game-1002-1.webp",
   "bubble-blowers": "/images/products/telegram/tg-character-bubble-toy-2026-1.webp",
   "building-sets": "/images/products/telegram/tg-dinasour-track-848-1.webp",
   "cars-vehicles": "/images/products/telegram/tg-mercedes-metal-model-car-with-light-sound-22cm-725-1.webp",
