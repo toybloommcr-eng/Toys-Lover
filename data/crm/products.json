@@ -26815,5 +26815,23 @@
     "id": "80125766-f196-45f7-a861-70f840dddf96",
     "slug": "vaseline-cheese-7cm-y8rl",
     "updatedAt": "2026-12-16T19:07:31.263Z"
+  },
+  {
+    "title": "Vaseline yellow butter",
+    "description": "12 in a pack",
+    "category": "squishies",
+    "price": 36,
+    "compareAtPrice": 42,
+    "stock": 120,
+    "sku": "TB-0809",
+    "costPrice": 0,
+    "images": [
+      "/products/1797448153123-iypoed.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "e215160e-2d29-491d-9eb2-afe6872451df",
+    "slug": "vaseline-yellow-butter-otl6",
+    "updatedAt": "2026-12-16T19:09:50.245Z"
   }
 ]
