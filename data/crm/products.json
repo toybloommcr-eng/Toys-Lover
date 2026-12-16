@@ -26796,5 +26796,24 @@
     "piecesPerBox": 1,
     "moqUnit": "pcs",
     "moqLabel": "Min order: 1 pcs"
+  },
+  {
+    "title": "Vaseline cheese 7cm",
+    "description": "big size 6 in box",
+    "category": "squishies",
+    "price": 27,
+    "compareAtPrice": 36,
+    "stock": 120,
+    "sku": "TB-0808",
+    "costPrice": 0,
+    "images": [
+      "/products/1797447912743-prnu29.jpg",
+      "/products/1797447915361-ijl4r5.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "80125766-f196-45f7-a861-70f840dddf96",
+    "slug": "vaseline-cheese-7cm-y8rl",
+    "updatedAt": "2026-12-16T19:07:31.263Z"
   }
 ]
