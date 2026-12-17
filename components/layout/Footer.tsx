@@ -28,6 +28,8 @@ export function Footer() {
             <li><Link href="/shop/squishies" className="hover:text-white">Squishies</Link></li>
             <li><Link href="/shop/butter-squishies" className="hover:text-white">Butter Squishies</Link></li>
             <li><Link href="/shop" className="hover:text-white">Shop All</Link></li>
+            <li><Link href="/sale" className="hover:text-white">Sale</Link></li>
+            <li><Link href="/discover" className="hover:text-white">Discover</Link></li>
             <li><Link href="/shop#all-categories" className="hover:text-white">All Categories</Link></li>
             <li><Link href="/shop/seasonal" className="hover:text-white">Seasonal</Link></li>
             <li><Link href="/shop/plush-soft-toys" className="hover:text-white">Plush & Soft Toys</Link></li>

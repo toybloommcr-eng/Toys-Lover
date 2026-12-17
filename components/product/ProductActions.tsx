@@ -22,6 +22,24 @@ export function ProductActions({ product }: { product: Product }) {
   const wholesale = product.brand === "Toy Bloom Wholesale" && !(isSquishyCategorySlug(product.categorySlug) && deal.soldAsBox);
   const unitLabel = deal.soldAsBox && !ask && !wholesale ? "boxes" : "items";
 
+  if (!ask && product.stock <= 0) {
+    return (
+      <div className="space-y-4">
+        <p className="rounded-2xl border border-coral-200 bg-coral-50 px-4 py-3 text-sm font-semibold text-coral-700">
+          Out of stock
+        </p>
+        <button
+          type="button"
+          onClick={() => toggle(product.slug)}
+          className="inline-flex items-center gap-2 rounded-full border border-ink-200 px-4 py-2.5 text-sm font-semibold hover:border-coral-300"
+        >
+          <Heart className={wished ? "h-4 w-4 fill-coral-500 text-coral-500" : "h-4 w-4"} />
+          {wished ? "Saved" : "Wishlist"}
+        </button>
+      </div>
+    );
+  }
+
   if (ask) {
     return (
       <div className="space-y-4">

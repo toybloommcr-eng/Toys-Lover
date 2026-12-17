@@ -1,14 +1,19 @@
 import type { Metadata } from "next";
 import { CONTACT, SITE_NAME } from "@/lib/constants";
 import { img } from "@/lib/media";
+import { pageMetadata } from "@/lib/seo";
 import { PageHero } from "@/components/ui/PageHero";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { CookieChoices } from "@/components/analytics/CookieConsent";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy",
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/privacy/",
+  coreTitle: "Privacy Policy",
+  description:
+    "How Toy Bloom uses your name, address and order details to fulfil orders, and how Google Analytics works only if you accept cookies.",
+  image: img.pageContact,
+});
 
 export default function PrivacyPage() {
   return (

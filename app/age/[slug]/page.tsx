@@ -9,6 +9,7 @@ import { Section } from "@/components/ui/Section";
 import { GlowHeading } from "@/components/home/GlowHeading";
 import { PageHero } from "@/components/ui/PageHero";
 import { img } from "@/lib/media";
+import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: { slug: string } };
 
@@ -17,11 +18,15 @@ export function generateStaticParams() {
 }
 
 export function generateMetadata(): Metadata {
-  return {
-    title: "Shop by Category",
-    description: "Age aisles have been replaced. Browse every category and its products.",
-    robots: { index: false, follow: true },
-  };
+  return pageMetadata({
+    path: "/age/",
+    coreTitle: "Shop by Category",
+    description:
+      "Age aisles have been replaced at Toy Bloom. Browse every category and its products. UK delivery £3.99, Northern Ireland £15.",
+    index: false,
+    canonical: false,
+    image: img.pageShop,
+  });
 }
 
 /** Age browsing removed — show every category instead. */

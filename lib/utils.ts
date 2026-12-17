@@ -217,6 +217,7 @@ export function listingPrice(product: {
       badge: "On request",
       label: "Price",
       text: "On request",
+      amount: null as number | null,
     };
   }
   // Small + Butter: unit price each (MOQ 12 lives on the chip, not in the price).
@@ -226,6 +227,7 @@ export function listingPrice(product: {
       badge: "Each",
       label: "Each",
       text: formatPrice(product.price),
+      amount: product.price,
     };
   }
   const deal = getBoxDeal(product);
@@ -237,6 +239,7 @@ export function listingPrice(product: {
       badge: "Each",
       label: "Each",
       text: formatPrice(product.price),
+      amount: product.price,
     };
   }
   if (deal.soldAsBox) {
@@ -245,6 +248,7 @@ export function listingPrice(product: {
       badge: deal.pieces === 12 ? "Box of 12" : `Box of ${deal.pieces}`,
       label: "Box price",
       text: formatPrice(deal.boxPrice),
+      amount: deal.boxPrice,
     };
   }
   return {
@@ -252,6 +256,7 @@ export function listingPrice(product: {
     badge: formatPrice(deal.boxPrice),
     label: "Price",
     text: formatPrice(deal.boxPrice),
+    amount: deal.boxPrice,
   };
 }
 

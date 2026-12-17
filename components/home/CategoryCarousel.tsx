@@ -130,7 +130,7 @@ export function CategoryCarousel({
                     key={category.slug}
                     category={category}
                     count={counts[category.slug]}
-                    priority={slideIndex === 0 && index < 2}
+                    priority={false}
                   />
                 ))}
               </div>

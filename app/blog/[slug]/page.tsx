@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPost, getRelatedPosts, posts } from "@/lib/data/blog";
+import { brandTitle, clampDescription, pageMetadata } from "@/lib/seo";
 import { formatDate, toTitleCase } from "@/lib/utils";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
@@ -15,25 +16,29 @@ export function generateStaticParams() {
 
 export function generateMetadata({ params }: Props): Metadata {
   const post = getPost(params.slug);
-  if (!post) return { title: "Article" };
+  if (!post) return { title: "Article", robots: { index: false, follow: false } };
+  const titled = brandTitle(post.title);
+  const description = clampDescription(
+    post.excerpt.length >= 70 ? post.excerpt : `${post.excerpt} From Toy Bloom, a Manchester toy shop.`,
+  );
+  const meta = pageMetadata({
+    path: `/blog/${post.slug}/`,
+    absoluteTitle: titled.full.length <= 65 ? undefined : post.title,
+    coreTitle: titled.full.length <= 65 ? post.title : undefined,
+    description,
+    ogType: "article",
+    image: post.image,
+  });
   return {
-    title: post.title,
-    description: post.excerpt,
-    alternates: { canonical: `/blog/${post.slug}/` },
+    ...meta,
     openGraph: {
       type: "article",
-      title: post.title,
-      description: post.excerpt,
+      title: titled.full,
+      description,
       url: `/blog/${post.slug}/`,
       publishedTime: post.date,
       authors: [post.author],
       images: [{ url: post.image, alt: post.title }],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: post.title,
-      description: post.excerpt,
-      images: [post.image],
     },
   };
 }
@@ -67,7 +72,7 @@ export default function BlogPostPage({ params }: Props) {
             {toTitleCase(post.title)}
           </h1>
           <p className="mt-4 text-sm text-cream-200">
-            {post.author} · {post.authorRole} · {formatDate(post.date)} · {post.readTime}
+            {post.author} · {formatDate(post.date)} · {post.readTime}
           </p>
         </Container>
       </div>

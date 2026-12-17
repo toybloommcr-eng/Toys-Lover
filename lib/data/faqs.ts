@@ -24,13 +24,13 @@ export const faqs: FaqItem[] = [
     group: "Returns",
     question: "What is your return window?",
     answer:
-      "You have 14 days after delivery to start a return for unused items in original packaging. Opened toys that have been played with cannot be resold for safety reasons, except in the case of a defect.",
+      "You have 14 days after delivery to start a return for unused items in original packaging. If you change your mind, you pay the return postage, or you buy the return label yourself. Opened toys that have been played with cannot be resold for safety reasons, except when we sent the wrong item or something arrived damaged.",
   },
   {
     group: "Returns",
     question: "How do I return a damaged or incorrect item?",
     answer:
-      "Photograph the issue, keep the packaging, and email us within 48 hours of delivery. We will arrange a replacement or refund without asking you to pay return postage for our mistake.",
+      "Photograph the issue, keep the packaging, and email us within 48 hours of delivery. We will arrange a replacement or refund, and we do not charge return postage when the item is damaged or we sent the wrong one.",
   },
   {
     group: "Safety",
@@ -66,7 +66,7 @@ export const faqs: FaqItem[] = [
     group: "Orders",
     question: "Can I order for pickup in Manchester?",
     answer:
-      "Yes — choose local pickup at checkout and we will confirm when your bag is ready at 14 King Street Arcade. Bring the confirmation email.",
+      "Yes — choose local pickup at checkout and we will confirm when your bag is ready at 45 Derby Street, Manchester M8 8HW. Bring the confirmation email.",
   },
   {
     group: "Orders",

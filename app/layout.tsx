@@ -58,9 +58,6 @@ export const metadata: Metadata = {
   creator: SITE_NAME,
   publisher: SITE_NAME,
   category: "shopping",
-  alternates: {
-    canonical: "/",
-  },
   openGraph: {
     type: "website",
     locale: "en_GB",
@@ -108,14 +105,19 @@ const organizationJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": ["ToyStore", "OnlineStore"],
       "@id": `${SITE_URL}/#organization`,
       name: SITE_NAME,
+      legalName: "Toy Bloom Ltd",
+      identifier: {
+        "@type": "PropertyValue",
+        propertyID: "UK Company Number",
+        value: "17511868",
+      },
       url: SITE_URL,
       logo: `${SITE_URL}/images/logo-bloom.jpg`,
-      description: SITE_DESCRIPTION,
       email: CONTACT.email,
-      telephone: CONTACT.phone,
+      telephone: "+44 7308 728361",
       address: {
         "@type": "PostalAddress",
         streetAddress: CONTACT.addressLine1,
@@ -124,6 +126,16 @@ const organizationJsonLd = {
         postalCode: CONTACT.postcode,
         addressCountry: "GB",
       },
+      openingHoursSpecification: [
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          opens: "09:30",
+          closes: "18:00",
+        },
+      ],
+      areaServed: { "@type": "Country", name: "United Kingdom" },
+      currenciesAccepted: "GBP",
       sameAs: publicSocialLinks(),
     },
     {
@@ -131,17 +143,8 @@ const organizationJsonLd = {
       "@id": `${SITE_URL}/#website`,
       url: SITE_URL,
       name: SITE_NAME,
-      description: SITE_DESCRIPTION,
       publisher: { "@id": `${SITE_URL}/#organization` },
       inLanguage: "en-GB",
-      potentialAction: {
-        "@type": "SearchAction",
-        target: {
-          "@type": "EntryPoint",
-          urlTemplate: `${SITE_URL}/shop/?q={search_term_string}`,
-        },
-        "query-input": "required name=search_term_string",
-      },
     },
   ],
 };

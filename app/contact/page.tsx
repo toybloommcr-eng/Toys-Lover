@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ExternalLink, Mail, MapPin, Navigation, Phone } from "lucide-react";
 import { CONTACT, MAPS_EMBED_SRC, MAPS_LINK, SITE_NAME } from "@/lib/constants";
 import { img } from "@/lib/media";
+import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { ContactForm } from "@/components/contact/ContactForm";
@@ -9,9 +10,13 @@ import { SocialIcons } from "@/components/ui/SocialIcons";
 import { PageHero } from "@/components/ui/PageHero";
 import { SafeImage } from "@/components/ui/SafeImage";
 
-export const metadata: Metadata = {
-  title: "Contact Us",
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/contact/",
+  coreTitle: "Contact Toy Bloom, Manchester Toy Shop",
+  description:
+    "Contact Toy Bloom at 45 Derby Street, Manchester M8 8HW. Call 07308 728361 or email toybloommcr@gmail.com. Open Monday to Saturday, 9:30–18:00.",
+  image: img.pageContact,
+});
 
 export default function ContactPage() {
   const query = `${CONTACT.addressLine1}, ${CONTACT.city}`;

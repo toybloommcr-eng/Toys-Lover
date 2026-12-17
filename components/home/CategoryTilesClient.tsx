@@ -26,7 +26,7 @@ export function CategoryTilesClient({
             category={category}
             count={count}
             productNames={showAll ? [] : productNames}
-            priority={index < 4}
+            priority={false}
           />
         ))}
       </div>

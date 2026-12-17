@@ -12,14 +12,19 @@ export type HeroSlide = {
 
 export function HeroSlider({ slides }: { slides: HeroSlide[] }) {
   const [index, setIndex] = useState(0);
+  const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    if (slides.length < 2) return;
+    setReady(true);
+  }, []);
+
+  useEffect(() => {
+    if (!ready || slides.length < 2) return;
     const id = window.setInterval(() => {
       setIndex((current) => (current + 1) % slides.length);
     }, 4500);
     return () => window.clearInterval(id);
-  }, [slides.length]);
+  }, [ready, slides.length]);
 
   const go = (next: number) => {
     setIndex((next + slides.length) % slides.length);
@@ -28,26 +33,32 @@ export function HeroSlider({ slides }: { slides: HeroSlide[] }) {
   return (
     <div className="relative mx-auto w-full max-w-lg lg:max-w-none">
       <div className="relative aspect-[5/4] overflow-hidden rounded-[2rem] bg-white shadow-soft ring-1 ring-cream-200">
-        {slides.map((slide, i) => (
+        {slides.map((slide, i) => {
+          if (!ready && i !== 0) return null;
+          const active = i === index;
+          return (
           <div
             key={slide.src}
             className={cn(
-              "absolute inset-0 transition-opacity duration-700 ease-out",
-              i === index ? "opacity-100" : "pointer-events-none opacity-0",
+              "absolute inset-0",
+              ready && "transition-opacity duration-700 ease-out",
+              active ? "opacity-100" : "pointer-events-none opacity-0",
             )}
-            aria-hidden={i !== index}
+            aria-hidden={!active}
           >
             <Image
               src={slide.src}
               alt={slide.alt}
               fill
               priority={i === 0}
+              {...(i === 0 ? {} : { loading: "lazy" as const })}
               sizes="(min-width: 1024px) 42vw, 90vw"
               quality={82}
               className="object-cover object-center"
             />
           </div>
-        ))}
+          );
+        })}
 
         <button
           type="button"

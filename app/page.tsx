@@ -1,4 +1,7 @@
+import type { Metadata } from "next";
 import { getBestSellers, getProductsByCategory, uniqueVisibleProducts } from "@/lib/data/products";
+import { img } from "@/lib/media";
+import { pageMetadata } from "@/lib/seo";
 import { isChristmasProduct } from "@/lib/christmas";
 import { rankProducts } from "@/lib/rank";
 import { Hero } from "@/components/home/Hero";
@@ -12,6 +15,14 @@ import { Newsletter } from "@/components/home/Newsletter";
 import { BestSellers } from "@/components/home/BestSellers";
 import { GlowHeading } from "@/components/home/GlowHeading";
 import { Container } from "@/components/ui/Container";
+
+export const metadata: Metadata = pageMetadata({
+  path: "/",
+  absoluteTitle: "Toy Shop in Manchester | Toys & Squishies UK · Toy Bloom",
+  description:
+    "Toy shop in Manchester. Squishies, plush, cars and more from Toy Bloom. UK delivery £3.99, Northern Ireland £15. Open Mon–Sat 9:30–18:00.",
+  image: img.homeHero,
+});
 
 export default function HomePage() {
   const bestsellers = getBestSellers().slice(0, 10);
