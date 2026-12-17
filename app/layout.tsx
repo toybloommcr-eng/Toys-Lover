@@ -12,6 +12,8 @@ import { Providers } from "@/lib/context/Providers";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { ChristmasTheme } from "@/components/home/ChristmasTheme";
+import { CookieBanner } from "@/components/analytics/CookieConsent";
+import { consentBootstrapScript, GOOGLE_SITE_VERIFICATION } from "@/lib/analytics";
 import "./globals.css";
 
 const fredoka = Fredoka({
@@ -97,6 +99,9 @@ export const metadata: Metadata = {
     apple: [{ url: "/images/logo-bloom.jpg", type: "image/jpeg" }],
   },
   manifest: "/manifest.webmanifest",
+  verification: {
+    google: GOOGLE_SITE_VERIFICATION,
+  },
 };
 
 const organizationJsonLd = {
@@ -144,6 +149,12 @@ const organizationJsonLd = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-GB" className={`${fredoka.variable} ${nunito.variable}`}>
+      <head>
+        <script
+          id="gtag-consent"
+          dangerouslySetInnerHTML={{ __html: consentBootstrapScript() }}
+        />
+      </head>
       <body className="min-h-screen overflow-x-hidden bg-cream-50 font-body text-ink-700 antialiased">
         <script
           type="application/ld+json"
@@ -161,6 +172,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="main">{children}</main>
           <Footer />
         </Providers>
+        <CookieBanner />
       </body>
     </html>
   );
