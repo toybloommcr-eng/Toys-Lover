@@ -2,17 +2,22 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Lock } from "lucide-react";
 import { img } from "@/lib/media";
+import { pageMetadata } from "@/lib/seo";
 import { PAYMENT_ACCOUNTS } from "@/lib/payments";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { PageHero } from "@/components/ui/PageHero";
 import { DepositPayForm } from "@/components/pay/DepositPayForm";
 
-export const metadata: Metadata = {
-  title: "Pay Now · Deposit",
-  description: "Pay a Toy Bloom deposit securely via official Stripe checkout.",
-  robots: { index: true, follow: true },
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/pay/",
+  coreTitle: "Pay a Deposit",
+  description:
+    "Pay a Toy Bloom deposit on Stripe’s official page. This is for an agreed deposit or custom payment, separate from the shop checkout.",
+  index: false,
+  canonical: false,
+  image: img.pageSale,
+});
 
 export default function PayPage() {
   return (

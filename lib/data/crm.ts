@@ -12,6 +12,7 @@ import crmCategoriesJson from "@/data/crm/categories.json";
 type CrmProduct = Partial<Product> & {
   id?: string; title?: string; category?: string; active?: boolean; tags?: string[]; sku?: string; costPrice?: number;
   compareAtPrice?: number | null;
+  updatedAt?: string;
 };
 type CrmCategory = Partial<Category> & { slug: string; name: string };
 
@@ -45,6 +46,7 @@ export function crmToProduct(p: CrmProduct): Product {
     priceTBC: p.priceTBC ? true : undefined,
     stock: Math.max(0, Number(p.stock) || 0),
     sku: typeof p.sku === "string" && p.sku.trim() ? p.sku.trim() : undefined,
+    updatedAt: typeof p.updatedAt === "string" && p.updatedAt.trim() ? p.updatedAt.trim() : undefined,
   };
 }
 

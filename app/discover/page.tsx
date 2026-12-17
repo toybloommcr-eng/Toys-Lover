@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { getLookbook } from "@/lib/data/products";
 import { posts } from "@/lib/data/blog";
@@ -11,10 +10,15 @@ import { ProductGrid } from "@/components/product/ProductGrid";
 import { PageHero } from "@/components/ui/PageHero";
 import { ToyPhoto } from "@/components/ui/ToyPhoto";
 import { formatDate, toTitleCase } from "@/lib/utils";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Discover",
-};
+export const metadata = pageMetadata({
+  path: "/discover/",
+  coreTitle: "Discover Toys",
+  description:
+    "A slower look at Toy Bloom: squishies, cars and notes from the journal. Manchester toy shop. UK delivery £3.99, Northern Ireland £15.",
+  image: img.pageDiscover,
+});
 
 const scenes = [
   {

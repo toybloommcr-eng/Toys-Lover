@@ -1,16 +1,22 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { brandCards } from "@/lib/data/brands";
 import { toTitleCase } from "@/lib/utils";
 import { img } from "@/lib/media";
+import { pageMetadata } from "@/lib/seo";
 import { PageHero } from "@/components/ui/PageHero";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { ToyPhoto } from "@/components/ui/ToyPhoto";
 
-export const metadata: Metadata = {
-  title: "Brands",
-};
+export const metadata = pageMetadata({
+  path: "/brands/",
+  coreTitle: "Brand Labels",
+  description:
+    "Labels used on Toy Bloom toys in Manchester. UK delivery £3.99, Northern Ireland £15. We post within the UK only.",
+  index: false,
+  canonical: true,
+  image: img.heroToys,
+});
 
 export default function BrandsPage() {
   return (

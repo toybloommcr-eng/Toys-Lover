@@ -14,12 +14,12 @@ export const FREE_SHIPPING_GBP = 60;
 export const CONTACT = {
   email: "toybloommcr@gmail.com",
   phone: "07308 728361",
-  addressLine1: "14 King Street Arcade",
+  addressLine1: "45 Derby Street",
   city: "Manchester",
   region: "Greater Manchester",
-  postcode: "M2 6AQ",
+  postcode: "M8 8HW",
   country: "United Kingdom",
-  hours: "Mon–Sat, 9:30 AM – 6:00 PM",
+  hours: "Mon–Sat 9:30–18:00, Sunday closed",
 };
 
 export const MAPS_EMBED_SRC = `https://maps.google.com/maps?q=${encodeURIComponent(

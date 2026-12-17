@@ -2,13 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { categories, getCategory } from "@/lib/data/categories";
-import { getProductsByCategory, SQUISHY_CATEGORY_SLUGS } from "@/lib/data/products";
+import { getProductsByCategory, products, SQUISHY_CATEGORY_SLUGS } from "@/lib/data/products";
 import { toTitleCase } from "@/lib/utils";
+import { breadcrumbJsonLd, categoryCrumbs, categoryDescription, categoryTitle } from "@/lib/seo";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { CategoryShop } from "@/components/shop/CategoryShop";
 import { ProductGrid } from "@/components/product/ProductGrid";
 import { PageHero } from "@/components/ui/PageHero";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 
 type Props = { params: { slug: string } };
 
@@ -18,21 +20,56 @@ export function generateStaticParams() {
 
 export function generateMetadata({ params }: Props): Metadata {
   const category = getCategory(params.slug);
-  return { title: category?.name ?? "Category" };
+  if (!category) return { title: "Category", robots: { index: false, follow: false } };
+  const count = getProductsByCategory(category.slug).length;
+  const titled = categoryTitle(category.name);
+  const description = categoryDescription(category, count);
+  const empty = count === 0;
+  return {
+    title: titled.metaTitle,
+    description,
+    alternates: { canonical: `/shop/${category.slug}/` },
+    ...(empty
+      ? { robots: { index: false, follow: true, googleBot: { index: false, follow: true } } }
+      : {}),
+    openGraph: {
+      title: titled.full,
+      description,
+      url: `/shop/${category.slug}/`,
+      images: [{ url: category.image, alt: category.name }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: titled.full,
+      description,
+      images: [category.image],
+    },
+  };
 }
 
 export default function CategoryPage({ params }: Props) {
   const category = getCategory(params.slug);
   if (!category) notFound();
 
-  const products = getProductsByCategory(category.slug);
+  const items = getProductsByCategory(category.slug);
+  const parent = category.parentSlug ? getCategory(category.parentSlug) : undefined;
+  const crumbs = categoryCrumbs(category, parent);
   const showSquishyPills = category.slug === "squishies" || category.parentSlug === "squishies";
+  const moreSquishies =
+    category.slug === "squishies"
+      ? products.filter((product) => product.categorySlug === "squishies")
+      : [];
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd(crumbs)) }}
+      />
+      <Breadcrumbs items={crumbs} />
       <PageHero
         image={category.image}
-        eyebrow={`${products.length} products in this category`}
+        eyebrow={`${items.length} products in this category`}
         title={category.name}
         description={category.longDescription}
       />
@@ -91,9 +128,20 @@ export default function CategoryPage({ params }: Props) {
                   </section>
                 );
               })}
+              {moreSquishies.length ? (
+                <section id="more-squishies">
+                  <div className="mb-4">
+                    <h2 className="font-display text-2xl font-bold text-ink-900">More Squishies</h2>
+                    <p className="mt-1 text-sm text-ink-500">
+                      {moreSquishies.length} more squishies filed in this aisle.
+                    </p>
+                  </div>
+                  <ProductGrid products={moreSquishies} compact wide />
+                </section>
+              ) : null}
             </div>
           ) : (
-            <CategoryShop category={category} products={products} />
+            <CategoryShop category={category} products={items} />
           )}
         </Container>
       </Section>

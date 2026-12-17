@@ -29,6 +29,14 @@ export function AddButton({ slug, label = "Add", ask = false }: { slug: string; 
   const product = getProduct(slug);
   const qty = product && isSquishyEachCategorySlug(product.categorySlug) ? 12 : 1;
 
+  if (product && product.stock <= 0 && !ask) {
+    return (
+      <Button type="button" size="sm" className="w-full" disabled>
+        Out of stock
+      </Button>
+    );
+  }
+
   if (ask) {
     return (
       <Button href="/contact/" size="sm" className="w-full">

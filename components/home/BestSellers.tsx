@@ -52,9 +52,7 @@ function BestSellerCard({ product, index }: { product: Product; index: number })
     : product.isBestSeller
       ? "bg-sun-400 text-ink-800"
       : "bg-coral-500 text-white";
-  // Horizontal carousel keeps most cards off-screen — Next/Image defaults to lazy,
-  // so off-screen slides stay blank until the strip is scrolled. Force eager.
-  const priority = index < 3;
+  // Below the fold on a phone. Do not preload these: they were competing with the hero.
 
   return (
     <article className="bestseller-card flex h-full flex-col overflow-hidden rounded-[1.6rem] bg-white ring-1 ring-cream-200 transition hover:-translate-y-0.5 hover:shadow-soft">
@@ -69,8 +67,8 @@ function BestSellerCard({ product, index }: { product: Product; index: number })
             fill
             sizes="(min-width: 1280px) 212px, (min-width: 640px) 36vw, 70vw"
             quality={78}
-            priority={priority}
-            loading="eager"
+            priority={false}
+            loading="lazy"
             decoding="async"
             className="object-contain object-center bg-white p-0.5 bestseller-photo product-shot sm:p-1"
           />

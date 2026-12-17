@@ -3,7 +3,7 @@ import { Container } from "@/components/ui/Container";
 
 const badges = [
   { icon: Truck, title: "UK Shipping £3.99", text: "Northern Ireland £15 · Free Manchester pickup" },
-  { icon: RotateCcw, title: "Easy Returns", text: "14-day hassle-free returns" },
+  { icon: RotateCcw, title: "14-day returns", text: "Unused items. You pay return postage." },
   { icon: Lock, title: "Secure Checkout", text: "100% safe & secure payments" },
   { icon: Leaf, title: "Sustainably Made", text: "Eco-friendly toys and packaging" },
 ];

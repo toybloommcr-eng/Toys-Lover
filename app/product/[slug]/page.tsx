@@ -7,8 +7,16 @@ import {
   products,
 } from "@/lib/data/products";
 import { getCategory } from "@/lib/data/categories";
-import { SITE_NAME, SITE_URL } from "@/lib/constants";
-import { formatPrice, getBoxDeal, isPriceOnRequest, isUnitWholesale, listingPrice, minOrderLabel, toTitleCase } from "@/lib/utils";
+import { formatPrice, getBoxDeal, isPriceOnRequest, isUnitWholesale, listingPrice, minOrderLabel } from "@/lib/utils";
+import {
+  breadcrumbJsonLd,
+  cleanBrand,
+  displayTitle,
+  productCrumbs,
+  productJsonLd,
+  productMetaDescription,
+  brandTitle,
+} from "@/lib/seo";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { Badge } from "@/components/ui/Badge";
@@ -17,6 +25,7 @@ import { ProductActions } from "@/components/product/ProductActions";
 import { ProductTabs } from "@/components/product/ProductTabs";
 import { ProductGrid } from "@/components/product/ProductGrid";
 import { ItemCode } from "@/components/product/ItemCode";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 
 type Props = { params: { slug: string } };
 
@@ -26,26 +35,25 @@ export function generateStaticParams() {
 
 export function generateMetadata({ params }: Props): Metadata {
   const product = getProduct(params.slug);
-  if (!product) return { title: "Product" };
-  const title = toTitleCase(product.name);
-  const description =
-    product.description?.slice(0, 155) ||
-    `Buy ${title} from ${SITE_NAME}. UK shipping £3.99. Northern Ireland £15. UK addresses only.`;
+  if (!product) return { title: "Product", robots: { index: false, follow: false } };
+  const title = displayTitle(product.name);
+  const titled = brandTitle(title);
+  const description = productMetaDescription(product);
   const image = product.images[0];
   return {
-    title,
+    title: titled.metaTitle,
     description,
     alternates: { canonical: `/product/${product.slug}/` },
     openGraph: {
       type: "website",
-      title,
+      title: titled.full,
       description,
       url: `/product/${product.slug}/`,
       images: [{ url: image, alt: title }],
     },
     twitter: {
       card: "summary_large_image",
-      title,
+      title: titled.full,
       description,
       images: [image],
     },
@@ -62,41 +70,32 @@ export default function ProductPage({ params }: Props) {
   const price = listingPrice(product);
   const wholesale = isUnitWholesale(product);
   const ask = isPriceOnRequest(product);
-  const productJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: product.name,
-    image: product.images.map((src) => `${SITE_URL}${src}`),
-    description: product.description,
-    sku: product.sku || product.slug,
-    brand: { "@type": "Brand", name: product.brand },
-    category: category?.name,
-    offers: {
-      "@type": "Offer",
-      url: `${SITE_URL}/product/${product.slug}/`,
-      priceCurrency: "GBP",
-      ...(ask ? {} : { price: product.price.toFixed(2) }),
-      availability: "https://schema.org/InStock",
-      seller: { "@type": "Organization", name: SITE_NAME },
-    },
-  };
+  const name = displayTitle(product.name);
+  const brand = cleanBrand(product.brand);
+  const crumbs = productCrumbs(product, category);
+  const structured = [productJsonLd(product, category), breadcrumbJsonLd(crumbs)];
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structured) }}
       />
+      <Breadcrumbs items={crumbs} />
       <Section className="pt-10">
         <Container className="grid gap-10 lg:grid-cols-2">
-          <ProductGallery images={product.images} name={product.name} />
+          <ProductGallery images={product.images} name={name} />
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-ink-400">
-              {category?.name} · {product.brand}
+              {category?.name}
+              {brand ? ` · ${brand}` : ""}
             </p>
             <h1 className="heading-glow mt-2 break-words font-display text-3xl font-extrabold text-ink-900 sm:text-4xl">
-              {toTitleCase(product.name)}
+              {name}
             </h1>
+            {product.stock > 0 ? null : (
+              <p className="mt-2 text-sm font-bold text-coral-600">Out of stock</p>
+            )}
             <ItemCode sku={product.sku} className="mt-1 text-sm" />
             <div className="mt-3 flex flex-wrap items-center gap-3">
               {category ? (

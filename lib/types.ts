@@ -41,6 +41,8 @@ export interface Product {
   stock: number;
   /** Short unique item code from the Toy Bloom dashboard, e.g. TB-0001. */
   sku?: string;
+  /** Last significant catalogue update, from the CRM file. Not the build time. */
+  updatedAt?: string;
 }
 
 export interface BlogPost {
@@ -68,9 +70,3 @@ export interface CartItem {
   quantity: number;
 }
 
-export interface TeamMember {
-  name: string;
-  role: string;
-  bio: string;
-  image: string;
-}

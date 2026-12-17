@@ -1,6 +1,17 @@
+import type { Metadata } from "next";
 import { SITE_NAME } from "@/lib/constants";
+import { pageMetadata } from "@/lib/seo";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
+
+export const metadata: Metadata = pageMetadata({
+  path: "/404/",
+  coreTitle: "Page not found",
+  description:
+    "That page is not on the Toy Bloom site. Go back to the Manchester toy shop homepage, or browse the categories.",
+  index: false,
+  canonical: false,
+});
 
 export default function NotFound() {
   return (

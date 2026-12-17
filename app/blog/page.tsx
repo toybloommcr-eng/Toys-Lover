@@ -4,15 +4,20 @@ import { ArrowUpRight } from "lucide-react";
 import { getFeaturedPost, posts } from "@/lib/data/blog";
 import { formatDate, toTitleCase } from "@/lib/utils";
 import { img } from "@/lib/media";
+import { pageMetadata } from "@/lib/seo";
 import { PageHero } from "@/components/ui/PageHero";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { Badge } from "@/components/ui/Badge";
 import { SafeImage } from "@/components/ui/SafeImage";
 
-export const metadata: Metadata = {
-  title: "Blog",
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/blog/",
+  coreTitle: "Toy & Parenting Blog",
+  description:
+    "Notes from Toy Bloom on gifts, play and toy safety. A Manchester toy shop. UK delivery £3.99, Northern Ireland £15.",
+  image: img.pageBlog,
+});
 
 export default function BlogPage() {
   const featured = getFeaturedPost();
@@ -25,7 +30,7 @@ export default function BlogPage() {
         image={img.pageBlog}
         eyebrow="Journal"
         title="Notes for parents who want play to feel wiser, not louder."
-        description="Gift guides, safety explainers, and rainy-day ideas from the Toy Bloom team."
+        description="Gift guides, safety explainers, and rainy-day ideas from Toy Bloom."
       />
       <Section>
         <Container>
