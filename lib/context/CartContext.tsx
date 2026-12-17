@@ -5,6 +5,7 @@ import {
   useCallback,
   useContext,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useState,
 } from "react";
@@ -15,6 +16,8 @@ const STORAGE_KEY = "toy-bloom-cart";
 type CartContextValue = {
   items: CartItem[];
   itemCount: number;
+  /** False until the stored basket has been read. Inputs must wait for this. */
+  ready: boolean;
   addItem: (slug: string, quantity?: number) => void;
   removeItem: (slug: string) => void;
   updateQuantity: (slug: string, quantity: number) => void;
@@ -39,7 +42,8 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   const [items, setItems] = useState<CartItem[]>([]);
   const [ready, setReady] = useState(false);
 
-  useEffect(() => {
+  // Before paint, so checkout never mounts its fields and then swaps them out.
+  useLayoutEffect(() => {
     setItems(readStoredCart());
     setReady(true);
   }, []);
@@ -86,12 +90,13 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     () => ({
       items,
       itemCount,
+      ready,
       addItem,
       removeItem,
       updateQuantity,
       clearCart,
     }),
-    [items, itemCount, addItem, removeItem, updateQuantity, clearCart],
+    [items, itemCount, ready, addItem, removeItem, updateQuantity, clearCart],
   );
 
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
