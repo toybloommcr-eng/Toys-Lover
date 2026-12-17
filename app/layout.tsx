@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Fredoka, Nunito } from "next/font/google";
+import localFont from "next/font/local";
 import {
   CONTACT,
   SITE_DESCRIPTION,
@@ -16,18 +16,20 @@ import { CookieBanner } from "@/components/analytics/CookieConsent";
 import { consentBootstrapScript, GOOGLE_SITE_VERIFICATION } from "@/lib/analytics";
 import "./globals.css";
 
-const fredoka = Fredoka({
-  subsets: ["latin"],
-  variable: "--font-display",
+// Latin files from Google Fonts, kept in the repo so the build does not depend on
+// the Google CSS URL format. Licences: fonts/OFL-Fredoka.txt and fonts/OFL-Nunito.txt.
+const fredoka = localFont({
+  src: "../fonts/fredoka-latin.woff2",
+  weight: "600 700",
   display: "swap",
-  weight: ["600", "700"],
+  variable: "--font-display",
 });
 
-const nunito = Nunito({
-  subsets: ["latin"],
-  variable: "--font-body",
+const nunito = localFont({
+  src: "../fonts/nunito-latin.woff2",
+  weight: "400 700",
   display: "swap",
-  weight: ["400", "700"],
+  variable: "--font-body",
 });
 
 export const viewport: Viewport = {
