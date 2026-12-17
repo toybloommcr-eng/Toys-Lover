@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { memo, useCallback, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Lock, Loader2 } from "lucide-react";
 import { useCart } from "@/lib/context/CartContext";
 import { cartSubtotal, resolveCartLines } from "@/lib/cart-lines";
@@ -17,28 +17,129 @@ import {
 import { Input, Select, Textarea } from "@/components/ui/Input";
 import { Button } from "@/components/ui/Button";
 
+/**
+ * Typed delivery details for this page load.
+ * Postage updates must not write these back onto the inputs — a controlled
+ * `value=""` (or a remount with defaultValue="") was clearing phone, street
+ * and postcode after the customer had already typed them.
+ */
+const deliveryDraft: Record<string, string> = {};
+
+function rememberDraft(target: EventTarget | null) {
+  if (!(target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement)) return;
+  if (!target.name) return;
+  deliveryDraft[target.name] = target.value;
+}
+
+const TextField = memo(function TextField({
+  label,
+  name,
+  type,
+  autoComplete,
+  required,
+  placeholder,
+}: {
+  label: string;
+  name: string;
+  type?: string;
+  autoComplete?: string;
+  required?: boolean;
+  placeholder?: string;
+}) {
+  const [initial] = useState(() => deliveryDraft[name] || "");
+  return (
+    <Input
+      label={label}
+      name={name}
+      type={type}
+      autoComplete={autoComplete}
+      required={required}
+      placeholder={placeholder}
+      defaultValue={initial || undefined}
+    />
+  );
+});
+
+const PostcodeField = memo(function PostcodeField({ required }: { required: boolean }) {
+  const [initial] = useState(() => deliveryDraft.postcode || "");
+  return (
+    <Input
+      label="Postcode"
+      name="postcode"
+      required={required}
+      autoComplete="postal-code"
+      placeholder={isNorthernIreland("United Kingdom", initial) ? "e.g. BT1 1AA" : "e.g. M1 1AE"}
+      defaultValue={initial || undefined}
+      onChange={(event) => {
+        const next = event.target.value;
+        event.currentTarget.placeholder = isNorthernIreland("United Kingdom", next) ? "e.g. BT1 1AA" : "e.g. M1 1AE";
+      }}
+    />
+  );
+});
+
+const NoteField = memo(function NoteField() {
+  const [initial] = useState(() => deliveryDraft.note || "");
+  return (
+    <Textarea
+      label="Gift note (optional)"
+      name="note"
+      placeholder="Happy birthday…"
+      maxLength={500}
+      hint="Optional. Up to 500 characters. We add this to the order for packing."
+      defaultValue={initial || undefined}
+    />
+  );
+});
+
 const methodLabel: Record<string, string> = {
   stripe: "Stripe",
   card: "Credit / debit card",
 };
 
 export function CheckoutForm({ method = "stripe" }: { method?: string }) {
-  const { items } = useCart();
+  const { items, ready } = useCart();
   const lines = useMemo(() => resolveCartLines(items), [items]);
   const subtotal = useMemo(() => cartSubtotal(lines), [lines]);
   const [delivery, setDelivery] = useState("standard");
   const [country, setCountry] = useState("United Kingdom");
-  const [postcode, setPostcode] = useState("");
+  const [postcode, setPostcode] = useState(() => deliveryDraft.postcode || "");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const formRef = useRef<HTMLFormElement>(null);
   const shipping = shippingGbp({ delivery, country, postcode });
   const total = subtotal + shipping;
 
-  function onDeliveryChange(next: string) {
+  const onDeliveryChange = useCallback((next: string) => {
     setDelivery(next === "pickup" ? "pickup" : "standard");
     setCountry("United Kingdom");
+  }, []);
+
+  function onFormInput(event: React.FormEvent<HTMLFormElement>) {
+    rememberDraft(event.target);
+    if (event.target instanceof HTMLInputElement && event.target.name === "postcode") {
+      setPostcode(event.target.value);
+    }
   }
+
+  // If the field tree is mounted again, put the draft back only where the
+  // customer has not already typed something.
+  useLayoutEffect(() => {
+    const form = formRef.current;
+    if (!form) return;
+    form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>("input[name], textarea[name]").forEach((node) => {
+      const saved = deliveryDraft[node.name];
+      if (saved && node.value === "") node.value = saved;
+    });
+    const savedPostcode = deliveryDraft.postcode;
+    if (savedPostcode) setPostcode((current) => current || savedPostcode);
+  }, [ready, lines.length]);
+
   const payName = methodLabel[method] ?? "Stripe";
+
+  if (!ready) {
+    return <div className="h-64 animate-pulse rounded-3xl bg-cream-100" />;
+  }
 
   if (lines.length === 0) {
     return (
@@ -55,7 +156,9 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
 
   return (
     <form
+      ref={formRef}
       className="grid gap-8 lg:grid-cols-[1fr_20rem]"
+      onInput={onFormInput}
       onSubmit={async (event) => {
         event.preventDefault();
         setError("");
@@ -112,26 +215,18 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
       <div className="space-y-6 rounded-3xl bg-white p-6 shadow-soft">
         <h2 className="heading-glow font-display text-xl font-extrabold">Contact</h2>
         <div className="grid gap-4 sm:grid-cols-2">
-          <Input label="Full name" name="name" required autoComplete="name" />
-          <Input label="Email" name="email" type="email" required autoComplete="email" />
-          <Input label="Phone" name="phone" required autoComplete="tel" defaultValue="" placeholder={CONTACT.phone} />
+          <TextField label="Full name" name="name" required autoComplete="name" />
+          <TextField label="Email" name="email" type="email" required autoComplete="email" />
+          <TextField label="Phone" name="phone" type="tel" required autoComplete="tel" placeholder={CONTACT.phone} />
         </div>
 
         <h2 className="heading-glow font-display text-xl font-extrabold">Shipping address</h2>
         <p className="text-sm text-ink-500">Where should we send this order? Required before payment.</p>
-        <Input label="Street address" name="street" required autoComplete="street-address" placeholder="House number and street" />
+        <TextField label="Street address" name="street" required autoComplete="street-address" placeholder="House number and street" />
         <div className="grid gap-4 sm:grid-cols-2">
-          <Input label="City / town" name="city" required autoComplete="address-level2" />
-          <Input label="County / region" name="region" autoComplete="address-level1" placeholder="Optional" />
-          <Input
-            label="Postcode"
-            name="postcode"
-            required={delivery !== "pickup"}
-            autoComplete="postal-code"
-            placeholder={isNorthernIreland(country, postcode) ? "e.g. BT1 1AA" : "e.g. M1 1AE"}
-            value={postcode}
-            onChange={(event) => setPostcode(event.target.value)}
-          />
+          <TextField label="City / town" name="city" required autoComplete="address-level2" />
+          <TextField label="County / region" name="region" autoComplete="address-level1" placeholder="Optional" />
+          <PostcodeField required={delivery !== "pickup"} />
           <Select
             label="Country"
             name="country"
@@ -154,7 +249,7 @@ export function CheckoutForm({ method = "stripe" }: { method?: string }) {
           <option value="pickup">Pickup in {CONTACT.city} · Free</option>
         </Select>
 
-        <Textarea label="Gift note (optional)" name="note" placeholder="Happy birthday…" maxLength={500} hint="Optional. Up to 500 characters. We add this to the order for packing." />
+        <NoteField />
 
         <h2 className="heading-glow font-display text-xl font-extrabold">
           Payment · {toTitleCase(payName)}
