@@ -19741,7 +19741,7 @@
     "category": "jumbo-squishies",
     "price": 51,
     "compareAtPrice": 60,
-    "stock": 120,
+    "stock": 0,
     "sku": "TB-0530",
     "costPrice": 0,
     "images": [
@@ -19766,7 +19766,7 @@
     "isNew": true,
     "id": "ec88663a-e2da-40bd-829d-b84dd6bcd1bb",
     "slug": "jumbo-crunchy-grapes-squishy-cso8",
-    "updatedAt": "2026-11-25T13:50:21.531Z"
+    "updatedAt": "2026-12-18T14:49:54.361Z"
   },
   {
     "title": "Jumbo Christmas Gift Box Squishy",
