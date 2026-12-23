@@ -26907,5 +26907,24 @@
     "id": "0f53c055-c64a-402e-bba1-1eef817c10c4",
     "slug": "crunchy-banana-squishy-fun-mq0r",
     "updatedAt": "2026-12-23T18:15:31.800Z"
+  },
+  {
+    "title": "CRUNCHY PEANUT SQUEEZE",
+    "description": "",
+    "category": "crunchy-squishies",
+    "price": 300,
+    "compareAtPrice": 30,
+    "stock": 120,
+    "sku": "TB-0814",
+    "costPrice": 36,
+    "images": [
+      "/products/1798049771697-ht6ssp.jpg",
+      "/products/1798049775218-uogibi.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "9a49ba7b-a6f1-490a-9df4-c57aef66c97c",
+    "slug": "crunchy-peanut-squeeze-oltj",
+    "updatedAt": "2026-12-23T18:28:23.769Z"
   }
 ]
