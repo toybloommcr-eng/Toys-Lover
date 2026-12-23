@@ -26999,5 +26999,23 @@
     "id": "e7161527-5c2d-4cde-93f3-dbf2480675f0",
     "slug": "vesline-grape-juice-squishy-blnq",
     "updatedAt": "2026-12-23T18:50:00.951Z"
+  },
+  {
+    "title": "VASELINE ORANGE SQUIOSHY LUCK",
+    "description": "",
+    "category": "vaseline-squishies",
+    "price": 30,
+    "compareAtPrice": 36,
+    "stock": 0,
+    "sku": "TB-0819",
+    "costPrice": 0,
+    "images": [
+      "/products/1798051892417-rg4aef.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "fcf13c27-e4ab-4c89-9ac9-ccd747ec14a7",
+    "slug": "vaseline-orange-squioshy-luck-9083",
+    "updatedAt": "2026-12-23T18:54:31.413Z"
   }
 ]
