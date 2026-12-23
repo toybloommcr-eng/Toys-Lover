@@ -27006,7 +27006,7 @@
     "category": "vaseline-squishies",
     "price": 30,
     "compareAtPrice": 36,
-    "stock": 0,
+    "stock": 120,
     "sku": "TB-0819",
     "costPrice": 0,
     "images": [
@@ -27016,6 +27016,6 @@
     "active": true,
     "id": "fcf13c27-e4ab-4c89-9ac9-ccd747ec14a7",
     "slug": "vaseline-orange-squioshy-luck-9083",
-    "updatedAt": "2026-12-23T18:54:31.413Z"
+    "updatedAt": "2026-12-23T18:54:47.396Z"
   }
 ]
