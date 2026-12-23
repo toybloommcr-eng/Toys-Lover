@@ -26856,11 +26856,11 @@
     "title": "CRUNCHY TROLLEY CASE SQUISHY",
     "description": "",
     "category": "crunchy-squishies",
-    "price": 300,
-    "compareAtPrice": 30,
+    "price": 30,
+    "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0811",
-    "costPrice": 36,
+    "costPrice": 0,
     "images": [
       "/products/1798047488751-jr8wk6.jpg",
       "/products/1798047491714-09hzxq.jpg"
@@ -26869,7 +26869,7 @@
     "active": true,
     "id": "3637c3f7-1649-4449-ae0f-1eea5c84fc10",
     "slug": "crunchy-trolley-case-squishy-pel4",
-    "updatedAt": "2026-12-23T17:50:38.606Z"
+    "updatedAt": "2026-12-23T18:46:39.414Z"
   },
   {
     "title": "CRUNCHY HAWAII BREAD SQUISHY",
