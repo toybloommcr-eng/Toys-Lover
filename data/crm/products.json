@@ -26912,11 +26912,11 @@
     "title": "CRUNCHY PEANUT SQUEEZE",
     "description": "",
     "category": "crunchy-squishies",
-    "price": 300,
-    "compareAtPrice": 30,
+    "price": 30,
+    "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0814",
-    "costPrice": 36,
+    "costPrice": 0,
     "images": [
       "/products/1798049771697-ht6ssp.jpg",
       "/products/1798049775218-uogibi.jpg"
@@ -26925,7 +26925,7 @@
     "active": true,
     "id": "9a49ba7b-a6f1-490a-9df4-c57aef66c97c",
     "slug": "crunchy-peanut-squeeze-oltj",
-    "updatedAt": "2026-12-23T18:28:23.769Z"
+    "updatedAt": "2026-12-23T18:45:44.112Z"
   },
   {
     "title": "CRUNCHY POTATO SQUISHY",
