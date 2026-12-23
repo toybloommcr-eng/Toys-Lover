@@ -26950,11 +26950,11 @@
     "title": "CRUNCHY EGG TART SQUEEZE",
     "description": "",
     "category": "crunchy-squishies",
-    "price": 300,
-    "compareAtPrice": 30,
+    "price": 30,
+    "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0816",
-    "costPrice": 36,
+    "costPrice": 0,
     "images": [
       "/products/1798050688135-w1gd9d.jpg"
     ],
@@ -26962,7 +26962,7 @@
     "active": true,
     "id": "16bef484-705b-4e38-a5cb-28620c4a540f",
     "slug": "crunchy-egg-tart-squeeze-f1x4",
-    "updatedAt": "2026-12-23T18:39:28.776Z"
+    "updatedAt": "2026-12-23T18:45:04.816Z"
   },
   {
     "title": "CRUNCHY SOY MILK BUN SQUISHY",
