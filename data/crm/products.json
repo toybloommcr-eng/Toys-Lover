@@ -26870,5 +26870,24 @@
     "id": "3637c3f7-1649-4449-ae0f-1eea5c84fc10",
     "slug": "crunchy-trolley-case-squishy-pel4",
     "updatedAt": "2026-12-23T17:50:38.606Z"
+  },
+  {
+    "title": "CRUNCHY HAWAII BREAD SQUISHY",
+    "description": "",
+    "category": "crunchy-squishies",
+    "price": 300,
+    "compareAtPrice": 30,
+    "stock": 120,
+    "sku": "TB-0812",
+    "costPrice": 36,
+    "images": [
+      "/products/1798049081982-dq5jnw.jpg",
+      "/products/1798049084736-0nbcrw.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "066def68-a98c-4a2f-9db2-aa248423f141",
+    "slug": "crunchy-hawaii-bread-squishy-9f4j",
+    "updatedAt": "2026-12-23T18:11:25.433Z"
   }
 ]
