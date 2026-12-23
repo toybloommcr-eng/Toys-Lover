@@ -26963,5 +26963,23 @@
     "id": "16bef484-705b-4e38-a5cb-28620c4a540f",
     "slug": "crunchy-egg-tart-squeeze-f1x4",
     "updatedAt": "2026-12-23T18:39:28.776Z"
+  },
+  {
+    "title": "CRUNCHY SOY MILK BUN SQUISHY",
+    "description": "",
+    "category": "squishies",
+    "price": 30,
+    "compareAtPrice": 36,
+    "stock": 0,
+    "sku": "TB-0817",
+    "costPrice": 0,
+    "images": [
+      "/products/1798051353428-mszaw1.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "45c43303-3d1e-4225-baac-65fe49472f94",
+    "slug": "crunchy-soy-milk-bun-squishy-wihs",
+    "updatedAt": "2026-12-23T18:44:38.797Z"
   }
 ]
