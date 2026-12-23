@@ -26833,5 +26833,23 @@
     "id": "e215160e-2d29-491d-9eb2-afe6872451df",
     "slug": "vaseline-yellow-butter-otl6",
     "updatedAt": "2026-12-16T19:09:50.245Z"
+  },
+  {
+    "title": "CRUNCHY SWISS ROLL SQUISHY",
+    "description": "",
+    "category": "squishies",
+    "price": 30,
+    "compareAtPrice": 30,
+    "stock": 120,
+    "sku": "TB-0810",
+    "costPrice": 36,
+    "images": [
+      "/products/1798047204100-2xgfk1.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "0a5e6899-f132-412c-a436-af6617a76555",
+    "slug": "crunchy-swiss-roll-squishy-shq4",
+    "updatedAt": "2026-12-23T17:37:48.924Z"
   }
 ]
