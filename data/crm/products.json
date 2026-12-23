@@ -26981,5 +26981,23 @@
     "id": "45c43303-3d1e-4225-baac-65fe49472f94",
     "slug": "crunchy-soy-milk-bun-squishy-wihs",
     "updatedAt": "2026-12-23T18:47:01.866Z"
+  },
+  {
+    "title": "VESLINE GRAPE JUICE SQUISHY",
+    "description": "",
+    "category": "vaseline-squishies",
+    "price": 30,
+    "compareAtPrice": 36,
+    "stock": 120,
+    "sku": "TB-0818",
+    "costPrice": 0,
+    "images": [
+      "/products/1798051682472-09kf8q.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "e7161527-5c2d-4cde-93f3-dbf2480675f0",
+    "slug": "vesline-grape-juice-squishy-blnq",
+    "updatedAt": "2026-12-23T18:50:00.951Z"
   }
 ]
