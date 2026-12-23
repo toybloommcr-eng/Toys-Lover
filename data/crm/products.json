@@ -26926,5 +26926,24 @@
     "id": "9a49ba7b-a6f1-490a-9df4-c57aef66c97c",
     "slug": "crunchy-peanut-squeeze-oltj",
     "updatedAt": "2026-12-23T18:28:23.769Z"
+  },
+  {
+    "title": "CRUNCHY POTATO SQUISHY",
+    "description": "",
+    "category": "crunchy-squishies",
+    "price": 300,
+    "compareAtPrice": 30,
+    "stock": 120,
+    "sku": "TB-0815",
+    "costPrice": 36,
+    "images": [
+      "/products/1798050529037-sbqxci.jpg",
+      "/products/1798050531799-uicbdd.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "576164e2-bd2b-4349-95a3-05b49db75ef2",
+    "slug": "crunchy-potato-squishy-4znl",
+    "updatedAt": "2026-12-23T18:30:58.046Z"
   }
 ]
