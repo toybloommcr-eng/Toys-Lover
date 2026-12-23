@@ -26931,11 +26931,11 @@
     "title": "CRUNCHY POTATO SQUISHY",
     "description": "",
     "category": "crunchy-squishies",
-    "price": 300,
-    "compareAtPrice": 30,
+    "price": 30,
+    "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0815",
-    "costPrice": 36,
+    "costPrice": 0,
     "images": [
       "/products/1798050529037-sbqxci.jpg",
       "/products/1798050531799-uicbdd.jpg"
@@ -26944,7 +26944,7 @@
     "active": true,
     "id": "576164e2-bd2b-4349-95a3-05b49db75ef2",
     "slug": "crunchy-potato-squishy-4znl",
-    "updatedAt": "2026-12-23T18:30:58.046Z"
+    "updatedAt": "2026-12-23T18:45:23.677Z"
   },
   {
     "title": "CRUNCHY EGG TART SQUEEZE",
