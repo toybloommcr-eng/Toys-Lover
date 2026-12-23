@@ -26851,5 +26851,24 @@
     "id": "0a5e6899-f132-412c-a436-af6617a76555",
     "slug": "crunchy-swiss-roll-squishy-shq4",
     "updatedAt": "2026-12-23T17:37:48.924Z"
+  },
+  {
+    "title": "CRUNCHY TROLLEY CASE SQUISHY",
+    "description": "",
+    "category": "crunchy-squishies",
+    "price": 300,
+    "compareAtPrice": 30,
+    "stock": 120,
+    "sku": "TB-0811",
+    "costPrice": 36,
+    "images": [
+      "/products/1798047488751-jr8wk6.jpg",
+      "/products/1798047491714-09hzxq.jpg"
+    ],
+    "tags": [],
+    "active": true,
+    "id": "3637c3f7-1649-4449-ae0f-1eea5c84fc10",
+    "slug": "crunchy-trolley-case-squishy-pel4",
+    "updatedAt": "2026-12-23T17:50:38.606Z"
   }
 ]
