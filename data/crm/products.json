@@ -26889,5 +26889,23 @@
     "id": "066def68-a98c-4a2f-9db2-aa248423f141",
     "slug": "crunchy-hawaii-bread-squishy-9f4j",
     "updatedAt": "2026-12-23T18:11:25.433Z"
+  },
+  {
+    "title": "CRUNCHY BANANA SQUISHY FUN",
+    "description": "",
+    "category": "crunchy-squishies",
+    "price": 300,
+    "compareAtPrice": 30,
+    "stock": 120,
+    "sku": "TB-0813",
+    "costPrice": 36,
+    "images": [
+      "/products/1798049702228-fly1u3.jpg"
+    ],
+    "tags": [],
+    "active": false,
+    "id": "0f53c055-c64a-402e-bba1-1eef817c10c4",
+    "slug": "crunchy-banana-squishy-fun-mq0r",
+    "updatedAt": "2026-12-23T18:15:31.800Z"
   }
 ]
