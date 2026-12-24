@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import type { Category, Product } from "@/lib/types";
 import { SITE_NAME, SITE_URL } from "@/lib/constants";
 import { listingPrice, minOrderLabel, toTitleCase } from "@/lib/utils";
+import { cleanCopy } from "@/lib/clean-copy";
+import { optimizedSrc } from "@/lib/responsive-image";
+
+export { cleanCopy };
 
 /** Full document titles stay at or under this before we drop the brand suffix. */
 export const TITLE_LIMIT = 65;
@@ -18,20 +22,6 @@ const BRAND_SUFFIX = ` · ${SITE_NAME}`;
  */
 export const RETURN_FEES_CUSTOMER = "https://schema.org/ReturnFeesCustomerResponsibility";
 export const RETURN_FEES_FREE = "https://schema.org/FreeReturn";
-
-export function cleanCopy(text: string): string {
-  return text
-    .replace(/\*\*/g, "")
-    .replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]/g, "")
-    .replace(/[\u2600-\u27BF\u2300-\u23FF\u2B00-\u2BFF\uFE0F\u200D]/g, "")
-    .replace(/manchester toys telegram stock[^.]*\.?/gi, " ")
-    .replace(/added from whatsapp[^.]*\.?/gi, " ")
-    .replace(/dm for bulk price[^.]*\.?/gi, " ")
-    .replace(/photographed from the new delivery[^.]*\.?/gi, " ")
-    .replace(/the kind of bright plush us toy shops[^.]*\.?/gi, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
 
 /** Strips markdown, emoji and trailing punctuation from a product name. */
 export function cleanTitle(name: string): string {
@@ -105,7 +95,8 @@ export function pageMetadata(options: PageMetaOptions): Metadata {
   const description = clampDescription(options.description);
   const index = options.index !== false;
   const withCanonical = options.canonical !== false && (index || options.canonical === true);
-  const images = options.image ? [{ url: options.image, alt: titled.full }] : undefined;
+  const imageUrl = options.image ? optimizedSrc(options.image, 1200) : undefined;
+  const images = imageUrl ? [{ url: imageUrl, alt: titled.full }] : undefined;
   return {
     title: titled.metaTitle,
     description,
@@ -130,7 +121,7 @@ export function pageMetadata(options: PageMetaOptions): Metadata {
       card: "summary_large_image",
       title: titled.full,
       description,
-      ...(options.image ? { images: [options.image] } : {}),
+      ...(imageUrl ? { images: [imageUrl] } : {}),
     },
   };
 }
@@ -248,7 +239,9 @@ export function productJsonLd(product: Product, category?: Category) {
     "@type": "Product",
     "@id": `${url}#product`,
     name,
-    image: product.images.map((src) => (src.startsWith("http") ? src : `${SITE_URL}${src}`)),
+    image: product.images.map((src) =>
+      src.startsWith("http") ? src : `${SITE_URL}${optimizedSrc(src, 1200)}`,
+    ),
     description: productJsonLdDescription(product),
     sku: product.sku || product.slug,
     ...(category ? { category: category.name } : {}),

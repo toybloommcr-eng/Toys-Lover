@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -46,12 +46,12 @@ export function HeroSlider({ slides }: { slides: HeroSlide[] }) {
             )}
             aria-hidden={!active}
           >
-            <Image
+            <ResponsiveImage
               src={slide.src}
               alt={slide.alt}
               fill
               priority={i === 0}
-              {...(i === 0 ? {} : { loading: "lazy" as const })}
+              loading={i === 0 ? "eager" : "lazy"}
               sizes="(min-width: 1024px) 42vw, 90vw"
               quality={82}
               className="object-cover object-center"

@@ -5,6 +5,7 @@ import { categories, getCategory } from "@/lib/data/categories";
 import { getProductsByCategory, products, SQUISHY_CATEGORY_SLUGS } from "@/lib/data/products";
 import { toTitleCase } from "@/lib/utils";
 import { breadcrumbJsonLd, categoryCrumbs, categoryDescription, categoryTitle } from "@/lib/seo";
+import { optimizedSrc } from "@/lib/responsive-image";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { CategoryShop } from "@/components/shop/CategoryShop";
@@ -36,13 +37,13 @@ export function generateMetadata({ params }: Props): Metadata {
       title: titled.full,
       description,
       url: `/shop/${category.slug}/`,
-      images: [{ url: category.image, alt: category.name }],
+      images: [{ url: optimizedSrc(category.image, 1200), alt: category.name }],
     },
     twitter: {
       card: "summary_large_image",
       title: titled.full,
       description,
-      images: [category.image],
+      images: [optimizedSrc(category.image, 1200)],
     },
   };
 }

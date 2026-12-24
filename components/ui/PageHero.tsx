@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { Container } from "@/components/ui/Container";
 import { toTitleCase } from "@/lib/utils";
 
@@ -27,7 +27,7 @@ export function PageHero({
         </div>
         <div className="relative overflow-hidden rounded-[1.8rem] bg-white shadow-soft ring-1 ring-cream-200">
           <div className="relative aspect-square">
-            <Image
+            <ResponsiveImage
               src={image}
               alt={title}
               fill

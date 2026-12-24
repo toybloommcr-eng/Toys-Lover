@@ -17,10 +17,10 @@ export function generateStaticParams() {
   return AGE_GUIDES.map((guide) => ({ slug: guide.slug }));
 }
 
-export function generateMetadata(): Metadata {
+export function generateMetadata({ params }: Props): Metadata {
   return pageMetadata({
-    path: "/age/",
-    coreTitle: "Shop by Category",
+    path: `/age/${params.slug}/`,
+    coreTitle: `Shop by Category (${params.slug})`,
     description:
       "Age aisles have been replaced at Toy Bloom. Browse every category and its products. UK delivery £3.99, Northern Ireland £15.",
     index: false,

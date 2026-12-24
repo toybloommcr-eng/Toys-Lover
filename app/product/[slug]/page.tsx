@@ -17,6 +17,8 @@ import {
   productMetaDescription,
   brandTitle,
 } from "@/lib/seo";
+import { productSeoTitle } from "@/lib/product-title";
+import { optimizedSrc } from "@/lib/responsive-image";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { Badge } from "@/components/ui/Badge";
@@ -36,10 +38,10 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: Props): Metadata {
   const product = getProduct(params.slug);
   if (!product) return { title: "Product", robots: { index: false, follow: false } };
-  const title = displayTitle(product.name);
+  const title = productSeoTitle(product);
   const titled = brandTitle(title);
   const description = productMetaDescription(product);
-  const image = product.images[0];
+  const image = product.images[0] ? optimizedSrc(product.images[0], 1200) : product.images[0];
   return {
     title: titled.metaTitle,
     description,
@@ -83,9 +85,9 @@ export default function ProductPage({ params }: Props) {
       />
       <Breadcrumbs items={crumbs} />
       <Section className="pt-10">
-        <Container className="grid gap-10 lg:grid-cols-2">
+        <Container className="grid min-w-0 gap-10 lg:grid-cols-2">
           <ProductGallery images={product.images} name={name} />
-          <div>
+          <div className="min-w-0">
             <p className="text-xs font-semibold uppercase tracking-wider text-ink-400">
               {category?.name}
               {brand ? ` · ${brand}` : ""}

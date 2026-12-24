@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { ArrowRight } from "lucide-react";
 import { img } from "@/lib/media";
 import { Container } from "@/components/ui/Container";
@@ -34,11 +34,12 @@ export function GiftOccasions() {
           {occasions.map((item) => (
             <Link key={item.title} href={item.href} className="group text-center">
               <div className="relative aspect-square overflow-hidden rounded-[1.5rem] bg-white shadow-soft">
-                <Image
+                <ResponsiveImage
                   src={item.image}
                   alt={item.title}
                   fill
                   sizes="180px"
+                  loading="lazy"
                   className="object-cover transition duration-500 group-hover:scale-[1.06]"
                 />
               </div>

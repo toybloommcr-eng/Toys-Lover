@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import Link from "next/link";
 import { Check, ChevronLeft, ChevronRight, ShoppingBag } from "lucide-react";
 import type { Product } from "@/lib/types";
@@ -61,7 +61,7 @@ function BestSellerCard({ product, index }: { product: Product; index: number })
           href={`/product/${product.slug}`}
           className="relative block aspect-square overflow-hidden bg-white"
         >
-          <Image
+          <ResponsiveImage
             src={product.images[0]}
             alt={product.name}
             fill

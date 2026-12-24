@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { Sparkles } from "lucide-react";
 import { getCategory } from "@/lib/data/categories";
 import {
@@ -26,7 +26,7 @@ export function SquishyLane() {
       <Container>
         <div className="mb-8 overflow-hidden rounded-[1.75rem] shadow-lift">
           <div className="media-hover-frame relative aspect-[21/9] min-h-[140px] sm:min-h-[180px]">
-            <Image
+            <ResponsiveImage
               src={img.squishyLane}
               alt="Toy Bloom squishies — fruit, food and sensory jars"
               fill

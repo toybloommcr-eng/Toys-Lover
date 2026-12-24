@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { cn } from "@/lib/utils";
 import { isFramedPhoto, isShopPhoto, isStudioPhoto } from "@/lib/media";
 
@@ -33,7 +33,7 @@ export function ToyPhoto({
         className,
       )}
     >
-      <Image
+      <ResponsiveImage
         src={image}
         alt={alt}
         fill
