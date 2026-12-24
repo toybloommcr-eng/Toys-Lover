@@ -11,6 +11,9 @@
 /.next/
 /out/
 
+# build-time responsive image variants (originals stay in public/)
+/public/_img/
+
 # production
 /build
 

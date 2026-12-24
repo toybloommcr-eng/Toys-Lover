@@ -9,15 +9,15 @@
   "lang": "en-GB",
   "icons": [
     {
-      "src": "/images/logo-bloom.jpg",
+      "src": "/_img/images/logo-bloom-400.webp",
       "sizes": "192x192",
-      "type": "image/jpeg",
+      "type": "image/webp",
       "purpose": "any"
     },
     {
-      "src": "/images/logo-bloom.jpg",
+      "src": "/_img/images/logo-bloom-800.webp",
       "sizes": "512x512",
-      "type": "image/jpeg",
+      "type": "image/webp",
       "purpose": "any"
     }
   ]

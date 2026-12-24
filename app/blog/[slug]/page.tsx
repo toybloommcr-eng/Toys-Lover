@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPost, getRelatedPosts, posts } from "@/lib/data/blog";
 import { brandTitle, clampDescription, pageMetadata } from "@/lib/seo";
+import { optimizedSrc } from "@/lib/responsive-image";
 import { formatDate, toTitleCase } from "@/lib/utils";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
@@ -38,7 +39,7 @@ export function generateMetadata({ params }: Props): Metadata {
       url: `/blog/${post.slug}/`,
       publishedTime: post.date,
       authors: [post.author],
-      images: [{ url: post.image, alt: post.title }],
+      images: [{ url: optimizedSrc(post.image, 1200), alt: post.title }],
     },
   };
 }

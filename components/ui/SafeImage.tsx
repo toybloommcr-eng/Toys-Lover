@@ -1,13 +1,24 @@
 "use client";
 
-import Image, { type ImageProps } from "next/image";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type CSSProperties, type ReactEventHandler } from "react";
 import { img } from "@/lib/media";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 
-type Props = Omit<ImageProps, "src" | "alt"> & {
+type Props = {
   src?: string | null;
   alt: string;
   fallback?: string;
+  fill?: boolean;
+  sizes?: string;
+  priority?: boolean;
+  loading?: "lazy" | "eager";
+  decoding?: "async" | "sync" | "auto";
+  className?: string;
+  style?: CSSProperties;
+  width?: number;
+  height?: number;
+  quality?: number;
+  onError?: ReactEventHandler<HTMLImageElement>;
 };
 
 export function SafeImage({ src, alt, fallback = img.heroToys, onError, ...rest }: Props) {
@@ -19,7 +30,7 @@ export function SafeImage({ src, alt, fallback = img.heroToys, onError, ...rest 
   }, [src, fallback]);
 
   return (
-    <Image
+    <ResponsiveImage
       {...rest}
       src={current}
       alt={alt}

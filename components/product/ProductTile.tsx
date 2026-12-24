@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import type { Product } from "@/lib/types";
 import { listingPrice, minOrderLabel, toTitleCase } from "@/lib/utils";
 import { WishButton } from "@/components/product/ProductCardActions";
@@ -15,7 +15,7 @@ export function ProductTile({ product }: { product: Product }) {
           href={`/product/${product.slug}`}
           className="relative block aspect-square overflow-hidden bg-white"
         >
-          <Image
+          <ResponsiveImage
             src={product.images[0]}
             alt={product.name}
             fill

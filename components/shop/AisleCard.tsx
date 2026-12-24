@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { ArrowRight } from "lucide-react";
 import type { Category } from "@/lib/types";
 import { cn, toTitleCase } from "@/lib/utils";
@@ -35,14 +35,14 @@ export function AisleCard({
       )}
     >
       <div className="relative aspect-square overflow-hidden bg-white">
-        <Image
+        <ResponsiveImage
           src={category.image}
           alt={category.name}
           fill
           priority={priority}
           sizes="(min-width: 1280px) 180px, (min-width: 768px) 20vw, 42vw"
           quality={72}
-          loading={priority ? undefined : "lazy"}
+          loading={priority ? "eager" : "lazy"}
           decoding="async"
           className="object-contain object-center bg-white p-0.5 product-shot sm:p-1"
         />

@@ -6,6 +6,7 @@
  * To roll back: delete data/crm/*.json (or set them to []).
  */
 import type { AgeRange, Category, Product } from "@/lib/types";
+import { cleanCopy, cleanFeature } from "@/lib/clean-copy";
 import crmProductsJson from "@/data/crm/products.json";
 import crmCategoriesJson from "@/data/crm/categories.json";
 
@@ -22,7 +23,12 @@ const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").repla
 
 export function crmToProduct(p: CrmProduct): Product {
   const moqLabel = p.moqLabel || (p.piecesPerBox ? `Min order: ${p.piecesPerBox} pcs` : undefined);
-  const features = (p.features ?? []).filter((f) => !isMoqLine(f) && f !== moqLabel);
+  const features = (p.features ?? [])
+    .map((feature) => cleanFeature(feature))
+    .filter((feature): feature is string => Boolean(feature))
+    .filter((f) => !isMoqLine(f) && f !== moqLabel);
+  const description = cleanCopy(p.description || "");
+  const shortDescription = cleanCopy(p.shortDescription || description.slice(0, 140));
   return {
     slug: p.slug || slugify(p.title || p.id || "item"),
     name: p.title || p.name || "Untitled",
@@ -33,11 +39,11 @@ export function crmToProduct(p: CrmProduct): Product {
     theme: p.theme || p.tags?.[1] || "",
     categorySlug: p.category || p.categorySlug || "",
     images: p.images?.length ? p.images : ["/icon.png"],
-    shortDescription: p.shortDescription || (p.description || "").slice(0, 140),
-    description: p.description || "",
+    shortDescription,
+    description,
     features: moqLabel ? [moqLabel, ...features] : features,
-    safety: p.safety || "",
-    materials: p.materials || "",
+    safety: cleanCopy(p.safety || ""),
+    materials: cleanCopy(p.materials || ""),
     isNew: p.isNew,
     isBestSeller: p.isBestSeller,
     piecesPerBox: p.piecesPerBox,

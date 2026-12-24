@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { SITE_NAME } from "@/lib/constants";
 import { img } from "@/lib/media";
 import { cn } from "@/lib/utils";
@@ -23,7 +23,7 @@ export function Logo({
         className,
       )}
     >
-      <Image
+      <ResponsiveImage
         src={img.logoBloom}
         alt={`${SITE_NAME} — Trendy Toys for Happy Kids`}
         width={160}

@@ -1,0 +1,31 @@
+name: PR build
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Build static export
+        run: npm run build
+        env:
+          NEXT_PUBLIC_SITE_URL: https://toybloom.co.uk
+          NEXT_PUBLIC_STRIPE_PAYMENT_LINK: https://buy.stripe.com/14AcMXaxigANeuIbtSb7y00
+          NEXT_PUBLIC_STRIPE_ACCOUNT_LABEL: Toy Bloom · Stripe

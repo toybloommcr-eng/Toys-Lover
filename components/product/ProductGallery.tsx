@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { motion, useReducedMotion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { img } from "@/lib/media";
@@ -56,9 +56,9 @@ export function ProductGallery({ images, name }: { images: string[]; name: strin
   };
 
   return (
-    <div>
+    <div className="min-w-0 max-w-full">
       <div
-        className="relative aspect-square w-full overflow-hidden rounded-[1.75rem] bg-white shadow-soft ring-1 ring-coral-100"
+        className="relative aspect-square w-full max-w-full overflow-hidden rounded-[1.75rem] bg-white shadow-soft ring-1 ring-coral-100"
         onPointerDown={onPointerDown}
         onPointerUp={onPointerUp}
       >
@@ -73,7 +73,7 @@ export function ProductGallery({ images, name }: { images: string[]; name: strin
               transition={{ duration: keepStill ? 0.15 : 0.25 }}
               className="absolute inset-0"
             >
-              <Image
+              <ResponsiveImage
                 src={src}
                 alt={name}
                 fill
@@ -113,7 +113,7 @@ export function ProductGallery({ images, name }: { images: string[]; name: strin
         ) : null}
       </div>
       {photos.length > 1 ? (
-        <div className="mt-3 flex gap-2 overflow-x-auto pb-1">
+        <div className="mt-3 flex max-w-full gap-2 overflow-x-auto pb-1">
           {photos.map((image, index) => (
             <button
               key={`${image}-${index}`}
@@ -126,7 +126,7 @@ export function ProductGallery({ images, name }: { images: string[]; name: strin
                 index === active ? "ring-coral-500" : "ring-cream-200",
               )}
             >
-              <Image
+              <ResponsiveImage
                 src={image}
                 alt=""
                 fill

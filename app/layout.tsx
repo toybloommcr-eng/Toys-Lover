@@ -14,6 +14,7 @@ import { Footer } from "@/components/layout/Footer";
 import { ChristmasTheme } from "@/components/home/ChristmasTheme";
 import { CookieBanner } from "@/components/analytics/CookieConsent";
 import { consentBootstrapScript, GOOGLE_SITE_VERIFICATION } from "@/lib/analytics";
+import { optimizedSrc } from "@/lib/responsive-image";
 import "./globals.css";
 
 // Latin files from Google Fonts, kept in the repo so the build does not depend on
@@ -69,7 +70,7 @@ export const metadata: Metadata = {
     description: SITE_DESCRIPTION,
     images: [
       {
-        url: "/images/home/home-hero-child.jpg",
+        url: optimizedSrc("/images/home/home-hero-child.jpg", 1200),
         width: 1200,
         height: 900,
         alt: `${SITE_NAME} — toys for happy kids`,
@@ -80,7 +81,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${SITE_NAME} — ${SITE_TAGLINE}`,
     description: SITE_DESCRIPTION,
-    images: ["/images/home/home-hero-child.jpg"],
+    images: [optimizedSrc("/images/home/home-hero-child.jpg", 1200)],
   },
   robots: {
     index: true,
@@ -94,8 +95,8 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: [{ url: "/images/logo-bloom.jpg", type: "image/jpeg" }],
-    apple: [{ url: "/images/logo-bloom.jpg", type: "image/jpeg" }],
+    icon: [{ url: optimizedSrc("/images/logo-bloom.jpg", 400), type: "image/webp" }],
+    apple: [{ url: optimizedSrc("/images/logo-bloom.jpg", 400), type: "image/webp" }],
   },
   manifest: "/manifest.webmanifest",
   verification: {
@@ -117,7 +118,7 @@ const organizationJsonLd = {
         value: "17511868",
       },
       url: SITE_URL,
-      logo: `${SITE_URL}/images/logo-bloom.jpg`,
+      logo: `${SITE_URL}${optimizedSrc("/images/logo-bloom.jpg", 400)}`,
       email: CONTACT.email,
       telephone: "+44 7308 728361",
       address: {
