@@ -7,7 +7,6 @@
     "description": "A sitting leopard with mint, lilac, and sun spots. The kind of bright plush US toy shops put in the window; we keep the name generic and the photo clean.",
     "category": "plush-soft-toys",
     "price": 11.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -44,7 +43,6 @@
     "description": "A high-output handheld rocket with 48 bubble holes. Shop tag £6.50, in yellow or pink.",
     "category": "bubble-blowers",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": 9.99,
     "stock": 120,
     "images": [
@@ -81,7 +79,6 @@
     "description": "A sit-in jeep for pavement and patio. Chunky tyres, a high seat, and a look that photographs like a mini off-roader. Priced as a UK gift, not a supermarket impulse buy.",
     "category": "cars-vehicles",
     "price": 49.99,
-    "costPrice": 0,
     "compareAtPrice": 95,
     "stock": 40,
     "images": [
@@ -118,7 +115,6 @@
     "description": "A farm-yard ride-on with a hitch trailer for teddies and leaves. Steering wheel up front, chunky rear tyres, and enough presence for a birthday photo.",
     "category": "cars-vehicles",
     "price": 49.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 40,
     "images": [
@@ -154,7 +150,6 @@
     "description": "A friendly first remote car with big tyres and a 3+ mark. Slow enough for a hallway, tough enough for the patio.",
     "category": "cars-vehicles",
     "price": 14.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -190,7 +185,6 @@
     "description": "Pink octopus blower with a spinning fan and a carry handle. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "bubble-blowers",
     "price": 6.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -227,7 +221,6 @@
     "description": "Mint octopus blower with a yellow handle and a spinning bubble fan. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "bubble-blowers",
     "price": 6.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -264,7 +257,6 @@
     "description": "Pink and green octopus blowers with bubble mix sachets on the side. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "bubble-blowers",
     "price": 4.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -302,7 +294,6 @@
     "description": "Red Christmas surprise bags with a row of festive mini figures in front. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "seasonal",
     "price": 2.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -339,7 +330,6 @@
     "description": "Football World Cup board packed with kit-coloured mini players. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "action-figures",
     "price": 6.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -377,7 +367,6 @@
     "description": "Pink and blue bunny wands with spinning light heads. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "light-up-toys",
     "price": 6.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -414,7 +403,6 @@
     "description": "Blue, pink, and gold spinner wands with a glowing ring on top. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "light-up-toys",
     "price": 6.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -451,7 +439,6 @@
     "description": "Five extendable glow sabres in a row — silver hilts, lit blades. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "light-up-toys",
     "price": 6.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -489,7 +476,6 @@
     "description": "Blue-and-pink cloud hat with long flop ears that hang down. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "party-spotlight",
     "price": 6.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -526,7 +512,6 @@
     "description": "Black dragon hat with glowing-style eyes and long flop wings. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "party-spotlight",
     "price": 4.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -563,7 +548,6 @@
     "description": "Black-and-red hero mask still in its bag — party dress-up. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "party-spotlight",
     "price": 14.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -600,7 +584,6 @@
     "description": "Red web-pattern hero mask for pretend missions. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "party-spotlight",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -637,7 +620,6 @@
     "description": "Gold armour-face mask with a glowing-style eye slit. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "party-spotlight",
     "price": 6.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -674,7 +656,6 @@
     "description": "Plush kitty wand with flop ears — a light-stick for parties. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "plush-soft-toys",
     "price": 5.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -712,7 +693,6 @@
     "description": "White and sky-blue cloud-pup plushes with stitched smiles. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "plush-soft-toys",
     "price": 7.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -749,7 +729,6 @@
     "description": "Pink, green, and blue unicorn wands lit against black. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "light-up-toys",
     "price": 9.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -786,7 +765,6 @@
     "description": "Pink, gold, and blue spinner wands with a character in the ring. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "light-up-toys",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -823,7 +801,6 @@
     "description": "Club-head LED wand with a rainbow outline on a stripe stick. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "light-up-toys",
     "price": 9.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -860,7 +837,6 @@
     "description": "Yellow, purple, and red speed-crew charms on Forever Sports straps. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "novelty-keyrings",
     "price": 1.25,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -897,7 +873,6 @@
     "description": "Blue, mint, and red long-ear alien charms plus a heart charm. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "novelty-keyrings",
     "price": 2.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 50,
     "images": [
@@ -935,7 +910,6 @@
     "description": "Cartoon animal charms on bright name straps — a mixed crew pack. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "novelty-keyrings",
     "price": 1.25,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -972,7 +946,6 @@
     "description": "Blue hedgehog and dark rival charms on a speed strap. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "novelty-keyrings",
     "price": 1.25,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1009,7 +982,6 @@
     "description": "Two yellow overalls charms on matching yellow straps. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "novelty-keyrings",
     "price": 1.25,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1046,7 +1018,6 @@
     "description": "Red web hero, black rival, and extra hero charms on red straps. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "novelty-keyrings",
     "price": 2.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1083,7 +1054,6 @@
     "description": "Bear and cup charms on green coffee-style straps. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "novelty-keyrings",
     "price": 2.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1120,7 +1090,6 @@
     "description": "Pair of snow-globe lanterns with a deer scene inside. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "seasonal",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1158,7 +1127,6 @@
     "description": "White lantern snow globes in a counter display. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "seasonal",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1195,7 +1163,6 @@
     "description": "Three white snowmen with warm lights in a boxed set. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "seasonal",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1232,7 +1199,6 @@
     "description": "Two star-shaped lit trees in warm gold. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "seasonal",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1269,7 +1235,6 @@
     "description": "Tray of small white Christmas trees for a village display. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "seasonal",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1306,7 +1271,6 @@
     "description": "Clear lanterns with a tree and snow inside. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "seasonal",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1344,7 +1308,6 @@
     "description": "Classic red lanterns with a festive scene in the glass. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "seasonal",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1381,7 +1344,6 @@
     "description": "Pink, green, and purple butterfly wands with glitter wings. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "light-up-toys",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1418,7 +1380,6 @@
     "description": "Gold hanging lantern with a boxed snow scene. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "seasonal",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1455,7 +1416,6 @@
     "description": "Acrylic character lamp that changes colour on a black base. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "light-up-toys",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1492,7 +1452,6 @@
     "description": "Pink, blue, and purple star wands with a glitter fill. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "light-up-toys",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1530,7 +1489,6 @@
     "description": "White fibre wands with unicorn, heart, and star handles. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "light-up-toys",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1567,7 +1525,6 @@
     "description": "Swirl lollipop wands in pink, yellow, and mint. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "light-up-toys",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1604,7 +1561,6 @@
     "description": "Mint-lilac and sunset sphynx cats on a dark tray. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "novelty-keyrings",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1641,7 +1597,6 @@
     "description": "Lilac handheld fan with a folding handle and matching box. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "home-gifts",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1678,7 +1633,6 @@
     "description": "Square mint desk fan with a round grille. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "home-gifts",
     "price": 4.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1715,7 +1669,6 @@
     "description": "Green handheld fan next to a purple handle fan and box. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "home-gifts",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1752,7 +1705,6 @@
     "description": "Sage square table fan beside its illustrated box. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "home-gifts",
     "price": 3.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1789,7 +1741,6 @@
     "description": "Purple handheld spray fan next to the Hand-held Spray Fan box. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "home-gifts",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1826,7 +1777,6 @@
     "description": "Five bottle-shaped plushes in pink, red-white-blue, white, lime, and purple. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "home-gifts",
     "price": 2.49,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1864,7 +1814,6 @@
     "description": "Bronze locomotive with Santa decorating a tree in a lit snow carriage. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "seasonal",
     "price": 3.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1901,7 +1850,6 @@
     "description": "Blue or pink electric glow stick with a spinning rainbow ring and a princess in the centre. Photographed from the new delivery, centred in a square frame so the toy is easy to recognise on every screen.",
     "category": "light-up-toys",
     "price": 5.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1939,7 +1887,6 @@
     "description": "3D hatch egg with a mini dragon inside — a pocket surprise from the new delivery. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "action-figures",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -1976,7 +1923,6 @@
     "description": "3D hatch egg with a mini dragon inside — a pocket surprise from the new delivery. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "action-figures",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2013,7 +1959,6 @@
     "description": "3D hatch egg with a mini dragon inside — a pocket surprise from the new delivery. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "action-figures",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2050,7 +1995,6 @@
     "description": "3D hatch egg with a mini dragon inside — a pocket surprise from the new delivery. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "action-figures",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2088,7 +2032,6 @@
     "description": "3D hatch egg with a mini dragon inside — a pocket surprise from the new delivery. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "action-figures",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2125,7 +2068,6 @@
     "description": "Pocket fashion play set from the new tray — bright colours, ready for a dresser drawer. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "role-play",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2162,7 +2104,6 @@
     "description": "Pocket fashion play set from the new tray — bright colours, ready for a dresser drawer. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "role-play",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2199,7 +2140,6 @@
     "description": "Monster-buddy bag from the new tray — a zip pouch with a clear face. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "bags-accessories",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2237,7 +2177,6 @@
     "description": "LED party hat from the new tray — brim lights for photos and play. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "light-up-toys",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2274,7 +2213,6 @@
     "description": "Metal charm keyring from the new tray — a solid desk-and-bag clip. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "novelty-keyrings",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2311,7 +2249,6 @@
     "description": "Metal charm keyring from the new tray — a solid desk-and-bag clip. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "novelty-keyrings",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2348,7 +2285,6 @@
     "description": "Metal charm keyring from the new tray — a solid desk-and-bag clip. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "novelty-keyrings",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2385,7 +2321,6 @@
     "description": "Metal charm keyring from the new tray — a solid desk-and-bag clip. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "novelty-keyrings",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2422,7 +2357,6 @@
     "description": "Mini shoulder bag from the 12-in-bag pack — a first cross-body for days out. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "bags-accessories",
     "price": 21,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2459,7 +2393,6 @@
     "description": "Soft pocket-critter plush charm — a hug-size clip from the new tray. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "novelty-keyrings",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2496,7 +2429,6 @@
     "description": "Character cup from the new tray — a colourful sipper for snack time. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "home-gifts",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2533,7 +2465,6 @@
     "description": "Character cup from the new tray — a colourful sipper for snack time. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "home-gifts",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2570,7 +2501,6 @@
     "description": "Character cup from the new tray — a colourful sipper for snack time. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "home-gifts",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2607,7 +2537,6 @@
     "description": "Character cup from the new tray — a colourful sipper for snack time. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "home-gifts",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2645,7 +2574,6 @@
     "description": "Soft star-buddy plush from the new delivery — a hug-size friend with stitched features. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "plush-soft-toys",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2682,7 +2610,6 @@
     "description": "Soft star-buddy plush from the new delivery — a hug-size friend with stitched features. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "plush-soft-toys",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2719,7 +2646,6 @@
     "description": "Soft star-buddy plush from the new delivery — a hug-size friend with stitched features. Centred on a clean white frame so the toy stays sharp on every screen.",
     "category": "plush-soft-toys",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2756,7 +2682,6 @@
     "description": "LED shutter glasses from the extra tray — party colours that light the brim. Photographed on a clean white frame so the toy stays sharp on every screen.",
     "category": "light-up-toys",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2793,7 +2718,6 @@
     "description": "LED party gloves from the extra pack — fingers light up for night play. Photographed on a clean white frame so the toy stays sharp on every screen.",
     "category": "light-up-toys",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2830,7 +2754,6 @@
     "description": "Pixel glow sword with batteries — a light-up play sword from the extra tray. Photographed on a clean white frame so the toy stays sharp on every screen.",
     "category": "light-up-toys",
     "price": 2.75,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2868,7 +2791,6 @@
     "description": "Pixel glow sword with batteries — a light-up play sword from the extra tray. Photographed on a clean white frame so the toy stays sharp on every screen.",
     "category": "light-up-toys",
     "price": 2.75,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2905,7 +2827,6 @@
     "description": "Steamer Dumpling Keyring — slow-rise sensory fidget sold as a single piece (carton pack 300 pcs). Soft sensory import from the China listings tray, photographed for the Toy Bloom catalog. SKU RK-1153.",
     "category": "light-up-toys",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2943,7 +2864,6 @@
     "description": "4-Key PVC Push-Pop Game — slow-rise sensory fidget sold as a single piece (carton pack 400 pcs). Soft sensory import from the China listings tray, photographed for the Toy Bloom catalog. SKU RA-102.",
     "category": "light-up-toys",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -2982,7 +2902,6 @@
     "description": "Fruit 4-Key Push-Pop — slow-rise sensory fidget sold as a single piece (carton pack 400 pcs). Soft sensory import from the China listings tray, photographed for the Toy Bloom catalog. SKU RA-118.",
     "category": "light-up-toys",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3020,7 +2939,6 @@
     "description": "ARREDO Super Driver interactive steering wheel — flashing lights and sound effects. Blue grip edition at £3.50. Photographed from the New Products delivery in a sharp HD white frame.",
     "category": "role-play",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3058,7 +2976,6 @@
     "description": "Ultra-fluffy round plush bag charms in pink, grey and cream. Soft faux fur — £9.50 each item. Photographed from the New Products delivery in a sharp HD white frame.",
     "category": "novelty-keyrings",
     "price": 7.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3097,7 +3014,6 @@
     "description": "Transparent Colorful Sport Car with dynamic internal gears, colourful lighting and music. Ages 3+. Photographed from the New Products delivery in a sharp HD white frame.",
     "category": "building-sets",
     "price": 7.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3135,7 +3051,6 @@
     "description": "Mermaid bath bombs with a surprise toy inside. 12 colourful bombs plus collectible sea charms in the gift box. Photographed from the New Products delivery in a sharp HD white frame.",
     "category": "home-gifts",
     "price": 9.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3173,7 +3088,6 @@
     "description": "Candy House bath bomb gift box with 12 colourful bombs and collectible surprise charms. Clean HD studio photo for easy browsing.",
     "category": "home-gifts",
     "price": 9.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3211,7 +3125,6 @@
     "description": "Ocean bath bomb gift box with 12 colourful bombs and sea-theme surprise charms. Clean HD studio photo for easy browsing.",
     "category": "home-gifts",
     "price": 9.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3249,7 +3162,6 @@
     "description": "New 3D plastic playing cards available. Football cards. Stitch cards. Pokémon cards. 10pcs pack. 15 pack in a box.",
     "category": "board-games",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3285,7 +3197,6 @@
     "description": "Pokémon normal cards 30cm c in a pack.",
     "category": "board-games",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3320,7 +3231,6 @@
     "description": "New Pokémon 3D plastic cards in golden silver and multi coloured 30pcs in pack. 20pcs in box.",
     "category": "board-games",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3361,7 +3271,6 @@
     "description": "New glow in dark for kids rooms in stars, Dinosaur and unicorn.",
     "category": "arts-crafts",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3398,7 +3307,6 @@
     "description": "Glow in a dark glasses.",
     "category": "light-up-toys",
     "price": 0.9,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3435,7 +3343,6 @@
     "description": "Glow in dark sword.",
     "category": "light-up-toys",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3470,7 +3377,6 @@
     "description": "New Stitch 65cm.",
     "category": "plush-soft-toys",
     "price": 9.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3509,7 +3415,6 @@
     "description": "Paw patrol 45cm.",
     "category": "plush-soft-toys",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3547,7 +3452,6 @@
     "description": "Big size 35cm teddy.",
     "category": "plush-soft-toys",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3584,7 +3488,6 @@
     "description": "Colourful 45cm teddy 2.",
     "category": "plush-soft-toys",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3619,7 +3522,6 @@
     "description": "New Barbie at.",
     "category": "dolls",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3655,7 +3557,6 @@
     "description": "New spider man bump and go musical.",
     "category": "cars-vehicles",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3691,7 +3592,6 @@
     "description": "Light up stars and butterfly.",
     "category": "light-up-toys",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3727,7 +3627,6 @@
     "description": "Metal set of car sets.",
     "category": "cars-vehicles",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3762,7 +3661,6 @@
     "description": "All new pop up ears and light up hats.",
     "category": "party-spotlight",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3804,7 +3702,6 @@
     "description": "Avengers sets with sword.",
     "category": "action-figures",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3841,7 +3738,6 @@
     "description": "Gel gun. Or 10 mix for.",
     "category": "outdoor-sports",
     "price": 4.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3884,7 +3780,6 @@
     "description": "Halloween light-up mask. Each. Or 20 mix for.",
     "category": "plush-soft-toys",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3924,7 +3819,6 @@
     "description": "Mario and spider dancing. Or 12 mix for.",
     "category": "action-figures",
     "price": 4.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -3964,7 +3858,6 @@
     "description": "New light up in trend and pack of 100.",
     "category": "light-up-toys",
     "price": 0.95,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4000,7 +3893,6 @@
     "description": "All Halloween skulls and jokers 🃏 available at and.",
     "category": "seasonal",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4040,7 +3932,6 @@
     "description": "New Christmas light 50pcs battery operated.",
     "category": "seasonal",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4075,7 +3966,6 @@
     "description": "New Christmas lights battery operated.",
     "category": "seasonal",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4110,7 +4000,6 @@
     "description": "New 50pcs multicoloured led timer lights battery operated.",
     "category": "seasonal",
     "price": 3.25,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4145,7 +4034,6 @@
     "description": "Light up sword.",
     "category": "light-up-toys",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4180,7 +4068,6 @@
     "description": "Light up balloons.",
     "category": "light-up-toys",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4215,7 +4102,6 @@
     "description": "Light up stars and butterflies.",
     "category": "light-up-toys",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4251,7 +4137,6 @@
     "description": "Lol surprise glitter set trolley bag.",
     "category": "bags-accessories",
     "price": 12.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4288,7 +4173,6 @@
     "description": "Lol surprise balls.",
     "category": "dolls",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4326,7 +4210,6 @@
     "description": "All new kids character bags.",
     "category": "bags-accessories",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4365,7 +4248,6 @@
     "description": "Stitch bags and pack of 10.",
     "category": "bags-accessories",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4401,7 +4283,6 @@
     "description": "Grinch Advent calendar.",
     "category": "seasonal",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4436,7 +4317,6 @@
     "description": "Hello kitty Advent calendar.",
     "category": "seasonal",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4471,7 +4351,6 @@
     "description": "New Stitch Advent calendar.",
     "category": "seasonal",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4506,7 +4385,6 @@
     "description": "New Godzilla series.",
     "category": "action-figures",
     "price": 8.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4542,7 +4420,6 @@
     "description": "All new design keyrings available and pack of 24 at.",
     "category": "novelty-keyrings",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4585,7 +4462,6 @@
     "description": "Cactus smiley. 12 for.",
     "category": "party-spotlight",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4624,7 +4500,6 @@
     "description": "Cactus Christmas and Halloween. 12 for.",
     "category": "seasonal",
     "price": 5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4666,7 +4541,6 @@
     "description": "Tattoo gel pens. In stock now or. 12 for.",
     "category": "arts-crafts",
     "price": 21.6,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4704,7 +4578,6 @@
     "description": "LIGHT HAT. ALL BACK IN STOCK NOW. EACH OR. 12 pcs for.",
     "category": "party-spotlight",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4747,7 +4620,6 @@
     "description": "Halloween Horror mask. Each or. Mix 20 for.",
     "category": "seasonal",
     "price": 5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4790,7 +4662,6 @@
     "description": "Advent calendar. Each. Or mix 10 for.",
     "category": "seasonal",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4831,7 +4702,6 @@
     "description": "New Stitch and kuromi gift set for kids. Each. Or 12 mix for.",
     "category": "plush-soft-toys",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4870,7 +4740,6 @@
     "description": "DINOSAUR Wings. SHADOW ANGEL. Wings of faerie.",
     "category": "party-spotlight",
     "price": 12,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4910,7 +4779,6 @@
     "description": "3D light up Stitch multicoloured with battery and usb operated available now at.",
     "category": "light-up-toys",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4947,7 +4815,6 @@
     "description": "Stitch plush toys in 4 sizes. Small each 12pcs for. Medium each 12 pcs for. Large each 12 pcs for. XXL large each 6 pcs for.",
     "category": "plush-soft-toys",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -4985,7 +4852,6 @@
     "description": "Christmas dancing. In stock now each. 12pcs in a pack.",
     "category": "seasonal",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5021,7 +4887,6 @@
     "description": "LED LANTERN. 12 for (each).",
     "category": "light-up-toys",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5061,7 +4926,6 @@
     "description": "3D pictures framed.",
     "category": "home-gifts",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5103,7 +4967,6 @@
     "description": "Stitch Pokémon kuromi. Breathing Ones in stock now. Just blue stitch.",
     "category": "plush-soft-toys",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5141,7 +5004,6 @@
     "description": "New Stitch light up sound for kids fun a box of 12.",
     "category": "light-up-toys",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5177,7 +5039,6 @@
     "description": "New Skibidi toilet light up with sound effects a box of 12.",
     "category": "light-up-toys",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5213,7 +5074,6 @@
     "description": "New United and man city 2025 Calendar available now and pack of 10.",
     "category": "arts-crafts",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5256,7 +5116,6 @@
     "description": "New Santa dancing and singing hats each (10 pis ).",
     "category": "seasonal",
     "price": 8.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5292,7 +5151,6 @@
     "description": "New teddy bear 65cm fluffy one and for 10 ( 8.50each ).",
     "category": "plush-soft-toys",
     "price": 8.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5331,7 +5189,6 @@
     "description": "Dream castle. With light&music bigger size. Or 10 for.",
     "category": "role-play",
     "price": 8.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5369,7 +5226,6 @@
     "description": "Pets home 2in1. Space craft. Each. Or mix 10pcs for ().",
     "category": "role-play",
     "price": 11,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5408,7 +5264,6 @@
     "description": "Car set. For a set. 12pcs in set.",
     "category": "cars-vehicles",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5449,7 +5304,6 @@
     "description": "New aircraft and Airbus with remote control and 10pcs at (each ).",
     "category": "cars-vehicles",
     "price": 8.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5486,7 +5340,6 @@
     "description": "Light 🆙. Single and multiple colours. Each. Or mix 12 for.",
     "category": "light-up-toys",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5524,7 +5377,6 @@
     "description": "New 3D dragon with egg available now at (pack of 20 each).",
     "category": "action-figures",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5563,7 +5415,6 @@
     "description": "New 25cm dragon 10 colours available at ( pack of 20 each ).",
     "category": "action-figures",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5599,7 +5450,6 @@
     "description": "New 3D dragon 45cm 10 colours available at pack of 10.",
     "category": "action-figures",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5637,7 +5487,6 @@
     "description": "Popular new 3D dragons in 10 colours bigger size cm pack of 10.",
     "category": "action-figures",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5675,7 +5524,6 @@
     "description": "New 3D newton spider available pack of 10.",
     "category": "action-figures",
     "price": 3,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5714,7 +5562,6 @@
     "description": "New 3D dinosaurs in 10 different colours available at and pack of 10.",
     "category": "action-figures",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5753,7 +5600,6 @@
     "description": "New 3D multicolour Tyrannosaurus available at and set of 10 different colours.",
     "category": "action-figures",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5791,7 +5637,6 @@
     "description": "New trends accessories for phone and laptop with popular and famous characters (pack of 12 each ).",
     "category": "bags-accessories",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5830,7 +5675,6 @@
     "description": "Beauty fashion set.",
     "category": "role-play",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5868,7 +5712,6 @@
     "description": "Hair salon fashion. Mix 10 for.",
     "category": "role-play",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5907,7 +5750,6 @@
     "description": "Kitchen bread maker.",
     "category": "role-play",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5948,7 +5790,6 @@
     "description": "New soft toys Stitch and Bluey with cover zip (pack of 12 each ).",
     "category": "plush-soft-toys",
     "price": 3,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -5984,7 +5825,6 @@
     "description": "New cry baby back in stock pack of 10.",
     "category": "dolls",
     "price": 10,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6022,7 +5862,6 @@
     "description": "Stitch plush 35cm. 12 pcs in pack.",
     "category": "plush-soft-toys",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6060,7 +5899,6 @@
     "description": "Here is new Mercedes push metal model car with sound and light big heavy classic car size 22*10.",
     "category": "cars-vehicles",
     "price": 14.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6101,7 +5939,6 @@
     "description": "New soft toys 25cm in offer now pack of 12 each.",
     "category": "plush-soft-toys",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6144,7 +5981,6 @@
     "description": "NEW DESIGNS. Cousins cover. Each. Or 10 for. Note just covers.",
     "category": "home-gifts",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6187,7 +6023,6 @@
     "description": "New kids character cushions covers back in stock now at and pack of 10.",
     "category": "home-gifts",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6230,7 +6065,6 @@
     "description": "New gel blaster available now.",
     "category": "outdoor-sports",
     "price": 6,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6269,7 +6103,6 @@
     "description": "New police and Mickey blocks and pack of 10 55.",
     "category": "building-sets",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6306,7 +6139,6 @@
     "description": "Car blocks. Pack of 10 at.",
     "category": "building-sets",
     "price": 5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6343,7 +6175,6 @@
     "description": "New Thomas train blocks pack of 10.",
     "category": "building-sets",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6380,7 +6211,6 @@
     "description": "New Stitch make up available now and (pack of 20 each).",
     "category": "role-play",
     "price": 5.49,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6419,7 +6249,6 @@
     "description": "New sets of truck available now.",
     "category": "cars-vehicles",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6454,7 +6283,6 @@
     "description": "New fire truck set available at.",
     "category": "cars-vehicles",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6489,7 +6317,6 @@
     "description": "New Dinosaur track.",
     "category": "building-sets",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6525,7 +6352,6 @@
     "description": "Big size Dinosaur track.",
     "category": "building-sets",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6561,7 +6387,6 @@
     "description": "Kids piano set.",
     "category": "role-play",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6596,7 +6421,6 @@
     "description": "Stitch dance and repeat with usb charger pack of 10 each.",
     "category": "plush-soft-toys",
     "price": 3.95,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6632,7 +6456,6 @@
     "description": "Jumping off road truck a box.",
     "category": "cars-vehicles",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6668,7 +6491,6 @@
     "description": "New Keyrings available now each.",
     "category": "novelty-keyrings",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6710,7 +6532,6 @@
     "description": "PANDA 60cm. Plush toy available now.",
     "category": "plush-soft-toys",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6748,7 +6569,6 @@
     "description": "New girl set of make up.",
     "category": "role-play",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6785,7 +6605,6 @@
     "description": "New Stitch bag available now ",
     "category": "bags-accessories",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6827,7 +6646,6 @@
     "description": "New Stitch light up squeeze a box of 12.",
     "category": "light-up-toys",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6864,7 +6682,6 @@
     "description": "New kids character light up for kids room pack of 12.",
     "category": "light-up-toys",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6902,7 +6719,6 @@
     "description": "Stitch side bag with strap pack of 12 each.",
     "category": "bags-accessories",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6938,7 +6754,6 @@
     "description": "New inside out plush toys available each 12in a pack.",
     "category": "plush-soft-toys",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -6975,7 +6790,6 @@
     "description": "New kitchen electric mini appliances now.",
     "category": "role-play",
     "price": 2.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7010,7 +6824,6 @@
     "description": "New kids push car age 1-3 available now at.",
     "category": "baby-toddler",
     "price": 17.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7052,7 +6865,6 @@
     "description": "Barking dogs in box available.",
     "category": "plush-soft-toys",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7087,7 +6899,6 @@
     "description": "New angel with unicorn Pegasus.",
     "category": "action-figures",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7123,7 +6934,6 @@
     "description": "New soft bullet gun big size.",
     "category": "outdoor-sports",
     "price": 9.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7158,7 +6968,6 @@
     "description": "New big size soft bullet guns available now.",
     "category": "outdoor-sports",
     "price": 8.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7194,7 +7003,6 @@
     "description": "New design of music guns available at.",
     "category": "outdoor-sports",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7231,7 +7039,6 @@
     "description": "New kids steering available at.",
     "category": "role-play",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7267,7 +7074,6 @@
     "description": "BOW AND ARROW SUIT. Big size.",
     "category": "outdoor-sports",
     "price": 5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7305,7 +7111,6 @@
     "description": "Stitch Bluey Pokémon etc. Purse available now. Just for a pack of 12.",
     "category": "plush-soft-toys",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7346,7 +7151,6 @@
     "description": "Let’s play. Basketball game.",
     "category": "board-games",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7384,7 +7188,6 @@
     "description": "SOCCER. KIDS FOOTBALL GAME. Each.",
     "category": "board-games",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7421,7 +7224,6 @@
     "description": "New designs of football available from.",
     "category": "outdoor-sports",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7463,7 +7265,6 @@
     "description": "New designs MINI football available each. Pack of 12 (£).",
     "category": "outdoor-sports",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7505,7 +7306,6 @@
     "description": "MERCEDES GLS600. Metal model car with sound and light big heavy classic car size 22*10.",
     "category": "cars-vehicles",
     "price": 7,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7546,7 +7346,6 @@
     "description": "RANGE ROVER JEEP. Metal model car with sound and light big heavy classic car size 22*10.",
     "category": "cars-vehicles",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7588,7 +7387,6 @@
     "description": "BMW. Metal model car with sound and light big heavy classic car size 22*10.",
     "category": "cars-vehicles",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7630,7 +7428,6 @@
     "description": "3D DINOSAURS. HAND MADE. JUST EACH. OR MIX 12 for.",
     "category": "action-figures",
     "price": 48,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7672,7 +7469,6 @@
     "description": "New character in umbrella in stoc. K now.",
     "category": "home-gifts",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7714,7 +7510,6 @@
     "description": "LIGHT UP MASK. IRONMAN AND JOKER.",
     "category": "light-up-toys",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7755,7 +7550,6 @@
     "description": "Breathing teddy.",
     "category": "plush-soft-toys",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7793,7 +7587,6 @@
     "description": "ALL NEW MINI SLIMES. IN STOCK NOW JUST FROM.",
     "category": "fidget-spinners",
     "price": 7.8,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7835,7 +7628,6 @@
     "description": "NEW GLITTER SLIME. IN STOCK NOW JUST FROM.",
     "category": "fidget-spinners",
     "price": 9,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7872,7 +7664,6 @@
     "description": "NEW SLIME. IN STOCK NOW JUST FROM.",
     "category": "fidget-spinners",
     "price": 10.2,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7911,7 +7702,6 @@
     "description": "35cm Teddy in stock now. 300 in a box mix.",
     "category": "plush-soft-toys",
     "price": 2.45,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7948,7 +7738,6 @@
     "description": "NEW SLIMES.",
     "category": "fidget-spinners",
     "price": 12,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -7985,7 +7774,6 @@
     "description": "BOUNCY BALL BIG SIZE. JUST each. 12 pcs in box.",
     "category": "outdoor-sports",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8022,7 +7810,6 @@
     "description": "Disney Disney Cartoon Character Stitch cup With Straw. Or DM FOR BULK PRICE.",
     "category": "home-gifts",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8065,7 +7852,6 @@
     "description": "Disney 40oz 1200ml Large Capacity Stainless Steel Insulated Water Bottle With Handle, Disney Stitch Pattern, Suitable For Outdoor Travel (With Straw).",
     "category": "home-gifts",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8107,7 +7893,6 @@
     "description": "BLANKETS AVAILABLE NOW. JUST EACH. ",
     "category": "home-gifts",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8150,7 +7935,6 @@
     "description": "All these new plushies toy’s available in super price just.",
     "category": "plush-soft-toys",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8188,7 +7972,6 @@
     "description": "Kids purses just.",
     "category": "bags-accessories",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8224,7 +8007,6 @@
     "description": "Inside out plush.",
     "category": "plush-soft-toys",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8261,7 +8043,6 @@
     "description": "Stitch plushie available now.",
     "category": "plush-soft-toys",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8300,7 +8081,6 @@
     "description": "BLUEY AND BINGO 70cm.",
     "category": "plush-soft-toys",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8338,7 +8118,6 @@
     "description": "Splash water balls. Note in Amazon but 48 balls. Our 60 balls.",
     "category": "bubble-blowers",
     "price": 7,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8379,7 +8158,6 @@
     "description": "Slime stitch available now.",
     "category": "fidget-spinners",
     "price": 1,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8417,7 +8195,6 @@
     "description": "New soft toys teddy available.",
     "category": "plush-soft-toys",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8457,7 +8234,6 @@
     "description": "BEDDING BACK IN STOCK NOW. With new designs. Each.",
     "category": "home-gifts",
     "price": 20,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8500,7 +8276,6 @@
     "description": "Smiley’s balls In stock now. With strings. Each.",
     "category": "outdoor-sports",
     "price": 12,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8537,7 +8312,6 @@
     "description": "New blankets on the floor now.",
     "category": "home-gifts",
     "price": 12.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8577,7 +8351,6 @@
     "description": "Slime available from. 6 in pack.",
     "category": "fidget-spinners",
     "price": 6,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8619,7 +8392,6 @@
     "description": "New shape of big size water game in Stitch and spider man available now a box of 24 ( each ).",
     "category": "bubble-blowers",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8656,7 +8428,6 @@
     "description": "String ball in football colours available now.",
     "category": "outdoor-sports",
     "price": 10.8,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8693,7 +8464,6 @@
     "description": "Spider lights up. Each. ",
     "category": "light-up-toys",
     "price": 3,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8730,7 +8500,6 @@
     "description": "New dart size 48cm. Available. Each. ",
     "category": "outdoor-sports",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8768,7 +8537,6 @@
     "description": "TRANSFORMERS. MACHINE SOLDIERS TRUCK.",
     "category": "cars-vehicles",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8811,7 +8579,6 @@
     "description": "Skateboard. Big 79cm. Both in stock now.",
     "category": "outdoor-sports",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8853,7 +8620,6 @@
     "description": "JEFFY MOM AND DAD. BOTH IN STOCK NOW.",
     "category": "dolls",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8890,7 +8656,6 @@
     "description": "NEW NEW NEW. 3D keychain available now with 30 different designs. Just each. 12 in a pack.",
     "category": "novelty-keyrings",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8933,7 +8698,6 @@
     "description": "Stitch bag. Each. For a pack of 12.",
     "category": "bags-accessories",
     "price": 42,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -8971,7 +8735,6 @@
     "description": "New Crocs charms available. For a pack of 6.",
     "category": "novelty-keyrings",
     "price": 6,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9014,7 +8777,6 @@
     "description": "New bigger Crocs charms available. With good price. For a pack.",
     "category": "novelty-keyrings",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9052,7 +8814,6 @@
     "description": "3D dragons with egg.",
     "category": "action-figures",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9090,7 +8851,6 @@
     "description": "Stitch beach bag available now. Each or. Pack of 12 mix.",
     "category": "bags-accessories",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9129,7 +8889,6 @@
     "description": "New Summer rechargeable usb fans available now grab for.",
     "category": "home-gifts",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9172,7 +8931,6 @@
     "description": "STITCH RAINBOW. 30CM AVAILABLE NOW. Each. Pack of 12.",
     "category": "plush-soft-toys",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9211,7 +8969,6 @@
     "description": "NEW 3D FIGURES. AVAILABLE WITH 7 DESIGNS. AND WITH DIFFERENT COLOURS. JUST for pack of 12.",
     "category": "action-figures",
     "price": 12,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9251,7 +9008,6 @@
     "description": "New big size 60cm dragon available now in different colours.",
     "category": "action-figures",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9289,7 +9045,6 @@
     "description": "Labubu soft toy with keyring available now welcome for orders.",
     "category": "labubu",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9330,7 +9085,6 @@
     "description": "STITCH AND BLUEY. DANCING TOY. HOT SALER.",
     "category": "plush-soft-toys",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9372,7 +9126,6 @@
     "description": "This all new style off bubble gun on the floor now. Each.",
     "category": "bubble-blowers",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9413,7 +9166,6 @@
     "description": "Stitch stunt racing car.",
     "category": "cars-vehicles",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9450,7 +9202,6 @@
     "description": "SUMMER TIME. BUBBLE TIME. IS BACK NOW. WITH CHARACTERS. PRICE JUST EACH. 60 IN A BOX PRICE.",
     "category": "bubble-blowers",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9493,7 +9244,6 @@
     "description": "Labubu in surprise bag and box available now. Just last 2 boxes left.",
     "category": "labubu",
     "price": 4.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9530,7 +9280,6 @@
     "description": "M9 #12 size. Kids bikes available now not ready. And ready bikes.",
     "category": "outdoor-sports",
     "price": 40,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9568,7 +9317,6 @@
     "description": "Unisex cowboy hats. Each. Or mix 12 for just.",
     "category": "party-spotlight",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9607,7 +9355,6 @@
     "description": "New croc bags available now.",
     "category": "bags-accessories",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9645,7 +9392,6 @@
     "description": "Labubu mini version in surprise bag and box available now ( 720 in a box ).",
     "category": "labubu",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9685,7 +9431,6 @@
     "description": "Labubu lakers. Arrived now. Pack of 12 ().",
     "category": "labubu",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9726,7 +9471,6 @@
     "description": "Labubu Halloween. Arrived now. Pack of 12 ().",
     "category": "labubu",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9769,7 +9513,6 @@
     "description": "Labubu lay down. Style available now.",
     "category": "labubu",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9811,7 +9554,6 @@
     "description": "MAGIC LABUBU. BLIND BOX. PLUSH KEYRING. If you take a pack of 12.",
     "category": "labubu",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9850,7 +9592,6 @@
     "description": "All new styles of keyrings. Just pack of 12pcs.",
     "category": "novelty-keyrings",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9888,7 +9629,6 @@
     "description": "New clothes Ones.",
     "category": "labubu",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9924,7 +9664,6 @@
     "description": "Tomorrow morning comes.",
     "category": "labubu",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -9963,7 +9702,6 @@
     "description": "Labubu. Biginto energy. Have a sit. Macaron. Cola cane. All in stock now. Place your order now. ALL HOT SELLERS.",
     "category": "labubu",
     "price": 1.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10004,7 +9742,6 @@
     "description": "Series 4 available now.",
     "category": "action-figures",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10039,7 +9776,6 @@
     "description": "New cry baby series available now ( box of 240. 7 different styles).",
     "category": "dolls",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10078,7 +9814,6 @@
     "description": "New angel Labubu with wings available now.",
     "category": "labubu",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10118,7 +9853,6 @@
     "description": "New popular pop mart series skull panda available now ( 240 in carton ).",
     "category": "action-figures",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10157,7 +9891,6 @@
     "description": "Cola can with.",
     "category": "labubu",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10199,7 +9932,6 @@
     "description": "Kids towels. Stitch and football teams.",
     "category": "home-gifts",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10236,7 +9968,6 @@
     "description": "LABUBU BAG AVAILABLE NOW.",
     "category": "labubu",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10276,7 +10007,6 @@
     "description": "Labubu set. Bracelet hair clip. Much more accessories. For a pack of 12pcs.",
     "category": "labubu",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10314,7 +10044,6 @@
     "description": "FuGGLER BALL. FuGGLER KEYRING. Available now 12 in a pack.",
     "category": "outdoor-sports",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10352,7 +10081,6 @@
     "description": "Labubu kids lunch box. Each. 12 mix for.",
     "category": "labubu",
     "price": 42,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10395,7 +10123,6 @@
     "description": "Series-5 available now.",
     "category": "action-figures",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10433,7 +10160,6 @@
     "description": "Wakuku. Fuzzy tredy fun party. Come with 6 different characters. Back to ysk. Upto MISCHIEF. BECOME REBEL. PLAY BEAR. SING ROCK SUPER FUTURE. MONSTER IMITATION.",
     "category": "action-figures",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10470,7 +10196,6 @@
     "description": "Copy with charms. Just for 12pcs.",
     "category": "arts-crafts",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10512,7 +10237,6 @@
     "description": "LABUBU 3pcs school bag set. With led lights.",
     "category": "labubu",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10551,7 +10275,6 @@
     "description": "BACK TO SCHOOL. WITH LABUBU. STATIONERY SET. 12pcs mix for. Will be.",
     "category": "labubu",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10591,7 +10314,6 @@
     "description": "All new Labubu available now.",
     "category": "labubu",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10634,7 +10356,6 @@
     "description": "All NEW TYPES OF KEYRINGS. AVAILABLE NOW WITH BOX AND SURPRISE BAG. A box of 12pcs.",
     "category": "novelty-keyrings",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10677,7 +10398,6 @@
     "description": "New craze of Stitch GENZ SERIES IN POPMART very popular online market available now. For pack of 12pcs.",
     "category": "action-figures",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10719,7 +10439,6 @@
     "description": "Surprise balls big size. For box of 12pcs.",
     "category": "outdoor-sports",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10762,7 +10481,6 @@
     "description": "LABUBU 50cm XXL SIZE.",
     "category": "labubu",
     "price": 6.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10800,7 +10518,6 @@
     "description": "Latest new 3D frames. Good gift and best for your wall decoration available now minimum 10 pices order.",
     "category": "home-gifts",
     "price": 6,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10840,7 +10557,6 @@
     "description": "Calendar are. Minimum Oder 12.",
     "category": "arts-crafts",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10878,7 +10594,6 @@
     "description": "LABUBU BIG DANCING 40cm.",
     "category": "labubu",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10917,7 +10632,6 @@
     "description": "Back in stock rainbow big size available.",
     "category": "labubu",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10956,7 +10670,6 @@
     "description": "LABUBU DANCING Ones AVAILABLE NOW 25cm.",
     "category": "labubu",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -10993,7 +10706,6 @@
     "description": "LABUBU LIGHT UP. Otherwise each.",
     "category": "labubu",
     "price": 42,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11031,7 +10743,6 @@
     "description": "New Halloween pumpkin Labubu available now.",
     "category": "labubu",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11071,7 +10782,6 @@
     "description": "ITALIAN BRAINROT BIG SIZE PLUSH IN STOCK NOW. Or mix 12 for.",
     "category": "plush-soft-toys",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11114,7 +10824,6 @@
     "description": "K-Pop surprise ball back in stock.",
     "category": "action-figures",
     "price": 21,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11152,7 +10861,6 @@
     "description": "CHRISTMAS LED LANTERN. 12 in box.",
     "category": "seasonal",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11191,7 +10899,6 @@
     "description": "LED TREE LIGHT. 24 in a box.",
     "category": "light-up-toys",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11228,7 +10935,6 @@
     "description": "K-Pop FIGURES.",
     "category": "action-figures",
     "price": 21,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11270,7 +10976,6 @@
     "description": "K-Pop SMALL BOX SURPRISE.",
     "category": "action-figures",
     "price": 1.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11305,7 +11010,6 @@
     "description": "K-Pop SURPRISE PACKET PINK. 24 in a pack.",
     "category": "action-figures",
     "price": 1.75,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11342,7 +11046,6 @@
     "description": "K-Pop KEYRING.",
     "category": "novelty-keyrings",
     "price": 1.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11377,7 +11080,6 @@
     "description": "K-Pop MED BOX SURPRISE.",
     "category": "action-figures",
     "price": 1.75,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11412,7 +11114,6 @@
     "description": "K-Pop LARGE SURPRISE BOX.",
     "category": "action-figures",
     "price": 2.75,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11450,7 +11151,6 @@
     "description": "K-Pop ADVENT CALENDAR. 36 in a box.",
     "category": "seasonal",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11486,7 +11186,6 @@
     "description": "SURPRISE BOX SMALL. BRAIN ROT.",
     "category": "action-figures",
     "price": 1.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11524,7 +11223,6 @@
     "description": "STITCH AND LABUBU. 4INL SUIT GIFT SETS. WATCH+Earbuds+SUP GAME +CASE. Each.",
     "category": "labubu",
     "price": 13,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11564,7 +11262,6 @@
     "description": "Flashing TOP. A box of 12.",
     "category": "light-up-toys",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11600,7 +11297,6 @@
     "description": "BABY LOVELY.",
     "category": "dolls",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11637,7 +11333,6 @@
     "description": "Princess doll.",
     "category": "dolls",
     "price": 8.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11678,7 +11373,6 @@
     "description": "Be happy princess with.",
     "category": "dolls",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11716,7 +11410,6 @@
     "description": "Beauty princess with music. And accessories.",
     "category": "dolls",
     "price": 10.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11754,7 +11447,6 @@
     "description": "BABY CRY. A BOX of 12.",
     "category": "dolls",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11794,7 +11486,6 @@
     "description": "Small sweet doll. A box of 6.",
     "category": "dolls",
     "price": 12,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11833,7 +11524,6 @@
     "description": "K-Pop. DEMON. HUNTERS. 2pcs SETS. LIMITED STOCK. Otherwise each.",
     "category": "action-figures",
     "price": 48,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11874,7 +11564,6 @@
     "description": "All neons. New light up in stock now. Each. Box price 144 in carton.",
     "category": "light-up-toys",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11918,7 +11607,6 @@
     "description": "K-Pop FIGURES IN IN SURPRISE PACKET WITH CARDS AVAILABLE NOW. A pack of 24pcs.",
     "category": "action-figures",
     "price": 54,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -11961,7 +11649,6 @@
     "description": "K-Pop SURPRISE BALLS. IN 3 SIZES. Small for a pack of 24. Med for a pack of 12. Large for a pack of 12.",
     "category": "action-figures",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12004,7 +11691,6 @@
     "description": "K-Pop KEYRINGS. A pack of 12.",
     "category": "novelty-keyrings",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12047,7 +11733,6 @@
     "description": "K-Pop 7pcs sets in stock now. Each. Or DM FOR BULK PRICE.",
     "category": "action-figures",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12090,7 +11775,6 @@
     "description": "K-Pop. DEMON HUNTERS. 12pcs figure set available. Now. Each. ",
     "category": "action-figures",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12131,7 +11815,6 @@
     "description": "K-Pop. 6 pcs girls set in stock now.",
     "category": "action-figures",
     "price": 8.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12171,7 +11854,6 @@
     "description": "K-Pop dolls with music.",
     "category": "action-figures",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12208,7 +11890,6 @@
     "description": "K-Pop GIRLS. WITH MUSIC AND ACCESSORIES.",
     "category": "action-figures",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12245,7 +11926,6 @@
     "description": "K-Pop 6pcs set big figures sets.",
     "category": "action-figures",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12284,7 +11964,6 @@
     "description": "K-Pop SINGLE PCS BIG FIGURE 25cm IN STOCK NOW.",
     "category": "action-figures",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12321,7 +12000,6 @@
     "description": "K-Pop AND FOOTBALL. BRACELET FOR BOYS AND GIRLS AVAILABLE NOW. For a pack of 24pcs.",
     "category": "arts-crafts",
     "price": 48,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12360,7 +12038,6 @@
     "description": "K-Pop BIG SIZE 20cm. Minimum buy 12pcs. FIGURES SET IN STOCK NOW.",
     "category": "action-figures",
     "price": 12.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12396,7 +12073,6 @@
     "description": "K-Pop MUSIC GUITAR. AND LARGE SIZE.",
     "category": "role-play",
     "price": 8.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12435,7 +12111,6 @@
     "description": "K-Pop HUNTRIX. You can find inside dolls with accessories. Accessories each box randomly mixed.",
     "category": "action-figures",
     "price": 66,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12472,7 +12147,6 @@
     "description": "New Stitch flower gift set. Lovely product for gift.",
     "category": "plush-soft-toys",
     "price": 12,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12515,7 +12189,6 @@
     "description": "NEW STOCK ARRIVED TODAY. Lovely Doll.",
     "category": "dolls",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12554,7 +12227,6 @@
     "description": "NEW STOCK ARRIVED TODAY. FASHION DOLL. ",
     "category": "dolls",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12592,7 +12264,6 @@
     "description": "NEW STOCK ARRIVED TODAY. Beautiful lovely frozen doll.",
     "category": "dolls",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12629,7 +12300,6 @@
     "description": "New trend of Italian brain rot trading cards available now box of 36 pack mix design.",
     "category": "board-games",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12667,7 +12337,6 @@
     "description": "All Sonny Angels available now a box of 12 ( each).",
     "category": "action-figures",
     "price": 12,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12710,7 +12379,6 @@
     "description": "New Italian brain rot 67. 6pcs set available now. Each.",
     "category": "action-figures",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12752,7 +12420,6 @@
     "description": "New Italian brain rot surprise box. Box of 12pcs.",
     "category": "action-figures",
     "price": 21,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12795,7 +12462,6 @@
     "description": "New collection of stranger things figures sets in 2 different style available now. Minimum 5. Minimum 20. Minimum box of 48.",
     "category": "action-figures",
     "price": 21,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12838,7 +12504,6 @@
     "description": "Minecraft Figure set. Each. Box has 12 pcs",
     "category": "action-figures",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12881,7 +12546,6 @@
     "description": "New popular Netflix series stranger things character now in surprise bag and box in softer version available. Box of 8 ",
     "category": "bags-accessories",
     "price": 16,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12924,7 +12588,6 @@
     "description": "STRANGER THINGS KEYRINGS. Pack of 12pcs.",
     "category": "novelty-keyrings",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -12966,7 +12629,6 @@
     "description": "MINECRAFT FIGURE SET. EACH. Or 12 for.",
     "category": "action-figures",
     "price": 5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13008,7 +12670,6 @@
     "description": "New popular Netflix series stranger things character 6pcs set figures available. ",
     "category": "action-figures",
     "price": 8.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 100,
     "images": [
@@ -13048,7 +12709,6 @@
     "description": "Brain rot and stranger things. Cards. Box of 36 pack. In each pack 8 cards.",
     "category": "board-games",
     "price": 45,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13091,7 +12751,6 @@
     "description": "New soft teddy keyring available now only at a pack of 12.",
     "category": "novelty-keyrings",
     "price": 10.8,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13134,7 +12793,6 @@
     "description": "Air horn available now. Each minimum 10. Each box of 72.",
     "category": "party-spotlight",
     "price": 1,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 80,
     "images": [
@@ -13170,7 +12828,6 @@
     "description": "FIFA 2026. BUBBLE TROPHY. LIMITED STOCK. READY FOR COLLECTION AND POST.",
     "category": "bubble-blowers",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13206,7 +12863,6 @@
     "description": "Kitchen set available. Each or. 12 mix for ().",
     "category": "role-play",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13244,7 +12900,6 @@
     "description": "Guitar. Each. Or 12 for will be each.",
     "category": "role-play",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13282,7 +12937,6 @@
     "description": "Capybara & Back Pack 35cm. Plushie ready to order. Mix 12 pcs for ( each).",
     "category": "bags-accessories",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13323,7 +12977,6 @@
     "description": "30cm super soft Hamish The Highland Cow each. Otherwise.",
     "category": "plush-soft-toys",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 100,
     "images": [
@@ -13362,7 +13015,6 @@
     "description": "Kids summer hats. 12pcs in a pack.",
     "category": "party-spotlight",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 300,
     "images": [
@@ -13405,7 +13057,6 @@
     "description": "Dumplings keyrings in stock now. For a pack of 12.",
     "category": "novelty-keyrings",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13443,7 +13094,6 @@
     "description": "New bullet gun a box of 12.",
     "category": "outdoor-sports",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 140,
     "images": [
@@ -13479,7 +13129,6 @@
     "description": "New bubble gun available now ( 24 in pack ).",
     "category": "bubble-blowers",
     "price": 66,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13516,7 +13165,6 @@
     "description": "New music smoke train available now minimum 12 to buy.",
     "category": "building-sets",
     "price": 42,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13553,7 +13201,6 @@
     "description": "New jellycat capybara plush keyrings available now a pack of 12 ( each ).",
     "category": "novelty-keyrings",
     "price": 27,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13590,7 +13237,6 @@
     "description": "New jelly cat popcorn soft toys available with keyring a pack of 12 ( each ).",
     "category": "plush-soft-toys",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 110,
     "images": [
@@ -13627,7 +13273,6 @@
     "description": "Hand fan available now a pack of 12.",
     "category": "home-gifts",
     "price": 10.2,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13663,7 +13308,6 @@
     "description": "New jellycat burgers available now a box of 12 ( each ).",
     "category": "plush-soft-toys",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 100,
     "images": [
@@ -13702,7 +13346,6 @@
     "description": "New stretch toys in dog, donkey styles available in 2 size. Big each. Small each.",
     "category": "fidget-spinners",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13745,7 +13388,6 @@
     "description": "All bouncy ball varieties available now a box of 12.",
     "category": "outdoor-sports",
     "price": 10.2,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13784,7 +13426,6 @@
     "description": "New trendy minions toys in surprise bag available now limited quantity only a box of 6 ( each ).",
     "category": "bags-accessories",
     "price": 4.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13820,7 +13461,6 @@
     "description": "Football trophies bubble available now for 12 ( each ).",
     "category": "bubble-blowers",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13856,7 +13496,6 @@
     "description": "All new light up cubes in individual packing a pack of 12 ( each ).",
     "category": "light-up-toys",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13895,7 +13534,6 @@
     "description": "Starbucks cups available now a box of 12 ( each ).",
     "category": "home-gifts",
     "price": 2,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13931,7 +13569,6 @@
     "description": "New Starbucks bottle available now a box of 12 ( each ).",
     "category": "home-gifts",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -13967,7 +13604,6 @@
     "description": "All usb digital cooling fans available now.",
     "category": "home-gifts",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -14010,7 +13646,6 @@
     "description": "Glitter, rainbow and iced dumpling squishies in mini steamer cases. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "dumpling-squishies",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -14050,7 +13685,6 @@
     "description": "Mini 5.5cm dumpling squishies in assorted colours. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "dumpling-squishies",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -14085,7 +13719,6 @@
     "description": "Full range of steamer-box dumpling squishies, assorted colours and faces. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "dumpling-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -14126,7 +13759,6 @@
     "description": "Steamer-basket dumpling squishies in neon colours. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "dumpling-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -14162,7 +13794,6 @@
     "description": "Mystery steam-bun dumpling squishies, assorted colours. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "dumpling-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -14198,7 +13829,6 @@
     "description": "Rainbow mystery bun dumpling squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "dumpling-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -14232,7 +13862,6 @@
     "description": "Small glitter dumpling squishies in steamer pots. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "dumpling-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -14267,7 +13896,6 @@
     "description": "Medium glitter dumpling squishies in steamer pots. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "dumpling-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -14301,7 +13929,6 @@
     "description": "Big mega dumpling squishies in steamer baskets. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "dumpling-squishies",
     "price": 9,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -14337,7 +13964,6 @@
     "description": "Assorted fruit squishies – mango, banana, peach and more. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "fruit-squishies",
     "price": 12,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -14374,7 +14000,6 @@
     "description": "Slow-rise kawaii food squishies: burgers, pizza, cookies and toast. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -14410,7 +14035,6 @@
     "description": "Scented slow-rise ice cream and cupcake squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -14446,7 +14070,6 @@
     "description": "Fizzy-drink can squishies in assorted flavours. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -14480,7 +14103,6 @@
     "description": "Sugar peanut squishies, individually packed. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -14516,7 +14138,6 @@
     "description": "Jumbo crispy chicken drumstick squishy. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "jumbo-squishies",
     "price": 33,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -14552,7 +14173,6 @@
     "description": "Giant Banana Squishy – Jumbo Squeeze Fidget Toy\n\nGo bananas with this giant yellow banana squishy! Super soft, stretchy and satisfying to squeeze. Great for sensory play, fidgeting and fun novelty gifts.\n\n**Tags:** Giant Banana Squishy, Jumbo Squishy, Banana Squeeze Toy, Fruit Squishy, Sensory Toy, Fidget Toy, Stress Relief Toy, Toy Bloom.\n\n**Tags:** Giant Banana Squishy, Jumbo Squishy, Banana Squeeze Toy, Fruit Squishy, Sensory Toy, Fidget Toy, Stress Relief Toy, Toy Bloom.\n",
     "category": "jumbo-squishies",
     "price": 33,
-    "costPrice": 0,
     "compareAtPrice": 39,
     "stock": 0,
     "images": [
@@ -14596,7 +14216,6 @@
     "description": "Giant soft pineapple squishy. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "jumbo-squishies",
     "price": 33,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -14631,7 +14250,6 @@
     "description": "**Giant Duck Squishy – Soft & Squeezable Fidget Toy**\n\nEnjoy super squishy fun with this adorable yellow duck! Featuring a soft, squeezable texture, bright yellow body and cute orange beak. Perfect for sensory play, fidgeting and novelty gifts.",
     "category": "jumbo-squishies",
     "price": 39,
-    "costPrice": 0,
     "compareAtPrice": 45,
     "stock": 0,
     "images": [
@@ -14673,7 +14291,6 @@
     "description": "Jumbo Crunchy Highland Cow Squishy 🐮🤎**\n\n**Description:**\n\nGet ready for some BIG squishy fun with this adorable Jumbo Crunchy Highland Cow Squishy! 🥰\n\nFeaturing a super cute fluffy Highland Cow design, this jumbo-sized squishy is perfect for animal lovers, squishy collectors and anyone who loves fun and satisfying sensory toys.\n\nIts crunchy texture makes it a fun and exciting addition to your squishy collection!\n\n**Product Details:**\n- Jumbo-size Highland Cow design\n- Cute and fluffy appearance\n- Fun crunchy texture\n- Perfect for squishy collectors\n- Great for sensory play\n- Lovely gift for Highland Cow lovers\n\n🎁 Big, cute and full of squishy fun!\n\n**Please note:** This is a novelty squishy toy, not a real animal.",
     "category": "jumbo-squishies",
     "price": 51,
-    "costPrice": 0,
     "compareAtPrice": 56,
     "stock": 0,
     "images": [
@@ -14706,7 +14323,6 @@
     "description": "Spiky puffer-ball squishies in animal characters. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 15,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -14745,7 +14361,6 @@
     "description": "Soft squeeze-ball bears and cats in display box. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -14781,7 +14396,6 @@
     "description": "Glitter Stitch squishies, blue and pink. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -14815,7 +14429,6 @@
     "description": "Hard-coloured glitter shape squishies – Hello Kitty and Stitch. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -14850,7 +14463,6 @@
     "description": "Labubu-style bunny squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": 36,
     "stock": 0,
     "images": [
@@ -14890,7 +14502,6 @@
     "description": "Brain Rot character squishy blind bags. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -14924,7 +14535,6 @@
     "description": "Mini clog-shoe squishies in assorted colours. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -14958,7 +14568,6 @@
     "description": "Funny-face Smushers venting balls. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -14994,7 +14603,6 @@
     "description": "Liquid coconut-oil kitty character squeeze toys. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -15028,7 +14636,6 @@
     "description": "Liquid coconut-oil Pikachu character squeeze toys. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -15062,7 +14669,6 @@
     "description": "Liquid coconut-oil Stitch character squeeze toys. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -15096,7 +14702,6 @@
     "description": "Sugar squishies in assorted characters and shapes. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "sugar-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15137,7 +14742,6 @@
     "description": "Rainbow sugar cube squeeze squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "sugar-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15172,7 +14776,6 @@
     "description": "Stretchy swirl squishy tubes in multiple colours. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "stretchy-squishies",
     "price": 18,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -15208,7 +14811,6 @@
     "description": "Big slow-rise butter block squishy. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "butter-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15246,7 +14848,6 @@
     "description": "Vaseline-style giant cheese cube squishy. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "vaseline-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -15282,7 +14883,6 @@
     "description": "NeeDoh-style Nice-Sicle popsicle squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "needoh-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15319,7 +14919,6 @@
     "description": "NeeDoh Dream Drop squeeze toys. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "needoh-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15356,7 +14955,6 @@
     "description": "Assorted NeeDoh squeezes. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "needoh-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15401,7 +14999,6 @@
     "description": "NeeDoh full range: butter, bunny, chocolate, cubes and gummy bears. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "needoh-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15442,7 +15039,6 @@
     "description": "Nice Cube drinks, cans, bottles and burger squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "needoh-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15483,7 +15079,6 @@
     "description": "Christmas Santa and reindeer taba squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "christmas-squishies",
     "price": 25,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -15519,7 +15114,6 @@
     "description": "24-door mystery dumpling squishy advent calendar. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "christmas-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15557,7 +15151,6 @@
     "description": "Green Grinch mystery dumpling squishies in steamer pots. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "christmas-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15591,7 +15184,6 @@
     "description": "Christmas dumpling squishies: Santa, snowman, reindeer and bauble designs. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "christmas-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15626,7 +15218,6 @@
     "description": "Kawaii face glitter dumplings in assorted colours. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "dumpling-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15662,7 +15253,6 @@
     "description": "Squishy Steamed Bun mystery dumplings in steamer pots. 3in1little dumplings Not a food item. Ages 3+.",
     "category": "dumpling-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15698,7 +15288,6 @@
     "description": "Super solid Nice Cube squishies in drink and fast-food designs. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "needoh-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15743,7 +15332,6 @@
     "description": "Oreo cookie squish-and-flow squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "needoh-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15777,7 +15365,6 @@
     "description": "Splat-shape NeeDoh squishies in assorted colours. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "needoh-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15811,7 +15398,6 @@
     "description": "Light-up jellyfish NeeDoh squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "needoh-squishies",
     "price": 39,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15845,7 +15431,6 @@
     "description": "Coffee-cup sugar squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 42,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15879,7 +15464,6 @@
     "description": "Glitter heart NeeDoh squishies in assorted colours. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "needoh-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15913,7 +15497,6 @@
     "description": "Glitter jelly Christmas-tree malt sugar squishies. Manchester Toys Telegram stock (Thu 29 Oct). Not a food item. Ages 3+.",
     "category": "christmas-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15948,7 +15531,6 @@
     "description": "Ocean Shell squishies filled with vaseline-style gel. Manchester Toys Telegram stock (Thu 29 Oct). Not a food item. Ages 3+.",
     "category": "vaseline-squishies",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -15983,7 +15565,6 @@
     "description": "Colourful super-soft slow-rising butter squishies. Manchester Toys Telegram stock (Thu 29 Oct). Not a food item. Ages 3+.",
     "category": "butter-squishies",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -16018,7 +15599,6 @@
     "description": "24-door mystery dumpling countdown calendar with mini squishies. Manchester Toys Telegram stock (Thu 29 Oct). Not a food item. Ages 3+.",
     "category": "christmas-squishies",
     "price": 9.5,
-    "costPrice": 0,
     "compareAtPrice": 10.5,
     "stock": 120,
     "images": [
@@ -16054,7 +15634,6 @@
     "description": "Highland Cow advent calendar with 24 mini figures. Manchester Toys Telegram stock (Thu 29 Oct). Ages 3+.",
     "category": "christmas-squishies",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": 7.5,
     "stock": 120,
     "images": [
@@ -16089,7 +15668,6 @@
     "description": "24-door dumpling advent calendar with mini squishy surprises. Normal size, £6 each. Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "christmas-squishies",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": 7.5,
     "stock": 120,
     "images": [
@@ -16126,7 +15704,6 @@
     "description": "24 festive green dumpling bun squishies, one per day. Normal size, £6 each. Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "christmas-squishies",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": 7.5,
     "stock": 120,
     "images": [
@@ -16161,7 +15738,6 @@
     "description": "Big Christmas squishy fun box gift set. Big size,  Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "christmas-squishies",
     "price": 7.5,
-    "costPrice": 0,
     "compareAtPrice": 8.5,
     "stock": 120,
     "images": [
@@ -16195,7 +15771,6 @@
     "description": "Glitter slush-filled duck squishies. Box of 12. Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": 3.5,
     "stock": 120,
     "images": [
@@ -16230,7 +15805,6 @@
     "description": "Glitter slush gummy bear squishies. Box of 12. Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -16264,7 +15838,6 @@
     "description": "Glitter slush frog squishies, 7×7×8cm, 130g. Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": 3,
     "stock": 120,
     "images": [
@@ -16299,7 +15872,6 @@
     "description": "Glitter slush apple squishies, 6cm, 130g. Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "fruit-squishies",
     "price": 24,
-    "costPrice": 0,
     "compareAtPrice": 30,
     "stock": 120,
     "images": [
@@ -16333,7 +15905,6 @@
     "description": "Glitter slush strawberry squishies in assorted colours. Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "fruit-squishies",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": 42,
     "stock": 120,
     "images": [
@@ -16368,7 +15939,6 @@
     "description": "Glitter slush bayberry ball squishies in assorted colours. Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "fruit-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -16403,7 +15973,6 @@
     "description": "Glitter slush ball squishies in display box. Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "fruit-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -16438,7 +16007,6 @@
     "description": "Glitter slush peanut squeeze squishies. Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -16473,7 +16041,6 @@
     "description": "Sweet Mood glitter slush wedge squishies. Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -16508,7 +16075,6 @@
     "description": "Glitter slush pudding squishies. Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 36,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -16543,7 +16109,6 @@
     "description": "Glitter slush cube squishies in assorted colours. Manchester Toys Telegram stock (30 Oct). Not a food item. Ages 3+.",
     "category": "sugar-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -16578,7 +16143,6 @@
     "description": "Merry Christmas gift box advent with mystery dumpling squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "christmas-squishies",
     "price": 5.5,
-    "costPrice": 0,
     "compareAtPrice": 7.5,
     "stock": 120,
     "images": [
@@ -16614,7 +16178,6 @@
     "description": "NeeDoh-style advent calendar with 24 squishy surprises. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "christmas-squishies",
     "price": 5,
-    "costPrice": 0,
     "compareAtPrice": 7.5,
     "stock": 120,
     "images": [
@@ -16649,7 +16212,6 @@
     "description": "Crunchy croissant squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -16683,7 +16245,6 @@
     "description": "Crunchy peach bun squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -16717,7 +16278,6 @@
     "description": "Crunchy pineapple bun squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -16751,7 +16311,6 @@
     "description": "Crunchy noodle cup squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -16785,7 +16344,6 @@
     "description": "Crunchy cream roll dessert squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -16819,7 +16377,6 @@
     "description": "Crunchy Sweet Mood cheese wedge squishies. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "food-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -16853,7 +16410,6 @@
     "description": "Crunchy butter block squishies, 13cm. Manchester Toys Telegram stock. Not a food item. Ages 3+.",
     "category": "butter-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -16887,7 +16443,6 @@
     "description": "🍓 **Crunchy Strawberry Squeezing Squishies!** 🍓\n\nGet ready for the sweetest and crunchiest squishy experience! ❤️ These adorable strawberry squishies are so satisfying to squeeze, with a fun crunchy texture and super cute designs. Every squeeze brings a little ASMR happiness! 🥰\n\nPerfect for stress relief, sensory fun, and anyone who loves cute and satisfying squishy toys. \n\nWatch until the end for the ultimate crunchy squeezing sounds! 🍓✨\n ",
     "category": "fruit-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -16923,7 +16478,6 @@
     "description": "Crunchy Grape Squishies — Sensory Fidget Toys\nFun, crunchy grape-shaped squishy toys — satisfying to squeeze! Not an edible item. In stock in Manchester. Order via Telegram. Suitable for ages 3+. toybloom.co.uk",
     "category": "fruit-squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -16959,7 +16513,6 @@
     "description": " Cuddly plush hats featuring cute animals and favourite characters, including a pumpkin hat and a black cat hat with yellow stars. Press the button and watch the ears **light up and move** — lots of fun for little ones! In stock Message us on Telegram to order. Suitable for ages 3+.\n\n https://toybloom.co.uk",
     "category": "bags-accessories",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -17011,7 +16564,6 @@
     "description": "An electric pearl sword and glow stick, combining a sword-inspired design with an illuminated feature. A fun novelty addition to any toy collection.",
     "category": "light-up-toys",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -17048,7 +16600,6 @@
     "description": "Product Title\nLight-Up Plush Bunny, Bear & Stitch-Style Glow Wands – JD122-11A\n\nProduct Description\nLight-up glow wands featuring plush bunny, bear and Stitch-style character toppers. Supplied in boxes of 72 pieces. Suitable for ages 3+.\n\nWholesale Stock Manchester Toys – Telegram.",
     "category": "light-up-toys",
     "price": 2.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -17090,7 +16641,6 @@
     "description": "Enjoy playful fidget fun with this 26-key frog pattern keyboard toy. Featuring cute frog designs and a portable, compact design, it's a fun addition to any toy collection.",
     "category": "fidget-spinners",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -17127,7 +16677,6 @@
     "description": "Mermaid-themed keyboard keycap fidget toy, 9cm. Box of 12. Manchester Toys Telegram stock. Ages 3+.",
     "category": "fidget-spinners",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -17161,7 +16710,6 @@
     "description": "Cute animals keyboard keycap fidget toy. Box of 12. Manchester Toys Telegram stock. Ages 3+.",
     "category": "fidget-spinners",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -17195,7 +16743,6 @@
     "description": "Top Trumps Disney Pixar Lightyear Match Board Game, Play with Izzy, Mo, Zurg, Sox the Cat and Buzz himself, Educational strategy game for ages 4 and up",
     "category": "board-games",
     "price": 12,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -17232,7 +16779,6 @@
     "description": "Dino Pop Keyboard Fidget Fun\n\nDiscover Dino Pop Keyboard Fidget Fun, a unique addition to our product collection.\n\nWholesale enquiries welcome. Contact us today to request a quotation.",
     "category": "fidget-spinners",
     "price": 21,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -17269,7 +16815,6 @@
     "description": " Fun and colourful mini spinner clickers featuring pressable buttons, clicking sounds and flashing LED lights!\n\n- 12 pieces per box\n- Spinner and clicker functions\n- Press buttons for sound and light effects\n- Assorted bright colours\n- Individual clear storage boxes\n- Perfect for gifts, party bags and fun accessories!",
     "category": "fidget-spinners",
     "price": 21,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -17306,7 +16851,6 @@
     "description": "Cute Animals Happy Zoo Light-Up Fidget Pad. Wholesale price on request — ask for a quote.",
     "category": "light-up-toys",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -17343,7 +16887,6 @@
     "description": "A cute, mermaid-inspired keyboard clicker that adds a magical touch and satisfying clicks to your day!",
     "category": "bubble-blowers",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -17380,7 +16923,6 @@
     "description": "Super Squidge Flashing Meteor Ball. Wholesale price on request — ask for a quote.",
     "category": "squishies",
     "price": 30,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 0,
     "images": [
@@ -17418,7 +16960,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0460",
-    "costPrice": 0,
     "images": [
       "/products/1795357601881-o9pyd3.jpg"
     ],
@@ -17442,7 +16983,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0461",
-    "costPrice": 0,
     "images": [
       "/products/1795428607071-megag9.jpg",
       "/products/1795428610826-um8yal.jpg"
@@ -17469,7 +17009,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0462",
-    "costPrice": 0,
     "images": [
       "/products/1795428672590-9t655s.jpg",
       "/products/1795429498024-rw5wwn.jpg"
@@ -17496,7 +17035,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0463",
-    "costPrice": 0,
     "images": [
       "/products/1795429209539-f2ayir.jpg"
     ],
@@ -17524,7 +17062,6 @@
     "compareAtPrice": 36,
     "stock": 0,
     "sku": "TB-0464",
-    "costPrice": 0,
     "images": [
       "/products/1795429538079-ycx5mi.jpg",
       "/products/1795429542702-zljftp.jpg",
@@ -17552,7 +17089,6 @@
     "compareAtPrice": 36,
     "stock": 0,
     "sku": "TB-0465",
-    "costPrice": 0,
     "images": [
       "/products/1795429789364-6paupr.jpg",
       "/products/1795429791962-4l41qy.jpg",
@@ -17583,7 +17119,6 @@
     "compareAtPrice": 7.5,
     "stock": 0,
     "sku": "TB-0466",
-    "costPrice": 0,
     "images": [
       "/products/1795455787243-kcugps.jpg",
       "/products/1795455789658-jz0yjh.jpg",
@@ -17611,7 +17146,6 @@
     "compareAtPrice": 7.5,
     "stock": 120,
     "sku": "TB-0467",
-    "costPrice": 0,
     "images": [
       "/products/1795456012895-vakfeg.jpg"
     ],
@@ -17636,7 +17170,6 @@
     "compareAtPrice": 6.5,
     "stock": 120,
     "sku": "TB-0468",
-    "costPrice": 0,
     "images": [
       "/products/1795456249832-r6ylfx.jpg"
     ],
@@ -17665,7 +17198,6 @@
     "compareAtPrice": 6.5,
     "stock": 120,
     "sku": "TB-0469",
-    "costPrice": 0,
     "images": [
       "/products/1795456431240-bek1if.jpg"
     ],
@@ -17694,7 +17226,6 @@
     "compareAtPrice": 6.5,
     "stock": 120,
     "sku": "TB-0470",
-    "costPrice": 0,
     "images": [
       "/products/1795456610092-dfo9au.jpg",
       "/products/1795456612531-1mym1l.jpg"
@@ -17722,7 +17253,6 @@
     "compareAtPrice": 6.5,
     "stock": 120,
     "sku": "TB-0471",
-    "costPrice": 0,
     "images": [
       "/products/1795456796243-pv4hf8.jpg",
       "/products/1795456799368-64ljru.jpg"
@@ -17750,7 +17280,6 @@
     "compareAtPrice": 7,
     "stock": 120,
     "sku": "TB-0472",
-    "costPrice": 0,
     "images": [
       "/products/1795457559274-ew2lbh.jpg",
       "/products/1795457562592-nods5h.jpg"
@@ -17779,7 +17308,6 @@
     "compareAtPrice": 8.5,
     "stock": 120,
     "sku": "TB-0473",
-    "costPrice": 0,
     "images": [
       "/products/1795457904832-1dgl0n.jpg",
       "/products/1795457907993-cnrlt8.jpg"
@@ -17808,7 +17336,6 @@
     "compareAtPrice": 6.5,
     "stock": 0,
     "sku": "TB-0474",
-    "costPrice": 0,
     "images": [
       "/products/1795458086711-ziyyow.jpg",
       "/products/1795458090035-sgr9to.jpg"
@@ -17835,7 +17362,6 @@
     "compareAtPrice": 11.5,
     "stock": 0,
     "sku": "TB-0475",
-    "costPrice": 0,
     "images": [
       "/products/1795458404395-skze0m.jpg",
       "/products/1795458407635-3uuebs.jpg",
@@ -17866,7 +17392,6 @@
     "compareAtPrice": 7.5,
     "stock": 120,
     "sku": "TB-0476",
-    "costPrice": 0,
     "images": [
       "/products/1795458880477-le55wx.jpg",
       "/products/1795458883353-gj2tdq.jpg",
@@ -17894,7 +17419,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0477",
-    "costPrice": 0,
     "images": [
       "/products/1795519494817-pnhczr.jpg"
     ],
@@ -17927,7 +17451,6 @@
     "compareAtPrice": 36,
     "stock": 0,
     "sku": "TB-0478",
-    "costPrice": 0,
     "images": [
       "/products/1795519719124-e8z4q5.jpg"
     ],
@@ -17961,7 +17484,6 @@
     "compareAtPrice": 36,
     "stock": 0,
     "sku": "TB-0479",
-    "costPrice": 0,
     "images": [
       "/products/1795521156545-o2nzyc.jpg"
     ],
@@ -17995,7 +17517,6 @@
     "compareAtPrice": 36,
     "stock": 0,
     "sku": "TB-0480",
-    "costPrice": 0,
     "images": [
       "/products/1795521285364-6m9vmc.jpg"
     ],
@@ -18029,7 +17550,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0481",
-    "costPrice": 0,
     "images": [
       "/products/1795521401447-oz6w8y.jpg"
     ],
@@ -18065,7 +17585,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0482",
-    "costPrice": 0,
     "images": [
       "/products/1795522579373-a4n430.jpg"
     ],
@@ -18100,7 +17619,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0483",
-    "costPrice": 0,
     "images": [
       "/products/1795522705598-mt877g.jpg"
     ],
@@ -18135,7 +17653,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0484",
-    "costPrice": 0,
     "images": [
       "/products/1795522920514-utubsd.jpg",
       "/products/1795523232316-f8soy6.jpg"
@@ -18171,7 +17688,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0485",
-    "costPrice": 0,
     "images": [
       "/products/1795523090916-gzrgcv.jpg"
     ],
@@ -18206,7 +17722,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0486",
-    "costPrice": 0,
     "images": [
       "/products/1795523260058-5wjxzt.jpg"
     ],
@@ -18241,7 +17756,6 @@
     "compareAtPrice": 36,
     "stock": 0,
     "sku": "TB-0487",
-    "costPrice": 0,
     "images": [
       "/products/1795523848688-7serbn.jpg"
     ],
@@ -18277,7 +17791,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0488",
-    "costPrice": 0,
     "images": [
       "/products/1795524096643-ng6x67.jpg"
     ],
@@ -18313,7 +17826,6 @@
     "compareAtPrice": 45,
     "stock": 120,
     "sku": "TB-0489",
-    "costPrice": 0,
     "images": [
       "/products/1795524288488-og7fxb.jpg"
     ],
@@ -18349,7 +17861,6 @@
     "compareAtPrice": 45,
     "stock": 120,
     "sku": "TB-0490",
-    "costPrice": 0,
     "images": [
       "/products/1795524529916-p78hcr.jpg"
     ],
@@ -18385,7 +17896,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0491",
-    "costPrice": 0,
     "images": [
       "/products/1795526298288-a7o6w8.jpg"
     ],
@@ -18422,7 +17932,6 @@
     "compareAtPrice": 46,
     "stock": 120,
     "sku": "TB-0492",
-    "costPrice": 0,
     "images": [
       "/products/1795526725048-57uljg.jpg"
     ],
@@ -18459,7 +17968,6 @@
     "compareAtPrice": 46,
     "stock": 120,
     "sku": "TB-0493",
-    "costPrice": 0,
     "images": [
       "/products/1795527071070-fxc1pf.jpg"
     ],
@@ -18494,7 +18002,6 @@
     "compareAtPrice": 46,
     "stock": 120,
     "sku": "TB-0494",
-    "costPrice": 0,
     "images": [
       "/products/1795527382876-059phd.jpg"
     ],
@@ -18530,7 +18037,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0495",
-    "costPrice": 0,
     "images": [
       "/products/1795527636585-sktzhd.jpg"
     ],
@@ -18564,7 +18070,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0496",
-    "costPrice": 0,
     "images": [
       "/products/1795527815048-s4d6dx.jpg"
     ],
@@ -18599,7 +18104,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0497",
-    "costPrice": 0,
     "images": [
       "/products/1795528191794-l8tmfk.jpg"
     ],
@@ -18634,7 +18138,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0498",
-    "costPrice": 0,
     "images": [
       "/products/1795528588018-37dmrx.jpg"
     ],
@@ -18669,7 +18172,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0499",
-    "costPrice": 0,
     "images": [
       "/products/1795528817695-jaz9i6.jpg"
     ],
@@ -18705,7 +18207,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0500",
-    "costPrice": 0,
     "images": [
       "/products/1795529356763-60vqd6.jpg",
       "/products/1795529362878-cgxlat.jpg"
@@ -18741,7 +18242,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0501",
-    "costPrice": 0,
     "images": [
       "/products/1795529708668-plcwgw.jpg"
     ],
@@ -18776,7 +18276,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0502",
-    "costPrice": 0,
     "images": [
       "/products/1795530080034-o35wgi.jpg",
       "/products/1795530083376-guy91s.jpg"
@@ -18812,7 +18311,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0503",
-    "costPrice": 0,
     "images": [
       "/products/1795604548723-5m20rl.jpg"
     ],
@@ -18848,7 +18346,6 @@
     "compareAtPrice": 36,
     "stock": 0,
     "sku": "TB-0504",
-    "costPrice": 0,
     "images": [
       "/products/1795605039866-8tjibs.jpg"
     ],
@@ -18883,7 +18380,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0505",
-    "costPrice": 0,
     "images": [
       "/products/1795605274403-o9i8ma.jpg"
     ],
@@ -18918,7 +18414,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0506",
-    "costPrice": 0,
     "images": [
       "/products/1795605776484-g7zy7i.jpg"
     ],
@@ -18954,7 +18449,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0507",
-    "costPrice": 0,
     "images": [
       "/products/1795605815451-t6yhyr.jpg"
     ],
@@ -18988,7 +18482,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0508",
-    "costPrice": 0,
     "images": [
       "/products/1795606043386-4p4dva.jpg"
     ],
@@ -19023,7 +18516,6 @@
     "compareAtPrice": 36,
     "stock": 0,
     "sku": "TB-0509",
-    "costPrice": 0,
     "images": [
       "/products/1795606190971-8tnlvy.jpg"
     ],
@@ -19058,7 +18550,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0510",
-    "costPrice": 0,
     "images": [
       "/products/1795606453126-nz638t.jpg"
     ],
@@ -19094,7 +18585,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0511",
-    "costPrice": 0,
     "images": [
       "/products/1795606850925-ajucwk.jpg"
     ],
@@ -19130,7 +18620,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0512",
-    "costPrice": 0,
     "images": [
       "/products/1795607350734-xhfi4f.jpg"
     ],
@@ -19165,7 +18654,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0513",
-    "costPrice": 0,
     "images": [
       "/products/1795609857051-8wdwrg.jpg"
     ],
@@ -19200,7 +18688,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0514",
-    "costPrice": 0,
     "images": [
       "/products/1795610038888-yr9bzb.jpg"
     ],
@@ -19235,7 +18722,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0515",
-    "costPrice": 0,
     "images": [
       "/products/1795610205008-gpd5ep.jpg"
     ],
@@ -19271,7 +18757,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0516",
-    "costPrice": 0,
     "images": [
       "/products/1795610278545-wmjt86.jpg"
     ],
@@ -19297,7 +18782,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0517",
-    "costPrice": 0,
     "images": [
       "/products/1795610448330-p19vyl.jpg"
     ],
@@ -19333,7 +18817,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0518",
-    "costPrice": 0,
     "images": [
       "/products/1795610781908-9oflsn.jpg"
     ],
@@ -19367,7 +18850,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0519",
-    "costPrice": 0,
     "images": [
       "/products/1795611053354-w9uof2.jpg"
     ],
@@ -19402,7 +18884,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0520",
-    "costPrice": 0,
     "images": [
       "/products/1795611693156-dmp2fn.jpg"
     ],
@@ -19437,7 +18918,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0521",
-    "costPrice": 0,
     "images": [
       "/products/1795611890216-dihrkh.jpg"
     ],
@@ -19472,7 +18952,6 @@
     "compareAtPrice": 28,
     "stock": 120,
     "sku": "TB-0522",
-    "costPrice": 0,
     "images": [
       "/products/1795612172808-5umnpc.jpg"
     ],
@@ -19507,7 +18986,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0523",
-    "costPrice": 0,
     "images": [
       "/products/1795612318233-zeujev.jpg"
     ],
@@ -19542,7 +19020,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0524",
-    "costPrice": 0,
     "images": [
       "/products/1795612903242-sne6dn.jpg"
     ],
@@ -19576,7 +19053,6 @@
     "compareAtPrice": 60,
     "stock": 0,
     "sku": "TB-0525",
-    "costPrice": 0,
     "images": [
       "/products/1795613405520-pt0fsj.jpg"
     ],
@@ -19610,7 +19086,6 @@
     "compareAtPrice": 60,
     "stock": 0,
     "sku": "TB-0526",
-    "costPrice": 0,
     "images": [
       "/products/1795613584409-rwdix2.jpg"
     ],
@@ -19644,7 +19119,6 @@
     "compareAtPrice": 60,
     "stock": 0,
     "sku": "TB-0527",
-    "costPrice": 0,
     "images": [
       "/products/1795613917989-3la4cp.jpg"
     ],
@@ -19677,7 +19151,6 @@
     "compareAtPrice": 60,
     "stock": 60,
     "sku": "TB-0528",
-    "costPrice": 0,
     "images": [
       "/products/1795614175173-n6b06l.jpg"
     ],
@@ -19710,7 +19183,6 @@
     "compareAtPrice": 60,
     "stock": 120,
     "sku": "TB-0529",
-    "costPrice": 0,
     "images": [
       "/products/1795614456875-ecbjhd.jpg"
     ],
@@ -19743,7 +19215,6 @@
     "compareAtPrice": 60,
     "stock": 0,
     "sku": "TB-0530",
-    "costPrice": 0,
     "images": [
       "/products/1795614607492-zc9rmw.jpg"
     ],
@@ -19776,7 +19247,6 @@
     "compareAtPrice": 42,
     "stock": 0,
     "sku": "TB-0531",
-    "costPrice": 0,
     "images": [
       "/products/1795614985609-zf8qj1.jpg"
     ],
@@ -19809,7 +19279,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0532",
-    "costPrice": 0,
     "images": [
       "/products/1795615221464-cq5vfr.jpg"
     ],
@@ -19842,7 +19311,6 @@
     "compareAtPrice": 45,
     "stock": 120,
     "sku": "TB-0533",
-    "costPrice": 0,
     "images": [
       "/products/1795617092568-emvela.jpg"
     ],
@@ -19876,7 +19344,6 @@
     "compareAtPrice": 45,
     "stock": 0,
     "sku": "TB-0534",
-    "costPrice": 0,
     "images": [
       "/products/1795617354807-2gjubd.jpg"
     ],
@@ -19910,7 +19377,6 @@
     "compareAtPrice": 45,
     "stock": 120,
     "sku": "TB-0535",
-    "costPrice": 0,
     "images": [
       "/products/1795617955718-ob3ylf.jpg"
     ],
@@ -19946,7 +19412,6 @@
     "compareAtPrice": 45,
     "stock": 120,
     "sku": "TB-0536",
-    "costPrice": 0,
     "images": [
       "/products/1795618223310-k5cmco.jpg"
     ],
@@ -19982,7 +19447,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0537",
-    "costPrice": 0,
     "images": [
       "/products/1795618718621-f3bneq.jpg"
     ],
@@ -20016,7 +19480,6 @@
     "compareAtPrice": 45,
     "stock": 120,
     "sku": "TB-0538",
-    "costPrice": 0,
     "images": [
       "/products/1795618843121-f2i1x8.jpg"
     ],
@@ -20050,7 +19513,6 @@
     "compareAtPrice": 60,
     "stock": 0,
     "sku": "TB-0539",
-    "costPrice": 0,
     "images": [
       "/products/1795619223756-ufugz0.jpg"
     ],
@@ -20085,7 +19547,6 @@
     "compareAtPrice": 45,
     "stock": 120,
     "sku": "TB-0540",
-    "costPrice": 0,
     "images": [
       "/products/1795619490102-p1lm7o.jpg"
     ],
@@ -20120,7 +19581,6 @@
     "compareAtPrice": 45,
     "stock": 120,
     "sku": "TB-0541",
-    "costPrice": 0,
     "images": [
       "/products/1795619634912-61n2bi.jpg"
     ],
@@ -20155,7 +19615,6 @@
     "compareAtPrice": 45,
     "stock": 120,
     "sku": "TB-0542",
-    "costPrice": 0,
     "images": [
       "/products/1795619779965-35ys46.jpg"
     ],
@@ -20190,7 +19649,6 @@
     "compareAtPrice": 45,
     "stock": 120,
     "sku": "TB-0543",
-    "costPrice": 0,
     "images": [
       "/products/1795619913782-p9e6uh.jpg"
     ],
@@ -20224,7 +19682,6 @@
     "compareAtPrice": 40,
     "stock": 120,
     "sku": "TB-0544",
-    "costPrice": 0,
     "images": [
       "/products/1795620106647-8iajm8.jpg"
     ],
@@ -20258,7 +19715,6 @@
     "compareAtPrice": 45,
     "stock": 120,
     "sku": "TB-0545",
-    "costPrice": 0,
     "images": [
       "/products/1795620246178-e56gtk.jpg"
     ],
@@ -20292,7 +19748,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0546",
-    "costPrice": 0,
     "images": [
       "/products/1795620979919-qhgn2a.jpg"
     ],
@@ -20325,7 +19780,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0547",
-    "costPrice": 0,
     "images": [
       "/products/1795621291798-1r3ju2.jpg"
     ],
@@ -20358,7 +19812,6 @@
     "compareAtPrice": 60,
     "stock": 0,
     "sku": "TB-0548",
-    "costPrice": 0,
     "images": [
       "/products/1795625465524-jgfxy3.jpg"
     ],
@@ -20392,7 +19845,6 @@
     "compareAtPrice": 52,
     "stock": 120,
     "sku": "TB-0549",
-    "costPrice": 0,
     "images": [
       "/products/1795625820611-7asu8t.jpg"
     ],
@@ -20425,7 +19877,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0550",
-    "costPrice": 0,
     "images": [
       "/products/1795626258625-ju8xrk.jpg"
     ],
@@ -20458,7 +19909,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0551",
-    "costPrice": 0,
     "images": [
       "/products/1795626476914-izih7t.jpg"
     ],
@@ -20491,7 +19941,6 @@
     "compareAtPrice": 48,
     "stock": 120,
     "sku": "TB-0552",
-    "costPrice": 0,
     "images": [
       "/products/1795626690263-2ekngh.jpg"
     ],
@@ -20524,7 +19973,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0553",
-    "costPrice": 0,
     "images": [
       "/products/1795626882793-vdo9uv.jpg"
     ],
@@ -20556,7 +20004,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0554",
-    "costPrice": 0,
     "images": [
       "/products/1795627627363-a95p8y.jpg"
     ],
@@ -20588,7 +20035,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0555",
-    "costPrice": 0,
     "images": [
       "/products/1795627871821-6o5b5f.jpg"
     ],
@@ -20621,7 +20067,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0556",
-    "costPrice": 0,
     "images": [
       "/products/1795628158907-u3ypuj.jpg"
     ],
@@ -20653,7 +20098,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0557",
-    "costPrice": 0,
     "images": [
       "/products/1795628351150-m7775c.jpg"
     ],
@@ -20685,7 +20129,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0558",
-    "costPrice": 0,
     "images": [
       "/products/1795628554206-tehs91.jpg"
     ],
@@ -20717,7 +20160,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0559",
-    "costPrice": 0,
     "images": [
       "/products/1795628833976-o94b9z.jpg"
     ],
@@ -20750,7 +20192,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0560",
-    "costPrice": 0,
     "images": [
       "/products/1795628990425-1iax9f.jpg"
     ],
@@ -20782,7 +20223,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0561",
-    "costPrice": 0,
     "images": [
       "/products/1795629155799-9q4nok.jpg"
     ],
@@ -20814,7 +20254,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0562",
-    "costPrice": 0,
     "images": [
       "/products/1795629337248-yjv8ua.jpg"
     ],
@@ -20846,7 +20285,6 @@
     "compareAtPrice": 30,
     "stock": 0,
     "sku": "TB-0563",
-    "costPrice": 0,
     "images": [
       "/products/1795629598673-gex3sk.jpg"
     ],
@@ -20879,7 +20317,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0564",
-    "costPrice": 0,
     "images": [
       "/products/1795629887310-s3fgt3.jpg"
     ],
@@ -20912,7 +20349,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0565",
-    "costPrice": 0,
     "images": [
       "/products/1795630185658-jpki3v.jpg"
     ],
@@ -20945,7 +20381,6 @@
     "compareAtPrice": 40,
     "stock": 120,
     "sku": "TB-0566",
-    "costPrice": 0,
     "images": [
       "/products/1795630671003-ghulhg.jpg"
     ],
@@ -20981,7 +20416,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0567",
-    "costPrice": 0,
     "images": [
       "/products/1795631025037-r2bk89.jpg",
       "/products/1795631027836-45xqu0.jpg"
@@ -21016,7 +20450,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0568",
-    "costPrice": 0,
     "images": [
       "/products/1795631580869-j4j6bj.jpg"
     ],
@@ -21049,7 +20482,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0569",
-    "costPrice": 0,
     "images": [
       "/products/1795631880297-yl4tj2.jpg"
     ],
@@ -21080,7 +20512,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0570",
-    "costPrice": 0,
     "images": [
       "/products/1795632623160-t5g4si.jpg"
     ],
@@ -21112,7 +20543,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0571",
-    "costPrice": 0,
     "images": [
       "/products/1795687324603-csbcct.jpg"
     ],
@@ -21147,7 +20577,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0572",
-    "costPrice": 0,
     "images": [
       "/products/1795687771724-hx0hy6.jpg"
     ],
@@ -21183,7 +20612,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0573",
-    "costPrice": 0,
     "images": [
       "/products/1795687953859-cn8pcw.jpg"
     ],
@@ -21218,7 +20646,6 @@
     "compareAtPrice": 45,
     "stock": 120,
     "sku": "TB-0574",
-    "costPrice": 0,
     "images": [
       "/products/1795688682460-nc59j7.jpg"
     ],
@@ -21252,7 +20679,6 @@
     "compareAtPrice": 45,
     "stock": 0,
     "sku": "TB-0575",
-    "costPrice": 0,
     "images": [
       "/products/1795688870166-n4h5bf.jpg"
     ],
@@ -21286,7 +20712,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0576",
-    "costPrice": 0,
     "images": [
       "/products/1795733998340-0gskou.jpg"
     ],
@@ -21312,7 +20737,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0577",
-    "costPrice": 0,
     "images": [
       "/products/1795734186346-i0xszz.jpg"
     ],
@@ -21338,7 +20762,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0578",
-    "costPrice": 0,
     "images": [
       "/products/1795734321302-lvd4rj.jpg"
     ],
@@ -21364,7 +20787,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0579",
-    "costPrice": 0,
     "images": [
       "/products/1795734451734-dczj24.jpg"
     ],
@@ -21390,7 +20812,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0580",
-    "costPrice": 0,
     "images": [
       "/products/1795734554086-dudtnz.jpg"
     ],
@@ -21416,7 +20837,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0581",
-    "costPrice": 0,
     "images": [
       "/products/1795734677731-a9825h.jpg"
     ],
@@ -21442,7 +20862,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0582",
-    "costPrice": 0,
     "images": [
       "/products/1795734891874-k8oirz.jpg"
     ],
@@ -21468,7 +20887,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0583",
-    "costPrice": 0,
     "images": [
       "/products/1795735073709-mmf0ff.jpg"
     ],
@@ -21494,7 +20912,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0584",
-    "costPrice": 0,
     "images": [
       "/products/1795735176945-bpfbkm.jpg"
     ],
@@ -21520,7 +20937,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0585",
-    "costPrice": 0,
     "images": [
       "/products/1795735338353-85x719.jpg"
     ],
@@ -21546,7 +20962,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0586",
-    "costPrice": 0,
     "images": [
       "/products/1795735480347-0dy06r.jpg"
     ],
@@ -21572,7 +20987,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0587",
-    "costPrice": 0,
     "images": [
       "/products/1795735698250-yaazuq.jpg"
     ],
@@ -21598,7 +21012,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0588",
-    "costPrice": 0,
     "images": [
       "/products/1795737008784-w4sg9c.jpg"
     ],
@@ -21624,7 +21037,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0589",
-    "costPrice": 0,
     "images": [
       "/products/1795737154709-kpzlyr.jpg"
     ],
@@ -21650,7 +21062,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0590",
-    "costPrice": 0,
     "images": [
       "/products/1795737253647-48ngir.jpg"
     ],
@@ -21676,7 +21087,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0591",
-    "costPrice": 0,
     "images": [
       "/products/1795737475545-yton5s.jpg"
     ],
@@ -21702,7 +21112,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0592",
-    "costPrice": 0,
     "images": [
       "/products/1795738018965-yskusu.jpg"
     ],
@@ -21728,7 +21137,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0593",
-    "costPrice": 0,
     "images": [
       "/products/1795738222125-uql1en.jpg"
     ],
@@ -21754,7 +21162,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0594",
-    "costPrice": 0,
     "images": [
       "/products/1795738689505-k78b76.jpg"
     ],
@@ -21780,7 +21187,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0595",
-    "costPrice": 0,
     "images": [
       "/products/1795738924017-aq4s8d.jpg"
     ],
@@ -21806,7 +21212,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0596",
-    "costPrice": 0,
     "images": [
       "/products/1795739144124-v0zuac.jpg"
     ],
@@ -21832,7 +21237,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0597",
-    "costPrice": 0,
     "images": [
       "/products/1795739495886-6ueohf.jpg"
     ],
@@ -21858,7 +21262,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0598",
-    "costPrice": 0,
     "images": [
       "/products/1795739788162-pnynqi.jpg"
     ],
@@ -21884,7 +21287,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0599",
-    "costPrice": 0,
     "images": [
       "/products/1795739933286-ej2pmf.jpg"
     ],
@@ -21910,7 +21312,6 @@
     "compareAtPrice": 15.5,
     "stock": 120,
     "sku": "TB-0600",
-    "costPrice": 0,
     "images": [
       "/products/1795741104136-r1di03.jpg"
     ],
@@ -21936,7 +21337,6 @@
     "compareAtPrice": 6.5,
     "stock": 120,
     "sku": "TB-0601",
-    "costPrice": 0,
     "images": [
       "/products/1795741310152-1xyf39.jpg"
     ],
@@ -21962,7 +21362,6 @@
     "compareAtPrice": 8.5,
     "stock": 120,
     "sku": "TB-0602",
-    "costPrice": 0,
     "images": [
       "/products/1795741552814-xknib9.jpg"
     ],
@@ -21988,7 +21387,6 @@
     "compareAtPrice": 16.5,
     "stock": 120,
     "sku": "TB-0603",
-    "costPrice": 0,
     "images": [
       "/products/1795741653649-4e6z9t.jpg"
     ],
@@ -22014,7 +21412,6 @@
     "compareAtPrice": 9.5,
     "stock": 120,
     "sku": "TB-0604",
-    "costPrice": 0,
     "images": [
       "/products/1795741772561-nva6oq.jpg"
     ],
@@ -22040,7 +21437,6 @@
     "compareAtPrice": 16.5,
     "stock": 120,
     "sku": "TB-0605",
-    "costPrice": 0,
     "images": [
       "/products/1795741898484-ofzgyi.jpg"
     ],
@@ -22066,7 +21462,6 @@
     "compareAtPrice": 8.5,
     "stock": 120,
     "sku": "TB-0606",
-    "costPrice": 0,
     "images": [
       "/products/1795742170848-hn8922.jpg"
     ],
@@ -22092,7 +21487,6 @@
     "compareAtPrice": 8.5,
     "stock": 120,
     "sku": "TB-0607",
-    "costPrice": 0,
     "images": [
       "/products/1795742375529-nci8iq.jpg"
     ],
@@ -22118,7 +21512,6 @@
     "compareAtPrice": 9.5,
     "stock": 120,
     "sku": "TB-0608",
-    "costPrice": 0,
     "images": [
       "/products/1795742455920-pfjlrf.jpg"
     ],
@@ -22144,7 +21537,6 @@
     "compareAtPrice": 9.5,
     "stock": 120,
     "sku": "TB-0609",
-    "costPrice": 0,
     "images": [
       "/products/1795742569355-3unpk6.jpg"
     ],
@@ -22170,7 +21562,6 @@
     "compareAtPrice": 10.5,
     "stock": 120,
     "sku": "TB-0610",
-    "costPrice": 0,
     "images": [
       "/products/1795742671041-3g26tu.jpg"
     ],
@@ -22196,7 +21587,6 @@
     "compareAtPrice": 8.5,
     "stock": 120,
     "sku": "TB-0611",
-    "costPrice": 0,
     "images": [
       "/products/1795742807647-ggpwt6.jpg"
     ],
@@ -22222,7 +21612,6 @@
     "compareAtPrice": 5.5,
     "stock": 120,
     "sku": "TB-0612",
-    "costPrice": 0,
     "images": [
       "/products/1795742886322-0efk1o.jpg"
     ],
@@ -22248,7 +21637,6 @@
     "compareAtPrice": 8.5,
     "stock": 120,
     "sku": "TB-0613",
-    "costPrice": 0,
     "images": [
       "/products/1795774204925-xpt76h.jpg"
     ],
@@ -22274,7 +21662,6 @@
     "compareAtPrice": 3.5,
     "stock": 120,
     "sku": "TB-0614",
-    "costPrice": 0,
     "images": [
       "/products/1795774504857-7d3ibp.jpg"
     ],
@@ -22300,7 +21687,6 @@
     "compareAtPrice": 18.5,
     "stock": 120,
     "sku": "TB-0615",
-    "costPrice": 0,
     "images": [
       "/products/1795774663657-7mq1q0.jpg"
     ],
@@ -22326,7 +21712,6 @@
     "compareAtPrice": 12.5,
     "stock": 120,
     "sku": "TB-0616",
-    "costPrice": 0,
     "images": [
       "/products/1795774791881-uhhbm0.jpg"
     ],
@@ -22352,7 +21737,6 @@
     "compareAtPrice": 13.5,
     "stock": 120,
     "sku": "TB-0617",
-    "costPrice": 0,
     "images": [
       "/products/1795774945120-54afeg.jpg"
     ],
@@ -22378,7 +21762,6 @@
     "compareAtPrice": 14.5,
     "stock": 120,
     "sku": "TB-0618",
-    "costPrice": 0,
     "images": [
       "/products/1795775191109-q0r678.jpg"
     ],
@@ -22404,7 +21787,6 @@
     "compareAtPrice": 14.5,
     "stock": 120,
     "sku": "TB-0619",
-    "costPrice": 0,
     "images": [
       "/products/1795775313622-hjrh1m.jpg"
     ],
@@ -22430,7 +21812,6 @@
     "compareAtPrice": 8.5,
     "stock": 120,
     "sku": "TB-0620",
-    "costPrice": 0,
     "images": [
       "/products/1795775482097-kbk20x.jpg"
     ],
@@ -22456,7 +21837,6 @@
     "compareAtPrice": 16.5,
     "stock": 120,
     "sku": "TB-0621",
-    "costPrice": 0,
     "images": [
       "/products/1795775881838-qlus16.jpg"
     ],
@@ -22482,7 +21862,6 @@
     "compareAtPrice": 8.5,
     "stock": 120,
     "sku": "TB-0622",
-    "costPrice": 0,
     "images": [
       "/products/1795775970761-l3ak8y.jpg"
     ],
@@ -22508,7 +21887,6 @@
     "compareAtPrice": 6.5,
     "stock": 120,
     "sku": "TB-0623",
-    "costPrice": 0,
     "images": [
       "/products/1795776077981-7vnxdy.jpg"
     ],
@@ -22534,7 +21912,6 @@
     "compareAtPrice": 27,
     "stock": 120,
     "sku": "TB-0624",
-    "costPrice": 0,
     "images": [
       "/products/1795776231899-7gt3s2.jpg"
     ],
@@ -22560,7 +21937,6 @@
     "compareAtPrice": 6.5,
     "stock": 120,
     "sku": "TB-0625",
-    "costPrice": 0,
     "images": [
       "/products/1795776354947-3ar2xl.jpg"
     ],
@@ -22586,7 +21962,6 @@
     "compareAtPrice": 3.5,
     "stock": 120,
     "sku": "TB-0626",
-    "costPrice": 0,
     "images": [
       "/products/1795776533842-86iy80.jpg"
     ],
@@ -22612,7 +21987,6 @@
     "compareAtPrice": 3.5,
     "stock": 120,
     "sku": "TB-0627",
-    "costPrice": 0,
     "images": [
       "/products/1795776648667-zzulwo.jpg"
     ],
@@ -22638,7 +22012,6 @@
     "compareAtPrice": 3.5,
     "stock": 120,
     "sku": "TB-0628",
-    "costPrice": 0,
     "images": [
       "/products/1795776797126-fd75m4.jpg"
     ],
@@ -22664,7 +22037,6 @@
     "compareAtPrice": 3.5,
     "stock": 120,
     "sku": "TB-0629",
-    "costPrice": 0,
     "images": [
       "/products/1795776932984-lgmd4z.jpg"
     ],
@@ -22690,7 +22062,6 @@
     "compareAtPrice": 12.5,
     "stock": 120,
     "sku": "TB-0630",
-    "costPrice": 0,
     "images": [
       "/products/1795777077042-52k8b2.jpg"
     ],
@@ -22716,7 +22087,6 @@
     "compareAtPrice": 14.5,
     "stock": 120,
     "sku": "TB-0631",
-    "costPrice": 0,
     "images": [
       "/products/1795777147237-4y981t.jpg"
     ],
@@ -22742,7 +22112,6 @@
     "compareAtPrice": 14.5,
     "stock": 120,
     "sku": "TB-0632",
-    "costPrice": 0,
     "images": [
       "/products/1795777394019-7t3744.jpg"
     ],
@@ -22768,7 +22137,6 @@
     "compareAtPrice": 3.5,
     "stock": 120,
     "sku": "TB-0633",
-    "costPrice": 0,
     "images": [
       "/products/1795777505314-a6iwqr.jpg"
     ],
@@ -22794,7 +22162,6 @@
     "compareAtPrice": 5.5,
     "stock": 120,
     "sku": "TB-0634",
-    "costPrice": 0,
     "images": [
       "/products/1795777788227-6zbq00.jpg"
     ],
@@ -22820,7 +22187,6 @@
     "compareAtPrice": 7.5,
     "stock": 120,
     "sku": "TB-0635",
-    "costPrice": 0,
     "images": [
       "/products/1795777894239-lupcni.jpg"
     ],
@@ -22846,7 +22212,6 @@
     "compareAtPrice": 7.5,
     "stock": 120,
     "sku": "TB-0636",
-    "costPrice": 0,
     "images": [
       "/products/1795778000260-1dcasf.jpg"
     ],
@@ -22872,7 +22237,6 @@
     "compareAtPrice": 15,
     "stock": 120,
     "sku": "TB-0637",
-    "costPrice": 0,
     "images": [
       "/products/1795778229212-w1x0yj.jpg"
     ],
@@ -22898,7 +22262,6 @@
     "compareAtPrice": 60,
     "stock": 0,
     "sku": "TB-0638",
-    "costPrice": 0,
     "images": [
       "/products/1795778949872-zfeil7.jpg"
     ],
@@ -22924,7 +22287,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0639",
-    "costPrice": 0,
     "images": [
       "/products/1795779429425-bcoma3.jpg",
       "/products/1795779431180-xut091.jpg",
@@ -22952,7 +22314,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0640",
-    "costPrice": 0,
     "images": [
       "/products/1795779735909-ha65h7.jpg"
     ],
@@ -22978,7 +22339,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0641",
-    "costPrice": 0,
     "images": [
       "/products/1795779888866-dki7kl.jpg"
     ],
@@ -23004,7 +22364,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0642",
-    "costPrice": 0,
     "images": [
       "/products/1795792579966-9v6wnh.jpg"
     ],
@@ -23028,7 +22387,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0643",
-    "costPrice": 0,
     "images": [
       "/products/1795793091792-j3m2pd.jpg"
     ],
@@ -23052,7 +22410,6 @@
     "compareAtPrice": null,
     "stock": 0,
     "sku": "TB-0644",
-    "costPrice": 0,
     "images": [
       "/products/1795793295763-2p55eg.jpg"
     ],
@@ -23076,7 +22433,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0645",
-    "costPrice": 0,
     "images": [
       "/products/1795793371277-z5tyb6.jpg"
     ],
@@ -23100,7 +22456,6 @@
     "compareAtPrice": null,
     "stock": 0,
     "sku": "TB-0646",
-    "costPrice": 0,
     "images": [
       "/products/1795793673965-e58r59.jpg"
     ],
@@ -23124,7 +22479,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0648",
-    "costPrice": 0,
     "images": [
       "/products/1795795354596-jpolm5.jpg"
     ],
@@ -23148,7 +22502,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0649",
-    "costPrice": 0,
     "images": [
       "/products/1795796328263-52wqyf.jpg"
     ],
@@ -23172,7 +22525,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0650",
-    "costPrice": 0,
     "images": [
       "/products/1795796413328-sqve68.jpg"
     ],
@@ -23196,7 +22548,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0651",
-    "costPrice": 0,
     "images": [
       "/products/1795796503604-srypdx.jpg"
     ],
@@ -23220,7 +22571,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0652",
-    "costPrice": 0,
     "images": [
       "/products/1795796605767-1id2rl.jpg"
     ],
@@ -23244,7 +22594,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0653",
-    "costPrice": 0,
     "images": [
       "/products/1795798056983-018el9.jpg"
     ],
@@ -23268,7 +22617,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0654",
-    "costPrice": 0,
     "images": [
       "/products/1795798510099-1snvnq.jpg"
     ],
@@ -23292,7 +22640,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0655",
-    "costPrice": 0,
     "images": [
       "/products/1795798626640-d9498v.jpg"
     ],
@@ -23316,7 +22663,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0656",
-    "costPrice": 0,
     "images": [
       "/products/1795798795805-w2f7nv.jpg"
     ],
@@ -23340,7 +22686,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0657",
-    "costPrice": 0,
     "images": [
       "/products/1795798871583-wahiuj.jpg"
     ],
@@ -23364,7 +22709,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0658",
-    "costPrice": 0,
     "images": [
       "/products/1795799088458-y7ib62.jpg"
     ],
@@ -23388,7 +22732,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0659",
-    "costPrice": 0,
     "images": [
       "/products/1795799324706-qhqq2y.jpg"
     ],
@@ -23412,7 +22755,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0660",
-    "costPrice": 0,
     "images": [
       "/products/1795799457505-s7hfvu.jpg"
     ],
@@ -23436,7 +22778,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0661",
-    "costPrice": 0,
     "images": [
       "/products/1795799568727-lol6he.jpg"
     ],
@@ -23460,7 +22801,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0662",
-    "costPrice": 0,
     "images": [
       "/products/1795800830875-r2r2ox.jpg"
     ],
@@ -23484,7 +22824,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0663",
-    "costPrice": 0,
     "images": [
       "/products/1795800942142-3c0x7p.jpg"
     ],
@@ -23508,7 +22847,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0664",
-    "costPrice": 0,
     "images": [
       "/products/1795801954285-kmnq1l.jpg"
     ],
@@ -23532,7 +22870,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0665",
-    "costPrice": 0,
     "images": [
       "/products/1795802195627-dkuxon.jpg"
     ],
@@ -23556,7 +22893,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0666",
-    "costPrice": 0,
     "images": [
       "/products/1795802503538-597nay.jpg"
     ],
@@ -23580,7 +22916,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0667",
-    "costPrice": 0,
     "images": [
       "/products/1795802668559-x1cvwc.jpg"
     ],
@@ -23604,7 +22939,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0668",
-    "costPrice": 0,
     "images": [
       "/products/1795802781868-roaqcn.jpg"
     ],
@@ -23628,7 +22962,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0669",
-    "costPrice": 0,
     "images": [
       "/products/1795802971077-yu9ors.jpg"
     ],
@@ -23652,7 +22985,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0670",
-    "costPrice": 0,
     "images": [
       "/products/1795803048157-he2a2l.jpg"
     ],
@@ -23676,7 +23008,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0671",
-    "costPrice": 0,
     "images": [
       "/products/1795949494925-4bof6p.jpg"
     ],
@@ -23700,7 +23031,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0672",
-    "costPrice": 0,
     "images": [
       "/products/1795949813963-dqijae.jpg"
     ],
@@ -23724,7 +23054,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0673",
-    "costPrice": 0,
     "images": [
       "/products/1795950059879-20eqcd.jpg"
     ],
@@ -23748,7 +23077,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0674",
-    "costPrice": 0,
     "images": [
       "/products/1795950272485-c89slx.jpg"
     ],
@@ -23772,7 +23100,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0675",
-    "costPrice": 0,
     "images": [
       "/products/1795950369099-od60sg.jpg"
     ],
@@ -23796,7 +23123,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0676",
-    "costPrice": 0,
     "images": [
       "/products/1795950487727-i8d5sw.jpg"
     ],
@@ -23820,7 +23146,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0677",
-    "costPrice": 0,
     "images": [
       "/products/1795950583930-ipmkqp.jpg"
     ],
@@ -23844,7 +23169,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0678",
-    "costPrice": 0,
     "images": [
       "/products/1795950858169-fqutix.jpg"
     ],
@@ -23868,7 +23192,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0679",
-    "costPrice": 0,
     "images": [
       "/products/1795951016151-3rbnzc.jpg"
     ],
@@ -23886,7 +23209,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0680",
-    "costPrice": 0,
     "images": [
       "/products/1795951103619-98y14y.jpg"
     ],
@@ -23910,7 +23232,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0681",
-    "costPrice": 0,
     "images": [
       "/products/1795951218390-yxw05z.jpg"
     ],
@@ -23934,7 +23255,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0682",
-    "costPrice": 0,
     "images": [
       "/products/1795951341292-4i7zbc.jpg"
     ],
@@ -23958,7 +23278,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0683",
-    "costPrice": 0,
     "images": [
       "/products/1795951457739-y08fvd.jpg"
     ],
@@ -23982,7 +23301,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0684",
-    "costPrice": 0,
     "images": [
       "/products/1795951546313-rdcmg7.jpg"
     ],
@@ -24006,7 +23324,6 @@
     "compareAtPrice": null,
     "stock": 200,
     "sku": "TB-0685",
-    "costPrice": 0,
     "images": [
       "/products/1795952100563-vjlhiz.jpg"
     ],
@@ -24030,7 +23347,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0686",
-    "costPrice": 0,
     "images": [
       "/products/1795952199246-gxu297.jpg"
     ],
@@ -24053,7 +23369,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0687",
-    "costPrice": 0,
     "images": [
       "/products/1795954563301-klcab1.jpg"
     ],
@@ -24076,7 +23391,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0688",
-    "costPrice": 0,
     "images": [
       "/products/1795955599231-ld4ki4.jpg"
     ],
@@ -24099,7 +23413,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0689",
-    "costPrice": 0,
     "images": [
       "/products/1795952806547-3jhdjm.jpg"
     ],
@@ -24122,7 +23435,6 @@
     "compareAtPrice": null,
     "stock": 200,
     "sku": "TB-0690",
-    "costPrice": 0,
     "images": [
       "/products/1795953074966-5yyl0i.jpg"
     ],
@@ -24145,7 +23457,6 @@
     "compareAtPrice": null,
     "stock": 200,
     "sku": "TB-0691",
-    "costPrice": 0,
     "images": [
       "/products/1795954774104-qmjfxt.jpg"
     ],
@@ -24168,7 +23479,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0692",
-    "costPrice": 0,
     "images": [
       "/products/1795955246664-914el2.jpg"
     ],
@@ -24191,7 +23501,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0693",
-    "costPrice": 0,
     "images": [
       "/products/1795955445174-uqgtcf.jpg"
     ],
@@ -24214,7 +23523,6 @@
     "compareAtPrice": null,
     "stock": 300,
     "sku": "TB-0694",
-    "costPrice": 0,
     "images": [
       "/products/1795955999848-eps9ks.jpg"
     ],
@@ -24237,7 +23545,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0695",
-    "costPrice": 0,
     "images": [
       "/products/1795956187914-fg5sl2.jpg"
     ],
@@ -24260,7 +23567,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0696",
-    "costPrice": 0,
     "images": [
       "/products/1795956507596-fuyzzd.jpg"
     ],
@@ -24283,7 +23589,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0697",
-    "costPrice": 0,
     "images": [
       "/products/1795956642831-vcq4ai.jpg"
     ],
@@ -24306,7 +23611,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0698",
-    "costPrice": 0,
     "images": [
       "/products/1795956791955-sr8ld8.jpg"
     ],
@@ -24329,7 +23633,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0699",
-    "costPrice": 0,
     "images": [
       "/products/1795956948680-z6euwt.jpg"
     ],
@@ -24352,7 +23655,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0700",
-    "costPrice": 0,
     "images": [
       "/products/1795957159177-m089ze.jpg"
     ],
@@ -24375,7 +23677,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0701",
-    "costPrice": 0,
     "images": [
       "/products/1795957308558-72ucow.jpg"
     ],
@@ -24398,7 +23699,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0702",
-    "costPrice": 0,
     "images": [
       "/products/1795957440180-5tkc1o.jpg"
     ],
@@ -24421,7 +23721,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0703",
-    "costPrice": 0,
     "images": [
       "/products/1795957660416-uzgv68.jpg"
     ],
@@ -24444,7 +23743,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0704",
-    "costPrice": 0,
     "images": [
       "/products/1795957779578-z52bkn.jpg"
     ],
@@ -24467,7 +23765,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0705",
-    "costPrice": 0,
     "images": [
       "/products/1795957991756-r5v7hm.jpg"
     ],
@@ -24490,7 +23787,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0706",
-    "costPrice": 0,
     "images": [
       "/products/1795958169920-kjehjr.jpg"
     ],
@@ -24513,7 +23809,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0707",
-    "costPrice": 0,
     "images": [
       "/products/1795958465067-hmdez0.jpg"
     ],
@@ -24536,7 +23831,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0708",
-    "costPrice": 0,
     "images": [
       "/products/1795958615876-z1wa9e.jpg"
     ],
@@ -24559,7 +23853,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0709",
-    "costPrice": 0,
     "images": [
       "/products/1795958740482-wxg7ky.jpg"
     ],
@@ -24582,7 +23875,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0710",
-    "costPrice": 0,
     "images": [
       "/products/1795958891457-z6az98.jpg"
     ],
@@ -24605,7 +23897,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0711",
-    "costPrice": 0,
     "images": [
       "/products/1795959035208-p132bx.jpg"
     ],
@@ -24628,7 +23919,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0712",
-    "costPrice": 0,
     "images": [
       "/products/1795959136177-xft00t.jpg"
     ],
@@ -24651,7 +23941,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0713",
-    "costPrice": 0,
     "images": [
       "/products/1795959285318-brjwxe.jpg"
     ],
@@ -24674,7 +23963,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0714",
-    "costPrice": 0,
     "images": [
       "/products/1795959352126-3jrx2j.jpg"
     ],
@@ -24697,7 +23985,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0715",
-    "costPrice": 0,
     "images": [
       "/products/1795959573420-z6fl88.jpg"
     ],
@@ -24720,7 +24007,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0716",
-    "costPrice": 0,
     "images": [
       "/products/1795959763738-c52egi.jpg"
     ],
@@ -24743,7 +24029,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0717",
-    "costPrice": 0,
     "images": [
       "/products/1795960115387-7mjzar.jpg"
     ],
@@ -24766,7 +24051,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0718",
-    "costPrice": 0,
     "images": [
       "/products/1795960284819-vwdyic.jpg"
     ],
@@ -24789,7 +24073,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0719",
-    "costPrice": 0,
     "images": [
       "/products/1795960385362-qhohai.jpg"
     ],
@@ -24812,7 +24095,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0720",
-    "costPrice": 0,
     "images": [
       "/products/1795960604218-d1227t.jpg"
     ],
@@ -24835,7 +24117,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0721",
-    "costPrice": 0,
     "images": [
       "/products/1795960701701-90sgrq.jpg"
     ],
@@ -24858,7 +24139,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0722",
-    "costPrice": 0,
     "images": [
       "/products/1795961012524-1knbw5.jpg"
     ],
@@ -24881,7 +24161,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0723",
-    "costPrice": 0,
     "images": [
       "/products/1795962707080-7jl7d3.jpg"
     ],
@@ -24904,7 +24183,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0724",
-    "costPrice": 0,
     "images": [
       "/products/1795962863237-9ec42i.jpg"
     ],
@@ -24927,7 +24205,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0725",
-    "costPrice": 0,
     "images": [
       "/products/1795966833017-uax0yw.jpg"
     ],
@@ -24950,7 +24227,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0726",
-    "costPrice": 0,
     "images": [
       "/products/1795967650804-wdf7k7.jpg"
     ],
@@ -24973,7 +24249,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0727",
-    "costPrice": 0,
     "images": [
       "/products/1796033455247-399cn5.jpg"
     ],
@@ -24996,7 +24271,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0728",
-    "costPrice": 0,
     "images": [
       "/products/1796034021686-hcyncc.jpg"
     ],
@@ -25019,7 +24293,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0729",
-    "costPrice": 0,
     "images": [
       "/products/1796034212912-9d5qnp.jpg"
     ],
@@ -25042,7 +24315,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0730",
-    "costPrice": 0,
     "images": [
       "/products/1796034308081-rzeyp7.jpg"
     ],
@@ -25065,7 +24337,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0731",
-    "costPrice": 0,
     "images": [
       "/products/1796034416750-k6xsq4.jpg"
     ],
@@ -25088,7 +24359,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0732",
-    "costPrice": 0,
     "images": [
       "/products/1796034498399-l1deda.jpg"
     ],
@@ -25111,7 +24381,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0733",
-    "costPrice": 0,
     "images": [
       "/products/1796034603999-ktcisn.jpg"
     ],
@@ -25134,7 +24403,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0734",
-    "costPrice": 0,
     "images": [
       "/products/1796035001449-cp4c7l.jpg"
     ],
@@ -25157,7 +24425,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0735",
-    "costPrice": 0,
     "images": [
       "/products/1796035272604-pcbih8.jpg"
     ],
@@ -25180,7 +24447,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0736",
-    "costPrice": 0,
     "images": [
       "/products/1796035397809-g1rncw.jpg"
     ],
@@ -25203,7 +24469,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0737",
-    "costPrice": 0,
     "images": [
       "/products/1796035501417-he1kua.jpg"
     ],
@@ -25226,7 +24491,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0738",
-    "costPrice": 0,
     "images": [
       "/products/1796035600899-u4tt6y.jpg"
     ],
@@ -25249,7 +24513,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0739",
-    "costPrice": 0,
     "images": [
       "/products/1796035856164-09ijd2.jpg"
     ],
@@ -25272,7 +24535,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0740",
-    "costPrice": 0,
     "images": [
       "/products/1796036016859-w76a3c.jpg"
     ],
@@ -25295,7 +24557,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0741",
-    "costPrice": 0,
     "images": [
       "/products/1796036399424-pgz307.jpg"
     ],
@@ -25318,7 +24579,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0742",
-    "costPrice": 0,
     "images": [
       "/products/1796036545484-ithrfx.jpg"
     ],
@@ -25341,7 +24601,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0743",
-    "costPrice": 0,
     "images": [
       "/products/1796036646963-o70npf.jpg"
     ],
@@ -25364,7 +24623,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0744",
-    "costPrice": 0,
     "images": [
       "/products/1796036748784-vi6qa0.jpg"
     ],
@@ -25387,7 +24645,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0745",
-    "costPrice": 0,
     "images": [
       "/products/1796036830127-rhroki.jpg"
     ],
@@ -25410,7 +24667,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0746",
-    "costPrice": 0,
     "images": [
       "/products/1796036974765-rkc2t0.jpg"
     ],
@@ -25433,7 +24689,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0747",
-    "costPrice": 0,
     "images": [
       "/products/1796037136137-xghdfq.jpg"
     ],
@@ -25456,7 +24711,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0748",
-    "costPrice": 0,
     "images": [
       "/products/1796038374223-q2h4qa.jpg"
     ],
@@ -25479,7 +24733,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0749",
-    "costPrice": 0,
     "images": [
       "/products/1796038642747-la52o8.jpg"
     ],
@@ -25502,7 +24755,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0750",
-    "costPrice": 0,
     "images": [
       "/products/1796038707017-gmjy6g.jpg"
     ],
@@ -25525,7 +24777,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0751",
-    "costPrice": 0,
     "images": [
       "/products/1796039007384-si7209.jpg"
     ],
@@ -25548,7 +24799,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0752",
-    "costPrice": 0,
     "images": [
       "/products/1796039154998-rbptce.jpg"
     ],
@@ -25571,7 +24821,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0753",
-    "costPrice": 0,
     "images": [
       "/products/1796039279785-klshri.jpg"
     ],
@@ -25594,7 +24843,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0754",
-    "costPrice": 0,
     "images": [
       "/products/1796039444347-0xlb72.jpg"
     ],
@@ -25617,7 +24865,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0755",
-    "costPrice": 0,
     "images": [
       "/products/1796039634506-5d1m5g.jpg"
     ],
@@ -25640,7 +24887,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0756",
-    "costPrice": 0,
     "images": [
       "/products/1796039792222-qg2bge.jpg"
     ],
@@ -25663,7 +24909,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0757",
-    "costPrice": 0,
     "images": [
       "/products/1796039888727-v7k6cx.jpg"
     ],
@@ -25686,7 +24931,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0758",
-    "costPrice": 0,
     "images": [
       "/products/1796040030773-k2b9lp.jpg"
     ],
@@ -25709,7 +24953,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0759",
-    "costPrice": 0,
     "images": [
       "/products/1796040624596-nqlwbm.jpg"
     ],
@@ -25732,7 +24975,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0760",
-    "costPrice": 0,
     "images": [
       "/products/1796040771996-e05ohe.jpg"
     ],
@@ -25755,7 +24997,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0761",
-    "costPrice": 2,
     "images": [
       "/products/1796757323764-vaemfr.jpg"
     ],
@@ -25773,7 +25014,6 @@
     "compareAtPrice": 39,
     "stock": 120,
     "sku": "TB-0762",
-    "costPrice": 0,
     "images": [
       "/products/1796757392985-wf5wmq.jpg"
     ],
@@ -25791,7 +25031,6 @@
     "compareAtPrice": 39,
     "stock": 120,
     "sku": "TB-0763",
-    "costPrice": 0,
     "images": [
       "/products/1796757608280-zcsdzp.jpg",
       "/products/1796757611138-ofkk1u.jpg"
@@ -25810,7 +25049,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0764",
-    "costPrice": 0,
     "images": [
       "/products/1796757938257-ket5us.jpg"
     ],
@@ -25828,7 +25066,6 @@
     "compareAtPrice": 7.5,
     "stock": 120,
     "sku": "TB-0765",
-    "costPrice": 0,
     "images": [
       "/products/1796758021999-ho18q3.jpg"
     ],
@@ -25846,7 +25083,6 @@
     "compareAtPrice": 4.5,
     "stock": 120,
     "sku": "TB-0766",
-    "costPrice": 0,
     "images": [
       "/products/1796758138739-f6iqym.jpg"
     ],
@@ -25864,7 +25100,6 @@
     "compareAtPrice": 8.5,
     "stock": 120,
     "sku": "TB-0767",
-    "costPrice": 0,
     "images": [
       "/products/1796758286453-92x0dv.jpg",
       "/products/1796758288971-4a2blc.jpg",
@@ -25884,7 +25119,6 @@
     "compareAtPrice": 60,
     "stock": 120,
     "sku": "TB-0768",
-    "costPrice": 0,
     "images": [
       "/products/1796758362919-m0rvmr.jpg",
       "/products/1796758366595-efjitx.jpg",
@@ -25904,7 +25138,6 @@
     "compareAtPrice": 75,
     "stock": 1200,
     "sku": "TB-0769",
-    "costPrice": 0,
     "images": [
       "/products/1796758474675-yfgcqx.jpg",
       "/products/1796758477916-ywd7l8.jpg",
@@ -25931,7 +25164,6 @@
     "compareAtPrice": 72,
     "stock": 120,
     "sku": "TB-0770",
-    "costPrice": 0,
     "images": [
       "/products/1796758611760-909m7s.jpg",
       "/products/1796758614700-ucvtry.jpg"
@@ -25950,7 +25182,6 @@
     "compareAtPrice": 72,
     "stock": 120,
     "sku": "TB-0771",
-    "costPrice": 0,
     "images": [
       "/products/1796758697605-5mit6k.jpg"
     ],
@@ -25968,7 +25199,6 @@
     "compareAtPrice": 60,
     "stock": 120,
     "sku": "TB-0772",
-    "costPrice": 0,
     "images": [
       "/products/1796758780924-nk8tne.jpg"
     ],
@@ -25986,7 +25216,6 @@
     "compareAtPrice": 66,
     "stock": 120,
     "sku": "TB-0773",
-    "costPrice": 0,
     "images": [
       "/products/1796758870444-0c3hus.jpg"
     ],
@@ -26004,7 +25233,6 @@
     "compareAtPrice": 60,
     "stock": 120,
     "sku": "TB-0774",
-    "costPrice": 0,
     "images": [
       "/products/1796758969065-27pbkf.jpg"
     ],
@@ -26022,7 +25250,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0775",
-    "costPrice": 0,
     "images": [
       "/products/1796759035048-ojphe2.jpg"
     ],
@@ -26040,7 +25267,6 @@
     "compareAtPrice": 60,
     "stock": 120,
     "sku": "TB-0776",
-    "costPrice": 0,
     "images": [
       "/products/1796759139648-4pspei.jpg"
     ],
@@ -26058,7 +25284,6 @@
     "compareAtPrice": 60,
     "stock": 120,
     "sku": "TB-0777",
-    "costPrice": 0,
     "images": [
       "/products/1796759231299-1llh2i.jpg"
     ],
@@ -26076,7 +25301,6 @@
     "compareAtPrice": 27,
     "stock": 120,
     "sku": "TB-0778",
-    "costPrice": 0,
     "images": [
       "/products/1796759302744-23l7cm.jpg"
     ],
@@ -26094,7 +25318,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0779",
-    "costPrice": 0,
     "images": [
       "/products/1796759396913-40iqhc.jpg"
     ],
@@ -26112,7 +25335,6 @@
     "compareAtPrice": 60,
     "stock": 120,
     "sku": "TB-0780",
-    "costPrice": 0,
     "images": [
       "/products/1796759461585-5eobkt.jpg"
     ],
@@ -26130,7 +25352,6 @@
     "compareAtPrice": null,
     "stock": 120,
     "sku": "TB-0781",
-    "costPrice": 0,
     "images": [
       "/products/1796844401476-rll0pw.jpg"
     ],
@@ -26148,7 +25369,6 @@
     "compareAtPrice": 72,
     "stock": 120,
     "sku": "TB-0782",
-    "costPrice": 0,
     "images": [
       "/products/1796844475128-8tedh8.jpg",
       "/products/1796844477825-g1wlib.jpg"
@@ -26167,7 +25387,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0783",
-    "costPrice": 0,
     "images": [
       "/products/1796844590598-4hl2l9.jpg",
       "/products/1796844593366-5mtup6.jpg"
@@ -26186,7 +25405,6 @@
     "compareAtPrice": 27,
     "stock": 120,
     "sku": "TB-0784",
-    "costPrice": 0,
     "images": [
       "/products/1796844729421-9sr307.jpg"
     ],
@@ -26204,7 +25422,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0785",
-    "costPrice": 0,
     "images": [
       "/products/1796845006372-b0kaf6.jpg"
     ],
@@ -26222,7 +25439,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0786",
-    "costPrice": 0,
     "images": [
       "/products/1796845062262-j4dwyu.jpg"
     ],
@@ -26240,7 +25456,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0787",
-    "costPrice": 0,
     "images": [
       "/products/1797003088866-0cq400.jpg",
       "/products/1797003092165-jajump.jpg"
@@ -26259,7 +25474,6 @@
     "compareAtPrice": 48,
     "stock": 120,
     "sku": "TB-0788",
-    "costPrice": 0,
     "images": [
       "/products/1797182100253-6c0zdw.jpg"
     ],
@@ -26277,7 +25491,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0789",
-    "costPrice": 0,
     "images": [
       "/products/1797266698617-vkhpck.jpg"
     ],
@@ -26295,7 +25508,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0790",
-    "costPrice": 0,
     "images": [
       "/products/1797266939798-nz9cj6.jpg"
     ],
@@ -26313,7 +25525,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0791",
-    "costPrice": 0,
     "images": [
       "/products/1797267289800-sdud1x.jpg"
     ],
@@ -26331,7 +25542,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0792",
-    "costPrice": 0,
     "images": [
       "/products/1797267345434-wlweqc.jpg"
     ],
@@ -26349,7 +25559,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0793",
-    "costPrice": 0,
     "images": [
       "/products/1797267408861-bkmsy0.jpg"
     ],
@@ -26367,7 +25576,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0794",
-    "costPrice": 0,
     "images": [
       "/products/1797267478012-e77f1y.jpg"
     ],
@@ -26385,7 +25593,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0795",
-    "costPrice": 0,
     "images": [
       "/products/1797267561514-aayt3r.jpg"
     ],
@@ -26403,7 +25610,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0796",
-    "costPrice": 0,
     "images": [
       "/products/1797267672553-kamill.jpg",
       "/products/1797267677191-j7774w.jpg"
@@ -26422,7 +25628,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0797",
-    "costPrice": 0,
     "images": [
       "/products/1797267776357-mdug2y.jpg"
     ],
@@ -26440,7 +25645,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0798",
-    "costPrice": 0,
     "images": [
       "/products/1797267875056-zomsdf.jpg"
     ],
@@ -26458,7 +25662,6 @@
     "description": "Articulated 3D-printed lizard figures with a segmented tail, jointed legs and a metal split ring on a clasp. Shown in gradient colours, including teal into purple, pink into orange, and mixed rainbow.",
     "category": "novelty-keyrings",
     "price": 3.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -26497,7 +25700,6 @@
     "description": "Long-armed plush monkeys that hang by their hands. Soft pile with a stitched smile, in red, blue, orange, pink, purple and lime green.",
     "category": "plush-soft-toys",
     "price": 6.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -26536,7 +25738,6 @@
     "description": "A blister-packed folding toy gun with a wood-finish grip, yellow soft pellets and a small target card. The card is marked 14+. Grips shown in orange, green, tan and blue.",
     "category": "outdoor-sports",
     "price": 4.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -26576,7 +25777,6 @@
     "description": "A round press-and-spin fidget ball with colourful printed panels and a button on top. Each ball sits in a clear box. The display carton is marked 6+ and 24 pieces. Assorted colourways include green and purple, red and blue, and yellow and red.",
     "category": "fidget-spinners",
     "price": 3.5,
-    "costPrice": 1,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -26615,7 +25815,6 @@
     "description": "Segmented fidget balls with a round button on top. The photo shows five colourways: orange, mint into blue, pink, rainbow and peach.",
     "category": "fidget-spinners",
     "price": 3.5,
-    "costPrice": 1,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -26651,7 +25850,6 @@
     "description": "A remote-control formula race car in a window box, with a black pistol-grip controller. The pack is marked 6+ and 1:14. The car is white with blue and black, and the pack shows a light on the car.",
     "category": "cars-vehicles",
     "price": 12.5,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -26689,7 +25887,6 @@
     "description": "Plush Stranger Things character keyrings with a metal split ring, shown with a printed box. The figures include a blonde character in a blue jacket, a character in a cap and green trousers, and a red star-shaped figure. The display carton in the photo is marked 8 pcs.",
     "category": "novelty-keyrings",
     "price": 2.25,
-    "costPrice": 2.5,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -26729,7 +25926,6 @@
     "description": "A set of three football mascot figures on black stands: a spotted jaguar in a green kit, a moose in red, and an eagle in blue.",
     "category": "action-figures",
     "price": 6.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -26766,7 +25962,6 @@
     "description": "Outline wands with a white frame, a clear centre and a black handle with a button. Shapes shown are a unicorn, a heart, a circle and a Mickey Mouse head. One unicorn still has a remove-film sticker on the centre.",
     "category": "light-up-toys",
     "price": 6.99,
-    "costPrice": 0,
     "compareAtPrice": null,
     "stock": 120,
     "images": [
@@ -26805,7 +26000,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0808",
-    "costPrice": 0,
     "images": [
       "/products/1797447912743-prnu29.jpg",
       "/products/1797447915361-ijl4r5.jpg"
@@ -26824,7 +26018,6 @@
     "compareAtPrice": 42,
     "stock": 120,
     "sku": "TB-0809",
-    "costPrice": 0,
     "images": [
       "/products/1797448153123-iypoed.jpg"
     ],
@@ -26842,7 +26035,6 @@
     "compareAtPrice": 30,
     "stock": 120,
     "sku": "TB-0810",
-    "costPrice": 36,
     "images": [
       "/products/1798047204100-2xgfk1.jpg"
     ],
@@ -26860,7 +26052,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0811",
-    "costPrice": 0,
     "images": [
       "/products/1798047488751-jr8wk6.jpg",
       "/products/1798047491714-09hzxq.jpg"
@@ -26879,7 +26070,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0812",
-    "costPrice": 0,
     "images": [
       "/products/1798049081982-dq5jnw.jpg",
       "/products/1798049084736-0nbcrw.jpg"
@@ -26898,7 +26088,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0813",
-    "costPrice": 0,
     "images": [
       "/products/1798049702228-fly1u3.jpg"
     ],
@@ -26916,7 +26105,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0814",
-    "costPrice": 0,
     "images": [
       "/products/1798049771697-ht6ssp.jpg",
       "/products/1798049775218-uogibi.jpg"
@@ -26935,7 +26123,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0815",
-    "costPrice": 0,
     "images": [
       "/products/1798050529037-sbqxci.jpg",
       "/products/1798050531799-uicbdd.jpg"
@@ -26954,7 +26141,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0816",
-    "costPrice": 0,
     "images": [
       "/products/1798050688135-w1gd9d.jpg"
     ],
@@ -26972,7 +26158,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0817",
-    "costPrice": 0,
     "images": [
       "/products/1798051353428-mszaw1.jpg"
     ],
@@ -26990,7 +26175,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0818",
-    "costPrice": 0,
     "images": [
       "/products/1798051682472-09kf8q.jpg"
     ],
@@ -27008,7 +26192,6 @@
     "compareAtPrice": 36,
     "stock": 120,
     "sku": "TB-0819",
-    "costPrice": 0,
     "images": [
       "/products/1798051892417-rg4aef.jpg"
     ],
