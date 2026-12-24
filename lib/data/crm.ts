@@ -1,13 +1,15 @@
 /**
  * Shop CRM bridge.
  * data/crm/products.json + data/crm/categories.json are written by the Shop CRM admin
- * (via the GitHub Contents API). When they exist and are non-empty they are the single
- * source of truth for the shop; otherwise the legacy TypeScript catalogue is used.
+ * (via the GitHub Contents API). The site imports data/crm/products.public.json, a
+ * build-time copy with internal theme labels removed. When the CRM files exist and
+ * are non-empty they are the single source of truth for the shop; otherwise the
+ * legacy TypeScript catalogue is used.
  * To roll back: delete data/crm/*.json (or set them to []).
  */
 import type { AgeRange, Category, Product } from "@/lib/types";
 import { cleanCopy, cleanFeature } from "@/lib/clean-copy";
-import crmProductsJson from "@/data/crm/products.json";
+import crmProductsJson from "@/data/crm/products.public.json";
 import crmCategoriesJson from "@/data/crm/categories.json";
 
 type CrmProduct = Partial<Product> & {
@@ -18,6 +20,14 @@ type CrmProduct = Partial<Product> & {
 type CrmCategory = Partial<Category> & { slug: string; name: string };
 
 const AGES: AgeRange[] = ["0-2 years", "3-5 years", "6-8 years", "9-12 years", "13+ years"];
+const INTERNAL_THEMES = new Set(["telegram stock", "whatsapp new stock"]);
+
+/** Internal sourcing labels stay in the CRM file and are not shipped to the browser. */
+function publicTheme(theme?: string, tag?: string) {
+  const value = (theme || tag || "").trim();
+  if (!value || INTERNAL_THEMES.has(value.toLowerCase())) return "";
+  return value;
+}
 const isMoqLine = (f: string) => /^(minimum order|min order|box of\s*\d+)/i.test(f.trim());
 const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
@@ -36,7 +46,7 @@ export function crmToProduct(p: CrmProduct): Product {
     compareAtPrice: p.compareAtPrice ? Number(p.compareAtPrice) : undefined,
     ageRange: AGES.includes(p.ageRange as AgeRange) ? (p.ageRange as AgeRange) : "6-8 years",
     brand: p.brand || p.tags?.[0] || "Toy Bloom",
-    theme: p.theme || p.tags?.[1] || "",
+    theme: publicTheme(p.theme, p.tags?.[1]),
     categorySlug: p.category || p.categorySlug || "",
     images: p.images?.length ? p.images : ["/icon.png"],
     shortDescription,

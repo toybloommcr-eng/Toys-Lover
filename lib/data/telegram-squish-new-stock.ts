@@ -8,7 +8,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 42.00,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "sugar-squishies",
     images: [
       "/images/products/tg-new-coconut-oil-kitty-42.jpg"
@@ -34,7 +34,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 42.00,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "sugar-squishies",
     images: [
       "/images/products/tg-new-coconut-oil-pikachu-42.jpg"
@@ -60,7 +60,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 42.00,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "sugar-squishies",
     images: [
       "/images/products/tg-new-coconut-oil-stitch-42.jpg"
@@ -86,7 +86,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 30.00,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "dumpling-squishies",
     images: [
       "/images/products/tg-new-encounter-dumplings.jpg",
@@ -115,7 +115,7 @@ export const telegramSquishNewStock: Product[] = [
     priceTBC: true,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "christmas-squishies",
     images: [
       "/images/products/tg-new-christmas-reindeer-bun.jpg",
@@ -141,7 +141,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 30.00,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "dumpling-squishies",
     images: [
       "/images/products/tg-new-steam-bunz-dumpling-30.jpg",
@@ -169,7 +169,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 30.00,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "dumpling-squishies",
     images: [
       "/images/products/tg-new-bun-squishy-rainbow-30.jpg",
@@ -196,7 +196,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 36.00,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "dumpling-squishies",
     images: [
       "/images/products/tg-new-dumpling-small-36.jpg",
@@ -223,7 +223,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 30.00,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "dumpling-squishies",
     images: [
       "/images/products/tg-new-dumpling-medium-30.jpg"
@@ -249,7 +249,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 9.00,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "dumpling-squishies",
     images: [
       "/images/products/tg-new-dumpling-big-9.jpg",
@@ -278,7 +278,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 1.50,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "small-squishies",
     images: [
       "/images/products/tg-new-fruit-squishy-150.jpg",
@@ -307,7 +307,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 24.00,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "needoh-squishies",
     images: [
       "/images/products/tg-new-needoh-nice-sicle-24.jpg",
@@ -336,7 +336,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 24.00,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "needoh-squishies",
     images: [
       "/images/products/tg-new-needoh-dream-drop-24.jpg",
@@ -365,7 +365,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 24.00,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "needoh-squishies",
     images: [
       "/images/products/tg-new-needoh-assortment-24.jpg",
@@ -394,7 +394,7 @@ export const telegramSquishNewStock: Product[] = [
     price: 24.00,
     ageRange: "3-5 years",
     brand: "Toy Bloom Wholesale",
-    theme: "Telegram stock",
+    theme: "",
     categorySlug: "sugar-squishies",
     images: [
       "/images/products/tg-new-fun-food-squeeze-24.jpg",

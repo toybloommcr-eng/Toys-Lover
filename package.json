@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/optimize-images.mjs",
+    "prebuild": "node scripts/sanitize-catalog.mjs && node scripts/optimize-images.mjs",
     "build": "next build && node scripts/compress-export-images.mjs && node scripts/prune-export-originals.mjs && node scripts/fix-export-preloads.mjs",
     "start": "next start",
     "lint": "next lint"
