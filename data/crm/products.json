@@ -326,8 +326,8 @@
     "id": "world-cup-mini-figures",
     "slug": "world-cup-mini-figures",
     "sku": "TB-0010",
-    "title": "World Cup Mini Figures",
-    "description": "Football World Cup board packed with kit-coloured mini players.",
+    "title": "Football Mini Figures Board",
+    "description": "Football board packed with kit-coloured mini players.",
     "category": "action-figures",
     "price": 6.99,
     "compareAtPrice": null,
@@ -344,7 +344,7 @@
     "ageRange": "6-8 years",
     "brand": "Forge & Fun",
     "theme": "Sport",
-    "shortDescription": "Football World Cup board packed with kit-coloured mini players.",
+    "shortDescription": "Football board packed with kit-coloured mini players.",
     "features": [
       "Min order: 1 pcs",
       "Football kits",
@@ -2859,7 +2859,7 @@
     "id": "ra-102-4key-pvc-push-pop",
     "slug": "ra-102-4key-pvc-push-pop",
     "sku": "TB-0080",
-    "title": "Light-Up Tetris Mechanical Keycap Fidget Keychain",
+    "title": "Light-Up Mechanical Keycap Fidget Keychain",
     "description": "4-Key PVC Push-Pop Game — slow-rise sensory fidget sold as a single piece (carton pack 400 pcs). SKU RA-102.",
     "category": "light-up-toys",
     "price": 36,
@@ -2879,7 +2879,7 @@
     "ageRange": "6-8 years",
     "brand": "Toy Bloom Import",
     "theme": "Fidget",
-    "shortDescription": "Light-Up Tetris Mechanical Keycap Fidget Keychain",
+    "shortDescription": "Light-Up Mechanical Keycap Fidget Keychain",
     "features": [
       "Min order: 400 pcs",
       "Sold as 1 piece",
@@ -4978,7 +4978,7 @@
       "Toy Bloom Wholesale",
       "Stitch"
     ],
-    "active": true,
+    "active": false,
     "updatedAt": "2026-11-22T11:33:33.207Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
@@ -5648,7 +5648,7 @@
       "Toy Bloom Wholesale",
       "Bags"
     ],
-    "active": true,
+    "active": false,
     "updatedAt": "2026-11-22T11:29:31.183Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
@@ -7124,7 +7124,7 @@
       "Toy Bloom Wholesale",
       "Stitch"
     ],
-    "active": true,
+    "active": false,
     "updatedAt": "2026-11-22T13:09:31.275Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
@@ -8728,8 +8728,8 @@
     "id": "tg-crocs-charms-pack-of-6-1822",
     "slug": "tg-crocs-charms-pack-of-6-1822",
     "sku": "TB-0237",
-    "title": "Crocs Charms Pack of 6",
-    "description": "New Crocs charms available. For a pack of 6.",
+    "title": "Shoe Charms Pack of 6",
+    "description": "New shoe charms available. For a pack of 6.",
     "category": "novelty-keyrings",
     "price": 6,
     "compareAtPrice": null,
@@ -8753,7 +8753,7 @@
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Keyrings",
-    "shortDescription": "New Crocs charms available. For a pack of 6.",
+    "shortDescription": "New shoe charms available. For a pack of 6.",
     "features": [
       "Min order: 1 pc",
       "£1.00 each",
@@ -8770,8 +8770,8 @@
     "id": "tg-bigger-crocs-charms-pack-1828",
     "slug": "tg-bigger-crocs-charms-pack-1828",
     "sku": "TB-0238",
-    "title": "Bigger Crocs Charms (pack)",
-    "description": "New bigger Crocs charms available. With good price. For a pack.",
+    "title": "Bigger Shoe Charms (pack)",
+    "description": "New bigger shoe charms available. With good price. For a pack.",
     "category": "novelty-keyrings",
     "price": 18,
     "compareAtPrice": null,
@@ -8790,7 +8790,7 @@
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Keyrings",
-    "shortDescription": "New bigger Crocs charms available. With good price. For a pack.",
+    "shortDescription": "New bigger shoe charms available. With good price. For a pack.",
     "features": [
       "Min order: 1 pcs",
       "£1.50 each",
@@ -9346,8 +9346,8 @@
     "id": "tg-croc-bags-2045",
     "slug": "tg-croc-bags-2045",
     "sku": "TB-0253",
-    "title": "Croc Bags",
-    "description": "New croc bags available now.",
+    "title": "Mini Charm Bags",
+    "description": "New mini charm bags available now.",
     "category": "bags-accessories",
     "price": 18,
     "compareAtPrice": null,
@@ -9367,7 +9367,7 @@
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Bags",
-    "shortDescription": "New croc bags available now.",
+    "shortDescription": "New mini charm bags available now.",
     "features": [
       "Min order: 1 pc",
       "£2.50 each"
@@ -12696,8 +12696,8 @@
     "id": "tg-brain-rot-stranger-things-trading-cards-3209",
     "slug": "tg-brain-rot-stranger-things-trading-cards-3209",
     "sku": "TB-0340",
-    "title": "Brain Rot & Stranger Things Trading Cards",
-    "description": "Brain rot and stranger things. Cards. Box of 36 pack. In each pack 8 cards.",
+    "title": "Brain Rot Trading Cards",
+    "description": "Brain rot cards. Box of 36 pack. In each pack 8 cards.",
     "category": "board-games",
     "price": 45,
     "compareAtPrice": null,
@@ -12721,7 +12721,7 @@
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Games",
-    "shortDescription": "Brain rot and stranger things. Cards. Box of 36 pack. In each pack 8 cards.",
+    "shortDescription": "Brain rot cards. Box of 36 pack. In each pack 8 cards.",
     "features": [
       "Min order: 36 pcs (1 box)",
       "£1.25 each",
@@ -12815,8 +12815,8 @@
     "id": "tg-fifa-2026-bubble-trophy-3249",
     "slug": "tg-fifa-2026-bubble-trophy-3249",
     "sku": "TB-0343",
-    "title": "FIFA 2026 Bubble Trophy",
-    "description": "FIFA 2026. BUBBLE TROPHY. LIMITED STOCK. READY FOR COLLECTION AND POST.",
+    "title": "Gold Trophy Football Bubble Blower",
+    "description": "BUBBLE TROPHY. LIMITED STOCK. READY FOR COLLECTION AND POST.",
     "category": "bubble-blowers",
     "price": 5.5,
     "compareAtPrice": null,
@@ -12834,7 +12834,7 @@
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Bubbles",
-    "shortDescription": "FIFA 2026. BUBBLE TROPHY. LIMITED STOCK. READY FOR COLLECTION AND POST.",
+    "shortDescription": "BUBBLE TROPHY. LIMITED STOCK. READY FOR COLLECTION AND POST.",
     "features": [
       "Min order: 12 pcs",
       "£5.00 each"
@@ -13521,8 +13521,8 @@
     "id": "tg-starbucks-cups-3582",
     "slug": "tg-starbucks-cups-3582",
     "sku": "TB-0362",
-    "title": "Starbucks Cups squishy",
-    "description": "Starbucks cups available now a box of 12 ( each ).",
+    "title": "Coffee Cup Squishy",
+    "description": "Coffee cups available now a box of 12 ( each ).",
     "category": "home-gifts",
     "price": 2,
     "compareAtPrice": null,
@@ -13539,7 +13539,7 @@
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Home",
-    "shortDescription": "Starbucks cups available now a box of 12 ( each ).",
+    "shortDescription": "Coffee cups available now a box of 12 ( each ).",
     "features": [
       "Min order: 12 pcs (1 box)",
       "£4.50 each",
@@ -13556,8 +13556,8 @@
     "id": "tg-starbucks-bottle-3583",
     "slug": "tg-starbucks-bottle-3583",
     "sku": "TB-0363",
-    "title": "Starbucks Bottle squishy",
-    "description": "New Starbucks bottle available now a box of 12 ( each ).",
+    "title": "Coffee Cup Squishy – Bottle Style",
+    "description": "New coffee bottle available now a box of 12 ( each ).",
     "category": "home-gifts",
     "price": 36,
     "compareAtPrice": null,
@@ -13574,7 +13574,7 @@
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Home",
-    "shortDescription": "New Starbucks bottle available now a box of 12 ( each ).",
+    "shortDescription": "New coffee bottle available now a box of 12 ( each ).",
     "features": [
       "Min order: 12 pcs (1 box)",
       "£5.50 each",
@@ -14522,7 +14522,7 @@
     "id": "sq-crocs-squishy",
     "slug": "sq-crocs-squishy",
     "sku": "TB-0390",
-    "title": "Crocs Shoe Squishy",
+    "title": "Mini Clog Shoe Squishy – Assorted Colours",
     "description": "Mini clog-shoe squishies in assorted colours. Not a food item. Ages 3+.",
     "category": "character-squishies",
     "price": 36,
@@ -14636,7 +14636,7 @@
       "Toy Bloom Wholesale",
       "Telegram stock"
     ],
-    "active": true,
+    "active": false,
     "updatedAt": "2026-12-08T19:06:29.854Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
@@ -14835,8 +14835,8 @@
     "id": "sq-vaseline-cheese",
     "slug": "sq-vaseline-cheese",
     "sku": "TB-0400",
-    "title": "Giant 10cm Squeeze Cheese Squishy – Vaseline Slow Rise Cheese Cube",
-    "description": "Vaseline-style giant cheese cube squishy. Not a food item. Ages 3+.",
+    "title": "Giant 10cm Squeeze Cheese Squishy – Slow Rise Cheese Cube",
+    "description": "Gel-style giant cheese cube squishy. Not a food item. Ages 3+.",
     "category": "vaseline-squishies",
     "price": 30,
     "compareAtPrice": null,
@@ -14855,7 +14855,7 @@
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Telegram stock",
-    "shortDescription": "Vaseline-style giant cheese cube squishy.",
+    "shortDescription": "Gel-style giant cheese cube squishy.",
     "features": [
       "Box of 12"
     ],
@@ -14886,7 +14886,7 @@
       "Toy Bloom Wholesale",
       "Telegram stock"
     ],
-    "active": true,
+    "active": false,
     "updatedAt": "2026-11-22T12:49:00.343Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
@@ -15006,7 +15006,7 @@
       "Toy Bloom Wholesale",
       "Telegram stock"
     ],
-    "active": true,
+    "active": false,
     "updatedAt": "2026-11-22T12:48:36.020Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
@@ -15332,7 +15332,7 @@
       "Toy Bloom Wholesale",
       "Telegram stock"
     ],
-    "active": true,
+    "active": false,
     "updatedAt": "2026-11-22T12:46:42.600Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
@@ -15365,7 +15365,7 @@
       "Toy Bloom Wholesale",
       "Telegram stock"
     ],
-    "active": true,
+    "active": false,
     "updatedAt": "2026-11-22T12:28:24.269Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
@@ -15398,7 +15398,7 @@
       "Toy Bloom Wholesale",
       "Telegram stock"
     ],
-    "active": true,
+    "active": false,
     "updatedAt": "2026-11-22T12:28:17.553Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
@@ -15431,7 +15431,7 @@
       "Toy Bloom Wholesale",
       "Telegram stock"
     ],
-    "active": true,
+    "active": false,
     "updatedAt": "2026-11-22T16:47:41.403Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
@@ -15464,7 +15464,7 @@
       "Toy Bloom Wholesale",
       "Telegram stock"
     ],
-    "active": true,
+    "active": false,
     "updatedAt": "2026-11-22T12:27:59.820Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
@@ -15518,8 +15518,8 @@
     "id": "sq-ocean-shell-vaseline",
     "slug": "sq-ocean-shell-vaseline",
     "sku": "TB-0419",
-    "title": "Ocean Shell Squishy – Vaseline-Filled Stretch & Squeeze",
-    "description": "Ocean Shell squishies filled with vaseline-style gel. Not a food item. Ages 3+.",
+    "title": "Ocean Shell Squishy – Gel-Filled Stretch & Squeeze",
+    "description": "Ocean Shell squishies filled with gel. Not a food item. Ages 3+.",
     "category": "vaseline-squishies",
     "price": 36,
     "compareAtPrice": null,
@@ -15537,7 +15537,7 @@
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "Telegram stock",
-    "shortDescription": "Ocean Shell squishies filled with vaseline-style gel.",
+    "shortDescription": "Ocean Shell squishies filled with gel.",
     "features": [
       "Box of 12"
     ],
@@ -16179,7 +16179,7 @@
       "Toy Bloom Wholesale",
       "Telegram stock"
     ],
-    "active": true,
+    "active": false,
     "updatedAt": "2026-11-22T16:57:33.447Z",
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
@@ -16821,7 +16821,7 @@
     "ageRange": "3-5 years",
     "brand": "Toy Bloom Wholesale",
     "theme": "WhatsApp new stock",
-    "shortDescription": "Egg-Style Fidget Spinner & Tetris Block Keyring Assortment",
+    "shortDescription": "Egg-Style Fidget Spinner & Block Keyring Assortment",
     "features": [
       "Min order: 1 pcs",
       "Price on request"
@@ -16988,8 +16988,8 @@
     "updatedAt": "2026-11-23T10:14:10.563Z"
   },
   {
-    "title": "Vaseline pear squishy",
-    "description": "**Product Title: Vaseline Petroleum Jelly Pear Squishy – 12 Pieces 🍐**\n\n**Description:**\n\nAdd some cuteness to your squishy collection with these adorable Vaseline-inspired pear squishies! 🍐💗\n\nThese super cute, soft and squeezable squishies are perfect for squishy lovers, collectors and anyone who loves fun sensory toys.\n\n**Product Details:**\n- Quantity: 12 pieces per box\n- Design: Vaseline-inspired pear shape\n- Cute and fun design\n- Soft and squeezable\n- Perfect for collecting, gifting and stress relief\n\n🎁 A lovely gift for squishy lovers!\n\n**Please note:** These are novelty squishy toys, not actual Vaseline skincare products.",
+    "title": "Pear Squishy – Soft Sensory Fidget Toy",
+    "description": "**Product Title: Pear Squishy – 12 Pieces 🍐**\n\n**Description:**\n\nAdd some cuteness to your squishy collection with these adorable pear squishies! 🍐💗\n\nThese super cute, soft and squeezable squishies are perfect for squishy lovers, collectors and anyone who loves fun sensory toys.\n\n**Product Details:**\n- Quantity: 12 pieces per box\n- Design: pear shape\n- Cute and fun design\n- Soft and squeezable\n- Perfect for collecting, gifting and stress relief\n\n🎁 A lovely gift for squishy lovers!\n\n**Please note:** These are novelty squishy toys, not skincare products.",
     "category": "squishies",
     "price": 36,
     "compareAtPrice": null,
@@ -17000,7 +17000,7 @@
       "/products/1795429498024-rw5wwn.jpg"
     ],
     "tags": [
-      "Pear Squishy Vaseline Squishy Cute Squishy Kawaii Squishy"
+      "Pear Squishy Cute Squishy Kawaii Squishy"
     ],
     "active": true,
     "brand": "Unbranded ",
@@ -17165,7 +17165,7 @@
       "stretching and squishing!  A fantastic festive treat for NeeDoh fans",
       "fidget toy lovers and sensory toy collectors.  **Product Details:**  - 24 days of surprises - Features NeeDoh sensory toys - Fun and colourful designs - Satisfying squishy textures - Perfect for fidget lovers and collectors - Great Christmas gift idea  🎁 Make every day a little more squishy and exciting!  **Please note:** Designs and contents may vary. This is a novelty sensory toy calendar.  **Suggested website tags:**  `NeeDoh` `NeeDoh Advent Calendar` `24 Day Advent Calendar` `Squishy Toys` `Sensory Toys` `Fidget Toys` `Christmas Gifts` `Squishy Collection` `Stress Relief Toys` `Christmas Countdown` 🎄"
     ],
-    "active": true,
+    "active": false,
     "brand": "Unbranded",
     "piecesPerBox": 24,
     "moqLabel": "1 pcs",
@@ -17329,7 +17329,7 @@
     "tags": [
       "NeeDoh Funky Frights Halloween Squishy Spooky Toys Sensory Toys Fidget Toys Squishy Collection Halloween Gifts NeeDoh Collection Cute Halloween Toys 🎃"
     ],
-    "active": true,
+    "active": false,
     "brand": "Unbranded",
     "piecesPerBox": 13,
     "ageRange": "3-5 years",
@@ -17750,7 +17750,6 @@
       "Colour Changing Squishy",
       "Crunchy Egg Squishy",
       "Crunchy Cracker",
-      "Vaseline Squishy",
       "Sensory Toy",
       "Fidget Toy",
       "Stress Relief Toy",
@@ -18863,8 +18862,8 @@
     "updatedAt": "2026-11-25T12:51:04.164Z"
   },
   {
-    "title": "Vaseline Pear Squishy – Soft Sensory Fidget Toy",
-    "description": "Vaseline Pear Squishy – Soft Sensory Fidget Toy\n\nEnjoy satisfying squeezes with this Vaseline Pear Squishy! Featuring a transparent pear-shaped design, textured surface and soft, gel-like feel. Perfect for squeezing, fidgeting, sensory fun and relaxation.\n\nWarning: Not edible. Do not eat.",
+    "title": "Transparent Pear Squishy – Soft Sensory Fidget Toy",
+    "description": "Pear Squishy – Soft Sensory Fidget Toy\n\nEnjoy satisfying squeezes with this Pear Squishy! Featuring a transparent pear-shaped design, textured surface and soft, gel-like feel. Perfect for squeezing, fidgeting, sensory fun and relaxation.\n\nWarning: Not edible. Do not eat.",
     "category": "vaseline-squishies",
     "price": 36,
     "compareAtPrice": 42,
@@ -18874,9 +18873,8 @@
       "/products/1795611693156-dmp2fn.jpg"
     ],
     "tags": [
-      "Vaseline pear squishy",
       "pear squishy",
-      "Vaseline squishy",
+      "squishy",
       "fruit squishy",
       "gel squishy",
       "sensory toys",
@@ -18897,8 +18895,8 @@
     "updatedAt": "2026-11-25T13:01:40.478Z"
   },
   {
-    "title": "Vaseline Apple Squishy – Soft Sensory Fidget Toy",
-    "description": "Vaseline Apple Squishy – Soft Sensory Fidget Toy\n\nEnjoy satisfying squeezes with this Fresh Apple Vaseline Squishy! Featuring a realistic apple shape, glossy transparent finish and soft, gel-like texture. Perfect for squeezing, fidgeting, sensory fun and relaxation.\n\nAge: 3+ years\n\nPlease note: Not edible. Do not eat.",
+    "title": "Glossy Apple Squishy – Soft Sensory Fidget Toy",
+    "description": "Apple Squishy – Soft Sensory Fidget Toy\n\nEnjoy satisfying squeezes with this Fresh Apple Squishy! Featuring a realistic apple shape, glossy transparent finish and soft, gel-like texture. Perfect for squeezing, fidgeting, sensory fun and relaxation.\n\nAge: 3+ years\n\nPlease note: Not edible. Do not eat.",
     "category": "vaseline-squishies",
     "price": 30,
     "compareAtPrice": 36,
@@ -18908,10 +18906,9 @@
       "/products/1795611890216-dihrkh.jpg"
     ],
     "tags": [
-      "Vaseline apple squishy",
       "apple squishy",
       "fruit squishy",
-      "Vaseline squishy",
+      "squishy",
       "gel squishy",
       "sensory toys",
       "fidget toys",
@@ -20704,7 +20701,7 @@
     "tags": [
       "Needoh"
     ],
-    "active": true,
+    "active": false,
     "brand": "Unbranded",
     "piecesPerBox": 12,
     "ageRange": "3-5 years",
@@ -25028,7 +25025,7 @@
     "updatedAt": "2026-12-08T19:21:55.473Z"
   },
   {
-    "title": "Croc charm bag",
+    "title": "Mini Charm Bag",
     "description": "",
     "category": "novelty-keyrings",
     "price": 30,
@@ -25143,7 +25140,7 @@
     "updatedAt": "2026-12-08T19:36:10.448Z"
   },
   {
-    "title": "Vaseline light up apple",
+    "title": "Light-Up Apple Squishy",
     "description": "light up Christmas new addition",
     "category": "squishies",
     "price": 54,
@@ -25178,7 +25175,7 @@
     "updatedAt": "2026-12-08T19:39:09.345Z"
   },
   {
-    "title": "New light up banana squishy vaseline",
+    "title": "Light-Up Banana Squishy",
     "description": "Pack of 12",
     "category": "squishies",
     "price": 48,
@@ -25195,7 +25192,7 @@
     "updatedAt": "2026-12-08T19:40:39.134Z"
   },
   {
-    "title": "New Vaseline gummy bear light up",
+    "title": "Light-Up Gummy Bear Squishy",
     "description": "pack of 12",
     "category": "squishies",
     "price": 54,
@@ -25212,7 +25209,7 @@
     "updatedAt": "2026-12-08T19:42:10.585Z"
   },
   {
-    "title": "Vaseline light up bottle",
+    "title": "Light-Up Bottle Squishy",
     "description": "pack of 12",
     "category": "squishies",
     "price": 48,
@@ -25401,7 +25398,7 @@
     "updatedAt": "2026-12-09T19:33:54.269Z"
   },
   {
-    "title": "Vaseline frog",
+    "title": "Frog Squishy",
     "description": "pack of 12",
     "category": "squishies",
     "price": 30,
@@ -25435,7 +25432,7 @@
     "updatedAt": "2026-12-10T16:23:29.619Z"
   },
   {
-    "title": "Vaseline duck",
+    "title": "Duck Squishy",
     "description": "",
     "category": "squishies",
     "price": 36,
@@ -25504,7 +25501,7 @@
     "updatedAt": "2026-12-14T16:53:38.695Z"
   },
   {
-    "title": "Vaseline soap",
+    "title": "Soap Bar Squishy",
     "description": "pack of 12",
     "category": "squishies",
     "price": 36,
@@ -25521,7 +25518,7 @@
     "updatedAt": "2026-12-14T16:55:22.597Z"
   },
   {
-    "title": "Squishy Vaseline tomato",
+    "title": "Tomato Squishy",
     "description": "pack of 12",
     "category": "squishies",
     "price": 30,
@@ -25572,7 +25569,7 @@
     "updatedAt": "2026-12-14T16:58:53.474Z"
   },
   {
-    "title": "New Vaseline peanut",
+    "title": "Peanut Squishy",
     "description": "pack of 12",
     "category": "squishies",
     "price": 30,
@@ -25979,7 +25976,7 @@
     "moqLabel": "Min order: 1 pcs"
   },
   {
-    "title": "Vaseline cheese 7cm",
+    "title": "Cheese Squishy 7cm",
     "description": "big size 6 in box",
     "category": "squishies",
     "price": 27,
@@ -25997,7 +25994,7 @@
     "updatedAt": "2026-12-16T19:07:31.263Z"
   },
   {
-    "title": "Vaseline yellow butter",
+    "title": "Yellow Butter Squishy",
     "description": "12 in a pack",
     "category": "squishies",
     "price": 36,
@@ -26154,7 +26151,7 @@
     "updatedAt": "2026-12-23T18:47:01.866Z"
   },
   {
-    "title": "VESLINE GRAPE JUICE SQUISHY",
+    "title": "Grape Juice Squishy",
     "description": "",
     "category": "vaseline-squishies",
     "price": 30,
@@ -26171,7 +26168,7 @@
     "updatedAt": "2026-12-23T18:50:00.951Z"
   },
   {
-    "title": "VASELINE ORANGE SQUIOSHY LUCK",
+    "title": "Orange Juice Squishy",
     "description": "",
     "category": "vaseline-squishies",
     "price": 30,
