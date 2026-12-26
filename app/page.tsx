@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/",
   absoluteTitle: "Toy Shop in Manchester | Toys & Squishies UK · Toy Bloom",
   description:
-    "Toy shop in Manchester. Squishies, plush, cars and more from Toy Bloom. UK delivery £3.99, Northern Ireland £15. Open Mon–Sat 9:30–18:00.",
+    "Toy shop in Manchester. Squishies, plush, cars and more from Toy Bloom. UK delivery £3.99, NI £15. Open Mon–Fri 9:30–18:00, Sat closed, Sun 10:00–16:00.",
   image: img.homeHero,
 });
 

@@ -19,7 +19,7 @@ export const CONTACT = {
   region: "Greater Manchester",
   postcode: "M8 8HW",
   country: "United Kingdom",
-  hours: "Mon–Sat 9:30–18:00, Sunday closed",
+  hours: "Mon–Fri 9:30–18:00, Saturday closed, Sunday 10:00–16:00",
 };
 
 export const MAPS_EMBED_SRC = `https://maps.google.com/maps?q=${encodeURIComponent(

@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/contact/",
   coreTitle: "Contact Toy Bloom, Manchester Toy Shop",
   description:
-    "Contact Toy Bloom at 45 Derby Street, Manchester M8 8HW. Call 07308 728361 or email toybloommcr@gmail.com. Open Monday to Saturday, 9:30–18:00.",
+    "Contact Toy Bloom at 45 Derby Street, Manchester M8 8HW. Call 07308 728361 or email toybloommcr@gmail.com. Mon–Fri 9:30–18:00, Sat closed, Sun 10:00–16:00.",
   image: img.pageContact,
 });
 

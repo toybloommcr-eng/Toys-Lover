@@ -11,7 +11,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/about/",
   coreTitle: "About Toy Bloom Ltd",
   description:
-    "Toy Bloom is a toy shop in Manchester, run by Toy Bloom Ltd, company number 17511868. Visit 45 Derby Street, M8 8HW, Monday to Saturday, 9:30–18:00.",
+    "Toy Bloom is a Manchester toy shop run by Toy Bloom Ltd (17511868). Visit 45 Derby Street, M8 8HW. Mon–Fri 9:30–18:00, Sat closed, Sun 10:00–16:00.",
   image: img.pageAbout,
 });
 
@@ -31,7 +31,7 @@ export default function AboutPage() {
           </p>
           <p>
             Visit us at {CONTACT.addressLine1}, {CONTACT.city} {CONTACT.postcode}. We are open Monday
-            to Saturday, 9:30–18:00, and closed on Sunday.
+            to Friday, 9:30–18:00, closed on Saturday, and open Sunday, 10:00–16:00.
           </p>
           <p>
             We deliver across the UK, including Northern Ireland. UK standard delivery is £3.99 and
